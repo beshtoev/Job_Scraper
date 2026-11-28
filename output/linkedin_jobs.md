@@ -1,20 +1,17 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-11-28 21:33 UTC*
+*Last updated: 2026-11-28 22:43 UTC*
 
-**4 new role(s)** since last run · 28 total in last 1h
+**3 new role(s)** since last run · 17 total in last 1h
 
-### [Head of Platform & Infrastructure Engineering](https://www.linkedin.com/jobs/view/4487354422/) — Ashby
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-11-28
-
-### [Lead Java Developer - Vice President](https://www.linkedin.com/jobs/view/4487366431/) — Citi
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-11-28
-
-### [Directeur.trice technique - Capture de données de jeu / Technical Director - Game Data Capture](https://www.linkedin.com/jobs/view/4469642280/) — Electronic Arts (EA)
+### [Director, Technology and Business Systems](https://www.linkedin.com/jobs/view/4496037929/) — Corner Collection
 - 📍 **Location:** Montreal, Quebec, Canada
 - 🕒 **Posted:** 2026-11-28
 
-### [Director, Mid-Market Sales - Canada](https://www.linkedin.com/jobs/view/4496037876/) — Samsara
+### [Managing Director](https://www.linkedin.com/jobs/view/4453608411/) — Edelweiss Software Group
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-11-28
+
+### [Transfer Pricing - Financial Transactions, Director](https://www.linkedin.com/jobs/view/4454560280/) — PwC Canada
 - 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $152,000 - $202,000
 - 🕒 **Posted:** 2026-11-28
