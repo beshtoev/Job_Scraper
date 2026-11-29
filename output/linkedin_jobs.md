@@ -1,9 +1,8 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-11-29 22:46 UTC*
+*Last updated: 2026-11-29 23:28 UTC*
 
 **1 new role(s)** since last run · 3 total in last 1h
 
-### [Associate Director, Data Analytics & Prospecting](https://www.linkedin.com/jobs/view/4496092539/) — UJA Federation of Greater Toronto
-- 📍 **Location:** North York, Ontario, Canada
-- 💰 **Salary:** $89,000-99,000 annually
+### [Director, FinOps (35690)](https://www.linkedin.com/jobs/view/4495640607/) — Myticas Consulting
+- 📍 **Location:** British Columbia, Canada
 - 🕒 **Posted:** 2026-11-29
