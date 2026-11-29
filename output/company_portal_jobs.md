@@ -1,54 +1,40 @@
 # Company Portals — Executive Data, AI & Transformation Roles
-*Last updated: 2026-11-29 02:41 UTC*
+*Last updated: 2026-11-29 05:54 UTC*
 
-**16 new role(s)** since last run · 1247 total in current portal openings
+**9 new role(s)** since last run · 1255 total in current portal openings
 
-### [Valuations Financial Instruments, Director](https://jobs-ca.pwc.com/ca/en/job/765279WD) — PwC Canada
+### [VP, Sales Operations](https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Mississauga-Ontario/VP--Sales-Operations_R2623668) — Medline
+- 📍 **Location:** Mississauga, Ontario
+- 🕒 **Posted:** 2026-11-26
+
+### [Director, Client Enablement](https://job-boards.greenhouse.io/questrade/jobs/4487827009) — Questrade
 - 📍 **Location:** Toronto, Ontario, Canada
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-10-14
+- 🕒 **Posted:** 2026-11-13
 
-### [Director, FP&A (Revenue)](https://builtintoronto.com/job/director-fp-revenue/11999883) — Benevity
+### [Director, Enterprise Risk Management](https://job-boards.greenhouse.io/questrade/jobs/4507147009) — Questrade
 - 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-15
 
-### [Sales Director](https://builtintoronto.com/job/sales-director/11874014) — Iceberg Finance
+### [Director, Financial Planning & Analysis (FP&A)](https://job-boards.greenhouse.io/questrade/jobs/4502937009) — Questrade
 - 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-13
 
-### [Director - Credit Trading](https://builtintoronto.com/job/director-credit-trading/11356467) — iA Financial Group
+### [Head of Product, Questrade Experience Platform](https://job-boards.greenhouse.io/questrade/jobs/4485622009) — Questrade
 - 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-13
 
-### [Director, Intraday Liquidity Risk Oversight](https://builtintoronto.com/job/director-intraday-liquidity-risk-oversight/11991070) — BMO
+### [Head of Product & Technology](https://job-boards.greenhouse.io/questrade/jobs/4485516009) — Questrade
 - 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-13
 
-### [Regional Sales Director - Identity - Canada](https://builtintoronto.com/job/regional-sales-director-identity-canada/11990111) — Workday
+### [Managing Director, Financial Planning & Analysis](https://job-boards.greenhouse.io/questrade/jobs/4488216009) — Questrade
 - 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-13
 
-### [Associate Director / Director, Financial Advisory](https://builtintoronto.com/job/associate-director-director-financial-advisory/11982680) — Teneo
-- 📍 **Location:** Toronto, Ontario, Canada
+### [IT Director, Enterprise Applications - Finance](https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Montral-QC/IT-Director--Enterprise-Applications---Finance_JR68757-1) — Saputo
+- 📍 **Location:** Montréal, QC; Georgetown, ON
+- 🕒 **Posted:** 2026-11-27
 
-### [Director, Finance](https://builtintoronto.com/job/director-finance/11982404) — Brookfield Asset Management Inc.
-- 📍 **Location:** Toronto, Ontario, Canada
-
-### [Director, Payments Compliance & Regulatory Affairs](https://builtintoronto.com/job/director-payments-compliance-regulatory-affairs/11999949) — Brim Financial
-- 📍 **Location:** Toronto, Ontario, Canada
-
-### [Director, Engineering (Platform)](https://builtintoronto.com/job/director-engineering-platform/11999801) — Juniper Square
-- 📍 **Location:** Toronto, Ontario, Canada
-
-### [Director, Cybersecurity](https://builtintoronto.com/job/cybersecurity-lead-security-engineering-compliance-lead/11993656) — Irth Solutions
-- 📍 **Location:** Toronto, Ontario, Canada
-
-### [Applications Development Senior Programmer - Assistant Vice President](https://builtintoronto.com/job/applications-development-senior-programmer-assistant-vice-president/11985694) — Citi
-- 📍 **Location:** Toronto, Ontario, Canada
-
-### [Senior Java Developer - Vice President](https://builtintoronto.com/job/senior-java-developer-vice-president/11985687) — Citi
-- 📍 **Location:** Toronto, Ontario, Canada
-
-### [Vice President, Finance](https://builtintoronto.com/job/vice-president-finance/11982403) — Brookfield Asset Management Inc.
-- 📍 **Location:** Toronto, Ontario, Canada
-
-### [VP, Optical Engineering & Manufacturing](https://builtintoronto.com/job/vp-optical-engineering-manufacturing/11435069) — Nokia
-- 📍 **Location:** Toronto, Ontario, Canada
-
-### [Chief Sales & Marketing Officer](https://builtintoronto.com/job/chief-sales-marketing-officer/11977511) — Fortive
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Senior Director, Revenue Management](https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Saint-Laurent-QC/Senior-Director--Revenue-Management_JR67627) — Saputo
+- 📍 **Location:** Saint-Laurent, QC; Vaughan Distribution Centre; Milwaukee, WI; Georgetown, ON
+- 🕒 **Posted:** 2026-10-13
