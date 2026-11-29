@@ -3177,8 +3177,65 @@ def _merge_duplicate_job(existing: dict, incoming: dict) -> int:
     return enriched
 
 
+class _SameJobIndex:
+    """Finds the first entry (in insertion order) that `_same_job` matches, without scanning them all.
+
+    `_same_job` can only be true when the two jobs share a URL identity or their companies match
+    (`_company_match`), so only entries meeting one of those are checked. The answer is the same as
+    `next(e for e in entries if _same_job(e, job))`; the full scan took minutes per save once
+    all_jobs.json passed ~4,000 rows.
+    """
+
+    def __init__(self):
+        self.entries: list[dict] = []
+        self._pos: dict[int, int] = {}
+        self._by_ident: dict[str, set[int]] = {}
+        self._by_company: dict[str, list[int]] = {}
+        self._company_hits: dict[str, list[str]] = {}
+
+    def _company_keys(self, norm: str) -> list[str]:
+        if not norm:
+            return []
+        hits = self._company_hits.get(norm)
+        if hits is None:
+            hits = [k for k in self._by_company if k == norm or (len(norm) >= 5 and len(k) >= 5 and (norm in k or k in norm))]
+            self._company_hits[norm] = hits
+        return hits
+
+    def add(self, job: dict):
+        pos = len(self.entries)
+        self.entries.append(job)
+        self._pos[id(job)] = pos
+        norm = _norm_company(job.get("company", ""))
+        if norm:
+            if norm not in self._by_company:
+                self._by_company[norm] = []
+                for cached, hits in self._company_hits.items():
+                    if cached == norm or (len(norm) >= 5 and len(cached) >= 5 and (norm in cached or cached in norm)):
+                        hits.append(norm)
+            self._by_company[norm].append(pos)
+        self.reindex(job)
+
+    def reindex(self, job: dict):
+        pos = self._pos[id(job)]
+        for u in _job_urls(job):
+            self._by_ident.setdefault(_job_identity(u), set()).add(pos)
+
+    def find(self, job: dict) -> dict | None:
+        cands: set[int] = set()
+        for u in _job_urls(job):
+            cands |= self._by_ident.get(_job_identity(u), set())
+        for key in self._company_keys(_norm_company(job.get("company", ""))):
+            cands.update(self._by_company[key])
+        for pos in sorted(cands):
+            if _same_job(self.entries[pos], job):
+                return self.entries[pos]
+        return None
+
+
 def _dedupe_master_jobs(jobs: list[dict]) -> tuple[list[dict], int, int]:
-    kept: list[dict] = []
+    index = _SameJobIndex()
+    kept = index.entries
     url_index: dict[str, dict] = {}
     id_index: dict[str, dict] = {}
     merged = enriched = 0
@@ -3195,13 +3252,14 @@ def _dedupe_master_jobs(jobs: list[dict]) -> tuple[list[dict], int, int]:
         ident = _job_identity(url or "")
         existing = (url_index.get(url) if url else None) or (id_index.get(ident) if ident else None)
         if existing is None:
-            existing = next((candidate for candidate in kept if _same_job(candidate, job)), None)
+            existing = index.find(job)
         if existing is None:
-            kept.append(job)
+            index.add(job)
             index_job(job)
             continue
         enriched += _merge_duplicate_job(existing, job)
         index_job(existing)
+        index.reindex(existing)
         merged += 1
     return kept, merged, enriched
 
@@ -3298,8 +3356,10 @@ def _merge_into_all_jobs(new_jobs: list) -> int:
             if ident:
                 id_index[ident] = entry
 
+    same_index = _SameJobIndex()
     for entry in entries:
         index_entry(entry)
+        same_index.add(entry)
 
     added = 0
     enriched = enriched_existing
@@ -3309,16 +3369,18 @@ def _merge_into_all_jobs(new_jobs: list) -> int:
         ident = _job_identity(url or "")
         existing = (url_index.get(url) if url else None) or (id_index.get(ident) if ident else None)
         if existing is None:
-            existing = next((entry for entry in entries if _same_job(entry, j)), None)
+            existing = same_index.find(j)
         if existing is None and url:
             entry = dict(j)
             entry["first_seen"] = stamp
             entries.append(entry)
             index_entry(entry)
+            same_index.add(entry)
             added += 1
         elif existing is not None:
             enriched += _merge_duplicate_job(existing, j)
             index_entry(existing)
+            same_index.reindex(existing)
             merged_new += 1
 
     cutoff = (now - timedelta(days=ALL_JOBS_PRUNE_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
