@@ -1,8 +1,6 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-11-29 20:52 UTC*
+*Last updated: 2026-11-29 21:21 UTC*
 
-**1 new role(s)** since last run · 4 total in last 1h
+**0 new role(s)** since last run · 2 total in last 1h
 
-### [QRM CHIEF DEVELOPER](https://www.linkedin.com/jobs/view/4494295331/) — National Bank of Canada
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-11-29
+No new roles since the last run.
