@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-11-29 14:18 UTC",
+  "updated_at": "2026-11-29 14:54 UTC",
   "jobs": [
+    {
+      "company": "Ubisoft",
+      "title": "Technical Animation Director (unannounced project)",
+      "location": "Montreal, Quebec, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4441084409/",
+      "date_posted": "2026-11-29",
+      "salary": "",
+      "ats": "LinkedIn",
+      "description": "Company Description\n\nUbisoft is a global leader in gaming with teams across the world creating original and memorable gaming experiences, from Assassin’s Creed, Rainbow Six to Just Dance and more. We believe diverse perspectives help both players and teams thrive. If you’re passionate about innovation and pushing entertainment boundaries, join our journey and help create the unknown!\n\nJob Description\n\nAs a Technical Animation Director\nat Ubisoft Montréal, you will join a small, autonomous team developing an ambitious multiplayer experience in Unreal Engine. You’ll guide the development of animation systems that are fluid, expressive, and optimized for performance while helping align creative goals with technical requirements.\n\nYou’ll collaborate closely with animation, rigging, programming, and tools teams to build reliable and scalable pipelines that support the project’s ambitions.\n\nWhat you’ll do:\n\nDesign, implement, and maintain scalable and high-performing animation pipelines;\nCollaborate with the tools team to develop and improve MotionBuilder scripts using Python;\nPartner with animators and programmers to refine animation systems within the game engine;\nSupport the implementation of procedural animation systems and full-body IK;\nEnsure animation systems support character customization features;\nBalance between artistic quality and technical performance;\nDocument workflows, tools, and processes for animation teams;\nProvide day-to-day guidance and support to technical animators and animation teams;\nFacilitate collaboration between creative and technical disciplines;\nGuide teams in developing sustainable and efficient animation workflows.\n\nQualifications\n\nExperience in technical animation, animation systems development, or programming within the video game industry;\nExperience guiding or mentoring teams in a collaborative environment;\nExperience with live multiplayer games;\nStrong understanding of Unreal Engine and 3D software such as MotionBuilder, 3ds Max, and Maya;\nExperience with scripting languages such as Python, C#, JavaScript, and MaxScript;\nUnderstanding of motion capture, state machines, and animation workflows;\nFamiliarity with Jira, Perforce, or similar production tools;\nStrong communication, collaboration, and problem-solving skills.\n\nWhat To Send Our Way\n\nYour CV highlighting relevant skills and experiences.\nPortfolio or project links adapted to the role.\n\nShow more\n\nShow less\n\nSeniority level\n\nMid-Senior level\n\nEmployment type\n\nFull-time\n\nIndustries\n\nComputer Games",
+      "first_seen": "2026-11-29T14:54:07Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Other Canada",
+      "geo_label": "Other Canada (QC)",
+      "geo_city": "Montreal",
+      "geo_province": "QC",
+      "geo_lat": 45.5019,
+      "geo_lon": -73.5674,
+      "geo_distance_km": 502.6,
+      "geo_rank": 405026,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
     {
       "company": "Brookfield",
       "title": "Vice President, Finance",
@@ -132390,6 +132415,5 @@
       "geo_detail": "",
       "geo_version": 1
     }
-  ],
-  "total": 4447
+  ]
 }

@@ -1,9 +1,21 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-11-29 14:18 UTC*
+*Last updated: 2026-11-29 14:54 UTC*
 
-**1 new role(s)** since last run · 5 total in last 1h
+**4 new role(s)** since last run · 4 total in last 1h
 
-### [Associate Director - Cost Management](https://www.linkedin.com/jobs/view/4434317361/) — Turner & Townsend
+### [Senior Vice President of Strategy](https://www.linkedin.com/jobs/view/4471667209/) — Valtech
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-11-29
+
+### [Director, Developer Platform & Experience](https://www.linkedin.com/jobs/view/4450813601/) — Motive
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 💰 **Salary:** $238,000—$300,000
+- 🕒 **Posted:** 2026-11-29
+
+### [Technical Animation Director (unannounced project)](https://www.linkedin.com/jobs/view/4441084409/) — Ubisoft
+- 📍 **Location:** Montreal, Quebec, Canada
+- 🕒 **Posted:** 2026-11-29
+
+### [Director, Pricing Strategy and Operations](https://www.linkedin.com/jobs/view/4470715300/) — Varicent
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $125,000 - $140,000
 - 🕒 **Posted:** 2026-11-29
