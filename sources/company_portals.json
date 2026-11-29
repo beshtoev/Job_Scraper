@@ -54,8 +54,8 @@
     "awstrack.me"
   ],
   "counts": {
-    "companies": 402,
-    "pollable": 273,
+    "companies": 403,
+    "pollable": 274,
     "unresolved": 129
   },
   "companies": [
@@ -5328,6 +5328,19 @@
       "enabled": true,
       "resolution_status": "resolved",
       "careers_url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline?Country=a30a87ed25634629aa6c3958aa2b91ea"
+    },
+    {
+      "company": "Questrade",
+      "archetype": "D",
+      "ats": "greenhouse",
+      "slug": "questrade",
+      "careers_url": "https://job-boards.greenhouse.io/questrade",
+      "source": "murat 2026-11-28",
+      "include": [],
+      "exclude": [],
+      "searches": [],
+      "enabled": true,
+      "resolution_status": "resolved"
     }
   ]
 }
