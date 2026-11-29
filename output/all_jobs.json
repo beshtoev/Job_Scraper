@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-11-29 02:42 UTC",
+  "updated_at": "2026-11-29 02:57 UTC",
   "jobs": [
+    {
+      "company": "WUSC FC",
+      "title": "Director of Financial Planning and Analysis",
+      "location": "Waterloo, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4495392478/",
+      "date_posted": "2026-11-29",
+      "salary": "",
+      "ats": "LinkedIn",
+      "description": "The ideal candidate will be responsible for using their analytical mindset to analyze and interpret financial data, then relating it to potential business trends and issues. This candidate will feel comfortable using insights they have discovered to communicate important themes and discoveries to company leadership.\n\nResponsibilities\n\nAnalyze current and past financial data and performance to make recommendations on profit enhancement\nConsistently analyze financial information based on both routine and ad-hoc reports\nInterpret financial data to recognize changing trends, patterns, and their meaning related to key performance indicators\nCommunicate financial insights suggesting business issues to management\n\nQualifications\n\nBachelor's degree in Accounting, Economics, or Finance or equivalent experience\n0 - 3 years' financial analysis and modeling experience\nAdvanced knowledge of Excel\nCFA certification\n\nShow more\n\nShow less\n\nSeniority level\n\nDirector\n\nEmployment type\n\nContract",
+      "first_seen": "2026-11-29T02:57:44Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Ontario",
+      "geo_label": "Ontario",
+      "geo_city": "Waterloo",
+      "geo_province": "ON",
+      "geo_lat": 43.4643,
+      "geo_lon": -80.5204,
+      "geo_distance_km": 94.5,
+      "geo_rank": 200945,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
     {
       "company": "BMO",
       "title": "Director, Investment Product Platform",
@@ -90664,7 +90689,8 @@
         "https://www.linkedin.com/jobs/view/4493508030/",
         "https://www.linkedin.com/jobs/view/4494304171/",
         "https://www.linkedin.com/jobs/view/4494916458/",
-        "https://www.linkedin.com/jobs/view/4495068281/"
+        "https://www.linkedin.com/jobs/view/4495068281/",
+        "https://www.linkedin.com/jobs/view/4495605128/"
       ]
     },
     {
@@ -132416,63 +132442,6 @@
       "geo_confidence": "medium",
       "geo_detail": "",
       "geo_version": 1
-    },
-    {
-      "company": "Calgary French & International School",
-      "title": "Director of Technology & Innovation",
-      "location": "Calgary, Canada",
-      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010311025561",
-      "date_posted": "2026-10-30",
-      "description": "Relevant university degree in education, educational technology, information systems, innovation or a related field. Extended health and dental coverage.",
-      "salary": "$125k–$135k/yr",
-      "salary_source": "employer",
-      "salary_currency": "CAD",
-      "ats": "Glassdoor",
-      "first_seen": "2026-10-30T02:55:25Z",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "Other Canada",
-      "geo_label": "Other Canada (AB)",
-      "geo_city": "Calgary",
-      "geo_province": "AB",
-      "geo_lat": 51.0447,
-      "geo_lon": -114.0719,
-      "geo_distance_km": 2706.9,
-      "geo_rank": 427069,
-      "geo_source": "posting-city",
-      "geo_confidence": "medium",
-      "geo_detail": "",
-      "geo_version": 1
-    },
-    {
-      "company": "Calgary French & International School",
-      "title": "Director of Finance",
-      "location": "Calgary, Canada",
-      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010311025562",
-      "date_posted": "2026-10-30",
-      "description": "Demonstrated impact in non-profit or business organizations in a senior leadership position. In collaboration with the Head of School and senior leadership team…",
-      "salary": "$160k–$180k/yr",
-      "salary_source": "employer",
-      "salary_currency": "CAD",
-      "ats": "Glassdoor",
-      "first_seen": "2026-10-30T02:55:25Z",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "Other Canada",
-      "geo_label": "Other Canada (AB)",
-      "geo_city": "Calgary",
-      "geo_province": "AB",
-      "geo_lat": 51.0447,
-      "geo_lon": -114.0719,
-      "geo_distance_km": 2706.9,
-      "geo_rank": 427069,
-      "geo_source": "posting-city",
-      "geo_confidence": "medium",
-      "geo_detail": "",
-      "geo_version": 1,
-      "duplicate_urls": [
-        "https://www.linkedin.com/jobs/view/4486093354/"
-      ]
     }
   ]
 }
