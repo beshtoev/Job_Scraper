@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 14:55 UTC",
+  "updated_at": "2026-11-29 15:14 UTC",
   "jobs": [
     {
       "company": "Ubisoft",
@@ -21198,7 +21198,7 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "ZipRecruiter",
-      "work_mode": "On-site",
+      "work_mode": "Hybrid",
       "work_mode_evidence": "description",
       "geo_category": "Canada (unspecified)",
       "geo_label": "Canada (unspecified)",
@@ -91096,7 +91096,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4494277822/"
+      ]
     },
     {
       "company": "Haystack",
