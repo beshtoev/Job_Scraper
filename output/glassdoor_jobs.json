@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-11-29 00:35 UTC",
+  "scraped_at": "2026-11-29 01:35 UTC",
   "total": 43,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Manulife",
@@ -1124,32 +1124,5 @@
       "geo_version": 1
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Questrade",
-      "title": "Head of Product, Questrade Experience Platform",
-      "location": "Toronto, Canada",
-      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010338088141",
-      "date_posted": "2026-11-28",
-      "description": "Specifically providing the expertise and thought leadership for strategy and roadmap development for efficient movement of money across Journey's.",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "CAD",
-      "ats": "Glassdoor",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "Toronto",
-      "geo_label": "Toronto",
-      "geo_city": "Toronto",
-      "geo_province": "ON",
-      "geo_lat": 43.6532,
-      "geo_lon": -79.3832,
-      "geo_distance_km": 6.1,
-      "geo_rank": 61,
-      "geo_source": "posting-city",
-      "geo_confidence": "medium",
-      "geo_detail": "",
-      "geo_version": 1
-    }
-  ]
+  "new_jobs": []
 }
