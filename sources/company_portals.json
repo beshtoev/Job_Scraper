@@ -54,8 +54,8 @@
     "awstrack.me"
   ],
   "counts": {
-    "companies": 400,
-    "pollable": 271,
+    "companies": 402,
+    "pollable": 273,
     "unresolved": 129
   },
   "companies": [
@@ -5302,6 +5302,32 @@
       "searches": [],
       "enabled": true,
       "resolution_status": "resolved"
+    },
+    {
+      "company": "Medline",
+      "archetype": "D",
+      "ats": "workday",
+      "slug": "",
+      "source": "murat 2026-11-28",
+      "include": [],
+      "exclude": [],
+      "searches": [],
+      "enabled": true,
+      "resolution_status": "resolved",
+      "careers_url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline"
+    },
+    {
+      "company": "Medline",
+      "archetype": "D",
+      "ats": "workday",
+      "slug": "",
+      "source": "murat 2026-11-28",
+      "include": [],
+      "exclude": [],
+      "searches": [],
+      "enabled": true,
+      "resolution_status": "resolved",
+      "careers_url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline?Country=a30a87ed25634629aa6c3958aa2b91ea"
     }
   ]
 }
