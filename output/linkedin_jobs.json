@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-11-29 20:21 UTC",
-  "total": 3,
-  "new_count": 0,
+  "scraped_at": "2026-11-29 20:52 UTC",
+  "total": 4,
+  "new_count": 1,
   "jobs": [
     {
       "company": "Sophos",
@@ -74,7 +74,56 @@
       "geo_confidence": "medium",
       "geo_detail": "",
       "geo_version": 1
+    },
+    {
+      "company": "National Bank of Canada",
+      "title": "QRM CHIEF DEVELOPER",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4494295331/",
+      "date_posted": "2026-11-29",
+      "salary": "",
+      "ats": "LinkedIn",
+      "description": "A career as a Chief Quantitative Risk Management (QRM) Developer in the IT Delivery and Capital Markets team at National Bank means acting as a specialist in supporting financial risk management applications and their underlying infrastructure. This job allows you to have a positive impact on our organization through your experience with QRM, Amazon Web Services infrastructure, high-performance computing, SQL Server, and business-critical production environments. \nYour role\nSupport QRM components, including QIS, ERF, MR and the QRM Framework, throughout installation, configuration, maintenance, upgrades and production operations.\nProvision and support servers and related infrastructure in Amazon Web Services while monitoring application, database, network, storage and infrastructure performance.\nMaintain and troubleshoot Microsoft HPC environments, including compute nodes, job scheduling and associated templates.\nDiagnose production incidents across application, database, network, server and infrastructure layers in a business-critical enterprise environment.\nAdminister SQL Server components, including stored procedures, functions, views, jobs, permissions, maintenance activities and performance issues.\nCoordinate technical issues, upgrades and roadmap activities with the QRM vendor and internal teams while contributing to release management, change governance, access reviews, audits and disaster recovery activities. \n\nYour team\nThe Capital Markets Vice-Presidency is a community of specialists who work in an agile, proactive, and collaborative manner to seize opportunities, stay at the forefront of technology, and continuously improve processes.\nWithin the Information Technology Delivery – Capital Markets sector, you will be part of a team of 15 colleagues reporting to the Senior Director, Treasury Technology. Our team stands out for its collaboration, energy, and ability to turn complex technical challenges into concrete solutions for internal partners. We aim to offer maximum flexibility to support your quality of life, notably through a hybrid work environment and a flexible, adaptable schedule.\nThe Bank values continuous development and internal mobility. Our personalized training programs, based on learning through action, enable you to master your role and develop new areas of expertise. Tools such as the Data Academy, language training, the Harvard Learning Center, as well as coaching and mentoring support, are available to you at all times.\nRequirements\nExperience supporting QRM in a large, enterprise-grade production environment.\nExperience installing and supporting QIS, ERF, MR and QRM Framework components, with knowledge of ERF and MR architecture and processes.\nExperience provisioning and supporting infrastructure in Amazon Web Services.\nExperience supporting Microsoft HPC environments and templates.\nAdvanced knowledge of SQL Server development and administration.\nExperience with governance, operational documentation, audits, change management, release management and disaster recovery activities. \nKnowledge of PowerShell, Python, VBScript, Visual Basic for Applications or QRM application programming interfaces, an asset. \nExperience with Control-M or another enterprise scheduling platform, an asset. \nExperience in financial services, treasury, risk management or interest rate risk in the banking book, an asset. \nFamiliarity with vendor roadmaps, platform modernization and technology lifecycle planning, an asset. \n\nLanguages: French, English\nReason to require this language: you will need to discuss frequently with our service providers or partners who speak a language other than French.\nRequired skills: Amazon Web Services, Analytical thinking, Application Security, Certified Quantitative Software Process Engineer, Containerization, DevOps, Equity Markets, Initiative, Microsoft SQL Server, Python, Solution Design, System Deployment, Teamwork, VBScript, Windows PowerShell\n\nYour benefits\n\nIn addition to competitive compensation, upon hiring you’ll be eligible for a wide range of flexible benefits to help promote your wellbeing and that of your family such as:\n\n* Health and wellness program, including many options\n* Flexible group insurance\n* Generous pension plan\n* Employee Share Ownership Plan\n* Employee and family assistance program\n* Preferential banking services\n* Involvement in community initiatives\n* Telemedicine service\n* Virtual sleep clinic\n\nWe have an offer that keeps up with trends as well as your needs and those of your family.\n\nOur dynamic work environments and cutting-edge collaboration tools foster a positive employee experience. We value employees’ ideas. Whether through our surveys or programs, regular feedback and ongoing communication are encouraged.\n\nMaking a bold move in a people-first environment\n\nWe’re a bank on a human scale that stands out for its courage, entrepreneurial culture, and passion for people. Our mission is to have a positive impact on people’s lives. Our core values of partnership, agility, and empowerment inspire us, and inclusion is central to our commitments. We aim, wherever possible, to provide a barrier-free and accessible environment to all employees.\n\nWe strive to provide accessibility measures throughout the recruitment process within the limits of our available resources. If you require accommodations, feel free to let us know during our initial conversations. We welcome all candidates! What can you bring to our team?\n\nJoin us!\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nBanking",
+      "work_mode": "Hybrid",
+      "work_mode_evidence": "description",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "National Bank of Canada",
+      "title": "QRM CHIEF DEVELOPER",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4494295331/",
+      "date_posted": "2026-11-29",
+      "salary": "",
+      "ats": "LinkedIn",
+      "description": "A career as a Chief Quantitative Risk Management (QRM) Developer in the IT Delivery and Capital Markets team at National Bank means acting as a specialist in supporting financial risk management applications and their underlying infrastructure. This job allows you to have a positive impact on our organization through your experience with QRM, Amazon Web Services infrastructure, high-performance computing, SQL Server, and business-critical production environments. \nYour role\nSupport QRM components, including QIS, ERF, MR and the QRM Framework, throughout installation, configuration, maintenance, upgrades and production operations.\nProvision and support servers and related infrastructure in Amazon Web Services while monitoring application, database, network, storage and infrastructure performance.\nMaintain and troubleshoot Microsoft HPC environments, including compute nodes, job scheduling and associated templates.\nDiagnose production incidents across application, database, network, server and infrastructure layers in a business-critical enterprise environment.\nAdminister SQL Server components, including stored procedures, functions, views, jobs, permissions, maintenance activities and performance issues.\nCoordinate technical issues, upgrades and roadmap activities with the QRM vendor and internal teams while contributing to release management, change governance, access reviews, audits and disaster recovery activities. \n\nYour team\nThe Capital Markets Vice-Presidency is a community of specialists who work in an agile, proactive, and collaborative manner to seize opportunities, stay at the forefront of technology, and continuously improve processes.\nWithin the Information Technology Delivery – Capital Markets sector, you will be part of a team of 15 colleagues reporting to the Senior Director, Treasury Technology. Our team stands out for its collaboration, energy, and ability to turn complex technical challenges into concrete solutions for internal partners. We aim to offer maximum flexibility to support your quality of life, notably through a hybrid work environment and a flexible, adaptable schedule.\nThe Bank values continuous development and internal mobility. Our personalized training programs, based on learning through action, enable you to master your role and develop new areas of expertise. Tools such as the Data Academy, language training, the Harvard Learning Center, as well as coaching and mentoring support, are available to you at all times.\nRequirements\nExperience supporting QRM in a large, enterprise-grade production environment.\nExperience installing and supporting QIS, ERF, MR and QRM Framework components, with knowledge of ERF and MR architecture and processes.\nExperience provisioning and supporting infrastructure in Amazon Web Services.\nExperience supporting Microsoft HPC environments and templates.\nAdvanced knowledge of SQL Server development and administration.\nExperience with governance, operational documentation, audits, change management, release management and disaster recovery activities. \nKnowledge of PowerShell, Python, VBScript, Visual Basic for Applications or QRM application programming interfaces, an asset. \nExperience with Control-M or another enterprise scheduling platform, an asset. \nExperience in financial services, treasury, risk management or interest rate risk in the banking book, an asset. \nFamiliarity with vendor roadmaps, platform modernization and technology lifecycle planning, an asset. \n\nLanguages: French, English\nReason to require this language: you will need to discuss frequently with our service providers or partners who speak a language other than French.\nRequired skills: Amazon Web Services, Analytical thinking, Application Security, Certified Quantitative Software Process Engineer, Containerization, DevOps, Equity Markets, Initiative, Microsoft SQL Server, Python, Solution Design, System Deployment, Teamwork, VBScript, Windows PowerShell\n\nYour benefits\n\nIn addition to competitive compensation, upon hiring you’ll be eligible for a wide range of flexible benefits to help promote your wellbeing and that of your family such as:\n\n* Health and wellness program, including many options\n* Flexible group insurance\n* Generous pension plan\n* Employee Share Ownership Plan\n* Employee and family assistance program\n* Preferential banking services\n* Involvement in community initiatives\n* Telemedicine service\n* Virtual sleep clinic\n\nWe have an offer that keeps up with trends as well as your needs and those of your family.\n\nOur dynamic work environments and cutting-edge collaboration tools foster a positive employee experience. We value employees’ ideas. Whether through our surveys or programs, regular feedback and ongoing communication are encouraged.\n\nMaking a bold move in a people-first environment\n\nWe’re a bank on a human scale that stands out for its courage, entrepreneurial culture, and passion for people. Our mission is to have a positive impact on people’s lives. Our core values of partnership, agility, and empowerment inspire us, and inclusion is central to our commitments. We aim, wherever possible, to provide a barrier-free and accessible environment to all employees.\n\nWe strive to provide accessibility measures throughout the recruitment process within the limits of our available resources. If you require accommodations, feel free to let us know during our initial conversations. We welcome all candidates! What can you bring to our team?\n\nJoin us!\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nBanking",
+      "work_mode": "Hybrid",
+      "work_mode_evidence": "description",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    }
+  ]
 }
