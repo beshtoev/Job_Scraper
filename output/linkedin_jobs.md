@@ -1,9 +1,6 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-11-29 01:02 UTC*
+*Last updated: 2026-11-29 02:16 UTC*
 
-**1 new role(s)** since last run · 2 total in last 1h
+**0 new role(s)** since last run · 0 total in last 1h
 
-### [Director, Global Marketing & Sales Enablement](https://www.linkedin.com/jobs/view/4495399085/) — Husky Technologies
-- 📍 **Location:** Bolton, Ontario, Canada
-- 💰 **Salary:** $150,000.00 - 185,000.00
-- 🕒 **Posted:** 2026-11-28
+No new roles since the last run.
