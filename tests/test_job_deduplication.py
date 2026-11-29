@@ -78,3 +78,26 @@ def test_job_identity_extracts_id():
     """_job_identity extracts a stable identity from a LinkedIn URL."""
     assert _job_identity("https://www.linkedin.com/jobs/view/12345/")
     assert _job_identity("https://linkedin.com/jobs/view/67890/")
+
+
+def test_same_job_index_matches_linear_scan():
+    from scrape_jobs import _SameJobIndex
+    base = [
+        {"url": "https://www.linkedin.com/jobs/view/111", "company": "Acme Corp", "title": "Director, Finance", "location": "Toronto, ON"},
+        {"url": "https://boards.greenhouse.io/acme/jobs/9", "company": "Acme", "title": "Director Finance", "location": "Toronto, Ontario"},
+        {"url": "https://example.com/a", "company": "Globex Holdings", "title": "VP Data", "location": "Remote"},
+        {"url": "https://example.com/b", "company": "Globex", "title": "VP Data", "location": "Remote"},
+        {"url": "https://example.com/c", "company": "Initech", "title": "Controller", "location": "Mississauga"},
+    ]
+    probes = [
+        {"url": "https://www.linkedin.com/jobs/view/111?trk=abc", "company": "Other", "title": "x", "location": ""},
+        {"url": "https://new.example/1", "company": "Acme Inc", "title": "Director, Finance", "location": "Toronto"},
+        {"url": "https://new.example/2", "company": "Globex Holdings Ltd", "title": "VP, Data", "location": "Remote"},
+        {"url": "https://new.example/3", "company": "Nobody", "title": "Controller", "location": "Mississauga"},
+    ]
+    index = _SameJobIndex()
+    for job in base:
+        index.add(job)
+    for probe in probes:
+        expected = next((e for e in base if _same_job(e, probe)), None)
+        assert index.find(probe) is expected
