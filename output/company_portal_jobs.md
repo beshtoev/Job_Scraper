@@ -1,22 +1,36 @@
 # Company Portals — Executive Data, AI & Transformation Roles
-*Last updated: 2026-11-29 12:43 UTC*
+*Last updated: 2026-11-29 15:57 UTC*
 
-**4 new role(s)** since last run · 1247 total in current portal openings
+**8 new role(s)** since last run · 1253 total in current portal openings
 
-### [Cyber Forensic Director (Bilingual FR/EN)](https://jobs-ca.pwc.com/ca/en/job/772169WD) — PwC Canada
-- 📍 **Location:** Montreal, Quebec, Canada
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-11-27
-
-### [Financial Reporting and Tax Compliance, Director (Bilingual FR/EN)](https://jobs-ca.pwc.com/ca/en/job/753446WD) — PwC Canada
-- 📍 **Location:** Quebec, Canada
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-09-15
-
-### [Account Director, Carrier](https://builtintoronto.com/job/account-director-carrier/12596337) — Cologix, Inc.
+### [Director Engineering](https://builtintoronto.com/job/director-engineering/11954002) — Manulife
 - 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-11-29
+- 🕒 **Posted:** 2026-11-25
 
-### [Chief Information Security Officer (CISO)](https://builtintoronto.com/job/chief-information-security-officer-ciso/12596369) — Credit Acceptance Corporation
+### [Data & AI Platform Services Director AI & Data Platforms](https://builtintoronto.com/job/data-ai-platform-services-director-ai-data-platforms/12453556) — Symcor
 - 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-11-29
+- 🕒 **Posted:** 2026-11-25
+
+### [Director, Content & Curriculum - Elementary (K-6)](https://builtintoronto.com/job/director-content-curriculum-elementary-k-6/12453393) — Nelson Education Ltd.
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-25
+
+### [Director, Content & Curriculum - Secondary (7-12)](https://builtintoronto.com/job/director-content-curriculum-secondary-7-12/12453391) — Nelson Education Ltd.
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-25
+
+### [Director, Total Rewards](https://builtintoronto.com/job/director-total-rewards/12453341) — Nicola Wealth
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-25
+
+### [Director, Digital Marketing](https://builtintoronto.com/job/director-digital-marketing/12449760) — Sun Life Financial, Inc.
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-24
+
+### [Managing Director, XVA Management](https://builtintoronto.com/job/managing-director-xva-management/12447867) — CIBC
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-24
+
+### [Director, Lending Programs & Capital](https://builtintoronto.com/job/director-lending-programs-capital/12447049) — BMO
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-24
