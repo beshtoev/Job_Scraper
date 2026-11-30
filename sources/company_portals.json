@@ -54,8 +54,8 @@
     "awstrack.me"
   ],
   "counts": {
-    "companies": 406,
-    "pollable": 277,
+    "companies": 407,
+    "pollable": 278,
     "unresolved": 129
   },
   "companies": [
@@ -5375,6 +5375,19 @@
       "slug": "stemhealth.applytojobs.ca",
       "careers_url": "https://stemhealth.applytojobs.ca/",
       "source": "murat 2026-11-29",
+      "include": [],
+      "exclude": [],
+      "searches": [],
+      "enabled": true,
+      "resolution_status": "resolved"
+    },
+    {
+      "company": "Benevity",
+      "archetype": "D",
+      "ats": "ashby",
+      "slug": "benevity",
+      "careers_url": "https://jobs.ashbyhq.com/benevity",
+      "source": "murat 2026-11-30",
       "include": [],
       "exclude": [],
       "searches": [],
