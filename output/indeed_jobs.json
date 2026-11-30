@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-11-29 21:22 UTC",
+  "scraped_at": "2026-11-30 01:34 UTC",
   "total": 2,
-  "new_count": 2,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Stem Health",
@@ -68,70 +68,5 @@
       "geo_version": 1
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Stem Health",
-      "title": "Head of Technology & Digital Product",
-      "location": "Toronto, ON, CA",
-      "url": "https://ca.indeed.com/viewjob?jk=5286fb459e955e40",
-      "direct_url": "https://stemhealth.humi.ca/job-board/technology/52714?source=Indeed",
-      "company_url": "https://ca.indeed.com/cmp/Stem-Health",
-      "date_posted": "2026-11-29",
-      "description": "**About Stem Health**\n\n\nStem Health is reimagining the primary care experience for individuals who want a more thoughtful relationship with their health. Physician\\-led and membership\\-based, we combine medical excellence with the warmth of hospitality anchored in a beautifully designed flagship clinic at First Canadian Place.Our care model is relationship\\-based, data informed, and built on time, trust, and exceptional service.\n\n **The Opportunity**\n\n\nWe are seeking an entrepreneurial, hands\\-on technology leader to own and continuously evolve Stem Health's technology ecosystem, digital products and data capabilities. Reporting directly to the Founder \\& CEO, you will operate at the intersection of business, healthcare, technology and innovation. You will be equally comfortable developing a technology strategy, designing an architecture, writing code, evaluating emerging technologies and working alongside our clinical and operational teams.\n\n  \n\nThis is not a conventional technology management role. We are looking for a builder, a curious thinker and a proactive problem solver who takes personal ownership of outcomes.\n\n **Your Mandate**\n\n\nLeverage technology to differentiate Stem Health's services, enhance the client and clinician experience, improve commercial performance and operational efficiency, and enable the business to scale.\n\n **Key Responsibilities**\n\n**Technology Strategy \\& Innovation**\n\n* Develop and continuously evolve Stem Health's technology, data and AI roadmap.\n* Proactively identify emerging technologies and assess their applicability to our business.\n* Translate business and clinical needs into practical, commercially sensible technology solutions.\n* Make informed build\\-versus\\-buy decisions, balancing differentiation, cost, complexity and scalability.\n\n**Digital Product \\& Client Experience**\n\n* Own the evolution of Stem Health's proprietary digital products, including our client portal, administrative platform and Health Story.\n* Continuously improve the digital experience across the client and clinician journey.\n* Work closely with clinical, operational, sales and marketing teams to identify and prioritize opportunities for improvement.\n* Monitor product adoption and effectiveness.\n\n**Architecture \\& Engineering**\n\n* Own the architecture, design and integrity of Stem Health's technology ecosystem.\n* Actively participate in software development, technical design, code reviews and problem resolution.\n* Establish disciplined engineering, automated testing, deployment and monitoring practices.\n* Ensure seamless integration across clinical, commercial and operational platforms.\n* Proactively identify and address technical debt, architectural limitations and performance issues.\n\n**Data, AI \\& Automation**\n\n* Establish a cohesive data architecture that supports reliable reporting, analytics and intelligent decision\\-making.\n* Identify and implement opportunities to leverage AI and intelligent automation across the business.\n* Advance the development of longitudinal health information and personalized digital experiences.\n* Ensure appropriate safeguards, clinical oversight and responsible use of AI.\n\n**Technology Stewardship**\n\n* Take accountability for technology expenditure, software licensing, vendor relationships and contractual commitments.\n* Ensure appropriate cybersecurity, privacy, data governance and business continuity practices.\n* Proactively monitor technology risks, vulnerabilities, platform changes and service disruptions.\n* Establish meaningful performance measures for technology investments and service delivery.\n* Maintain appropriate documentation and minimize dependency on any single individual or service provider.\n\n **What You Bring**\n\n* Significant experience in software engineering, technology architecture and technical leadership, ideally within an entrepreneurial or growth\\-stage business.\n* A demonstrated ability to build and deploy production\\-grade software.\n* Strong knowledge of modern application architectures, cloud infrastructure, APIs, databases and systems integration.\n* Practical experience with AI\\-enabled applications, large language models and AI\\-assisted software development.\n* Experience developing digital products that address real business and customer needs.\n* A strong understanding of cybersecurity, privacy and data governance principles.\n* Commercial acumen and the ability to evaluate technology investments through a business lens.\n* Excellent communication skills and the ability to engage effectively with technical and non\\-technical stakeholders.\n* Experience in healthcare, health technology or another regulated industry is an asset.\n\n **Who You Are**\n\n* Intellectually curious and continuously learning.\n* Proactive by nature, anticipating opportunities and risks rather than waiting for direction.\n* Entrepreneurial, resourceful and comfortable operating in a growing business.\n* Equally comfortable thinking strategically and working through technical details.\n* Pragmatic, with sound judgement about when to build, buy, integrate or simplify.\n* Personally accountable for the quality and outcomes of your work.\n* Motivated by the opportunity to make a meaningful difference in healthcare.\n\n **What Success Looks Like**\n\n* Technology becomes a demonstrable source of competitive advantage for Stem Health.\n* Clients and healthcare professionals benefit from intuitive, reliable digital experiences.\n* Business processes become increasingly automated and scalable.\n* Leadership has access to accurate, timely and actionable information.\n* Technology investments are disciplined, transparent and commercially justified.\n* The technology ecosystem is secure, reliable and positioned for growth.\n\n **Why Join Stem Health**\n\n\nThis is an opportunity to shape the technology foundations of an ambitious healthcare business, work directly with its founder and leadership team, and influence how healthcare is experienced and delivered.You will have conside",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed",
-      "work_mode": "On-site",
-      "work_mode_evidence": "description",
-      "geo_category": "Toronto",
-      "geo_label": "Toronto",
-      "geo_city": "Toronto",
-      "geo_province": "ON",
-      "geo_lat": 43.6532,
-      "geo_lon": -79.3832,
-      "geo_distance_km": 6.1,
-      "geo_rank": 61,
-      "geo_source": "posting-city",
-      "geo_confidence": "medium",
-      "geo_detail": "",
-      "geo_version": 1
-    },
-    {
-      "company": "Unknown",
-      "title": "Director of Operations",
-      "location": "London, ON, CA",
-      "url": "https://ca.indeed.com/viewjob?jk=e3a8a80bea5dc411",
-      "direct_url": "http://ca.indeed.com/job/director-operations-e3a8a80bea5dc411",
-      "company_url": "https://ca.indeed.comNone",
-      "date_posted": "2026-11-29",
-      "description": "Director of Operations\n\n**The Nashville Takeover**\n\n**Location:** Ontario, Canada — Remote with travel required  \n**Employment Type:** Part\\-Time, transitioning to Full\\-Time  \n**Starting Salary:** $55,000–$65,000 annually  \n**Reports To:** Founder \\& CEO\n\nAbout The Nashville Takeover\n\nThe Nashville Takeover is a rapidly growing international entertainment and experiential events company bringing the heart, soul, and energy of Nashville to communities across Canada and the United Kingdom.\n\nIn 2027, The Nashville Takeover is expanding into more than 20 destinations internationally, transforming entire communities into immersive, three\\-day Nashville\\-inspired experiences.\n\nUnlike traditional music festivals, our experiences take place across multiple venues throughout each destination, featuring intimate songwriter showcases, surprise artists, premium guest experiences, exclusive performances, and high\\-energy after parties.\n\nBehind each weekend is an incredibly complex operation involving artists, venue owners, hospitality partners, production teams, contractors, municipalities, tourism organizations, national sponsors, and thousands of guests.\n\nAs we continue to expand, we are also introducing our own bar, hospitality, and retail operations, while working with major national brand partners such as Coors Original.\n\nWe are an ambitious, entrepreneurial, fast\\-moving company entering an exciting stage of growth. We are now looking for an experienced operational leader to help build the organizational infrastructure necessary to support our future.\n\nAbout the Position\n\nWe are seeking an exceptionally capable Director of Operations to oversee the operational side of our entire company.\n\nWorking directly alongside our Founder and CEO, this individual will be responsible for understanding the CEO's vision, strategic direction, expectations, and objectives, and ensuring they are effectively executed throughout the organization.\n\nThe CEO will establish the vision and direction of the company. The Director of Operations will be responsible for turning that vision into reality.\n\nWe need someone who can come into a rapidly growing organization, identify operational weaknesses, establish structure, strengthen our leadership team, improve communication, resolve internal challenges, and create a culture of accountability and high performance.\n\nThis is not simply an event management position. This is a senior leadership role responsible for how the entire company functions.\n\nWe need someone who takes initiative, confidently makes decisions, identifies problems before they escalate, and implements solutions without requiring constant direction from the CEO.\n\nKey ResponsibilitiesExecutive Leadership \\& Strategic Execution\n\n* Work directly with the CEO to translate his vision into actionable operational strategies.\n* Oversee the day\\-to\\-day operations of the entire company.\n* Ensure all departments are aligned with the company's strategic direction, objectives, and expectations.\n* Establish clear responsibilities, deadlines, and measurable performance standards.\n* Ensure decisions made at the executive level are effectively communicated and implemented.\n* Provide the CEO with regular operational updates, recommendations, and solutions.\n* Take ownership of operational challenges, allowing the CEO to focus on growth, marketing, business development, and strategic partnerships.\n\nTeam Leadership \\& Company Culture\n\n* Effectively lead and manage department heads, employees, contractors, and operational teams.\n* Establish a strong company culture built on accountability, respect, professionalism, collaboration, and performance.\n* Identify and resolve internal team challenges, communication breakdowns, and workplace conflicts.\n* Develop clear organizational structures, reporting relationships, and departmental responsibilities.\n* Hold team members accountable for their responsibilities and performance.\n* Implement effective employee performance management and professional development processes.\n* Assist with recruitment, onboarding, training, and staffing decisions.\n* Establish clear professional boundaries and workplace expectations.\n* Build a positive, enjoyable working environment where people feel supported, motivated, and excited about what they do.\n\nOperational Systems \\& Infrastructure\n\n* Conduct a comprehensive assessment of the company's existing operational structure.\n* Identify operational weaknesses, inefficiencies, and opportunities for improvement.\n* Develop and implement company\\-wide standard operating procedures.\n* Establish effective project management, reporting, and communication systems.\n* Improve coordination and collaboration between departments.\n* Ensure important decisions, processes, and responsibilities are properly documented.\n* Develop scalable operational systems that support national and international expansion.\n* Establish contingency plans and risk management procedures.\n* Ensure the company operates proactively rather than reactively.\n\nEvent Operations\n\n* Oversee the operational planning and execution of The Nashville Takeover across Canada and the United Kingdom.\n* Ensure effective coordination between artist relations, partner relations, guest experience, production, technology, marketing, and other departments.\n* Oversee event readiness, staffing requirements, timelines, logistics, and operational budgets.\n* Ensure consistent quality and execution across all destinations.\n* Develop systems for identifying and resolving operational challenges before, during, and after events.\n* Ensure departmental leaders are prepared and equipped to execute their responsibilities.\n* Oversee post\\-event evaluations and ensure improvements are implemented across future destinations.\n\nBar, Hospitality \\& Retail Operations\n\n* Oversee the operational development and launch of our new bar, hospitality, and retail divisions.\n* Establish staffing structures, operational procedures, inventory control",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "parttime, fulltime, contract",
-      "is_remote": true,
-      "work_arrangement": "Remote in-state eligible",
-      "emails": "",
-      "ats": "Indeed",
-      "work_mode": "Remote",
-      "work_mode_evidence": "title/location",
-      "geo_category": "Canada Remote",
-      "geo_label": "Canada Remote (ON)",
-      "geo_city": "London",
-      "geo_province": "ON",
-      "geo_lat": 42.9849,
-      "geo_lon": -81.2453,
-      "geo_distance_km": 169.8,
-      "geo_rank": 301698,
-      "geo_source": "posting-city",
-      "geo_confidence": "medium",
-      "geo_detail": "",
-      "geo_version": 1
-    }
-  ]
+  "new_jobs": []
 }
