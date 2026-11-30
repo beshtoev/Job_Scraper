@@ -1,17 +1,9 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-11-30 08:47 UTC*
+*Last updated: 2026-11-30 09:21 UTC*
 
-**3 new role(s)** since last run · 3 total in last 1h
+**1 new role(s)** since last run · 4 total in last 1h
 
-### [Business Unit Head - Socify.ai](https://www.linkedin.com/jobs/view/4496331182/) — TAC Security
+### [Chief of Staff](https://www.linkedin.com/jobs/view/4472255606/) — HelloFresh
 - 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-11-30
-
-### [Vice President, Research & Development](https://www.linkedin.com/jobs/view/4494796267/) — Nutrition International
-- 📍 **Location:** Ottawa, Ontario, Canada
-- 🕒 **Posted:** 2026-11-30
-
-### [VP Portfolio Operations, 2 Hour Learning (Remote) - $200,000/year USD](https://www.linkedin.com/jobs/view/4494754000/) — Alpha School
-- 📍 **Location:** Canada
-- 💰 **Salary:** $100.00/hr - $100.00/hr
+- 💰 **Salary:** $150,000—$160,000
 - 🕒 **Posted:** 2026-11-30
