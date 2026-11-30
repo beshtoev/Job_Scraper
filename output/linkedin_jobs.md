@@ -1,93 +1,27 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-11-30 14:38 UTC*
+*Last updated: 2026-11-30 15:18 UTC*
 
-**19 new role(s)** since last run · 36 total in last 1h
+**5 new role(s)** since last run · 8 total in last 1h
 
-### [Director, Financial Planning & Analysis (FP&A)](https://www.linkedin.com/jobs/view/4436790543/) — Brookfield
+### [Vice President, Corporate Development & Innovation (18-Month Contract)](https://www.linkedin.com/jobs/view/4433122888/) — BCAA
+- 📍 **Location:** Burnaby, British Columbia, Canada
+- 💰 **Salary:** $180,000 to $210,000
+- 🕒 **Posted:** 2026-11-30
+
+### [Management Consulting Director, Supply Chain Advisory](https://www.linkedin.com/jobs/view/4461692895/) — RSM Canada
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $150,000 - $170,000
+- 💰 **Salary:** $123,000 - $225,800
 - 🕒 **Posted:** 2026-11-30
 
-### [Vice President Finance, Americas](https://www.linkedin.com/jobs/view/4496359236/) — Future Electronics
-- 📍 **Location:** Kirkland, Quebec, Canada
+### [Directeur.rice national.e des opérations_National Director of Operations](https://www.linkedin.com/jobs/view/4495962944/) — Groupe Scandinave
+- 📍 **Location:** Mont-Tremblant, Quebec, Canada
 - 🕒 **Posted:** 2026-11-30
 
-### [Vice-President, Packaging](https://www.linkedin.com/jobs/view/4494548126/) — Spicers Canada
-- 📍 **Location:** Vaughan, Ontario, Canada
-- 🕒 **Posted:** 2026-11-30
-
-### [Vice President – AI Infrastructure](https://www.linkedin.com/jobs/view/4495962835/) — Pearse Partners
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-11-30
-
-### [Americas HR Director (English version)](https://www.linkedin.com/jobs/view/4496360034/) — Averna Powered by Spherea
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-11-30
-
-### [Director, High Risk Portfolio Management Team (Commercial Banking)](https://www.linkedin.com/jobs/view/4491256441/) — BMO
-- 📍 **Location:** Calgary, Alberta, Canada
-- 💰 **Salary:** $85,500.00 - $185,000.00
-- 🕒 **Posted:** 2026-11-30
-
-### [Associate Director, Commercial Banking (Corporate Finance Group)](https://www.linkedin.com/jobs/view/4492730553/) — BMO
-- 📍 **Location:** Kelowna, British Columbia, Canada
-- 💰 **Salary:** $65,000.00 - $130,000.00
-- 🕒 **Posted:** 2026-11-30
-
-### [Vice President & Market Leader (GTA West), Private Wealth](https://www.linkedin.com/jobs/view/4494177318/) — BMO
-- 📍 **Location:** Oakville, Ontario, Canada
-- 💰 **Salary:** $120,000.00 - $215,000.00
-- 🕒 **Posted:** 2026-11-30
-
-### [Associate Director, Commercial Banking (Corporate Finance Group)](https://www.linkedin.com/jobs/view/4492738354/) — BMO
-- 📍 **Location:** Prince George, British Columbia, Canada
-- 💰 **Salary:** $65,000.00 - $130,000.00
-- 🕒 **Posted:** 2026-11-30
-
-### [Expert Opportunity - Director of Strategy and Operations ($80/hr, up to $1,600/week)](https://www.linkedin.com/jobs/view/4453396235/) — Begun
+### [Director of Engineering](https://www.linkedin.com/jobs/view/4453143464/) — Lazer Technologies
 - 📍 **Location:** Canada
+- 💰 **Salary:** $0 to $200
 - 🕒 **Posted:** 2026-11-30
 
-### [Director, High Risk Portfolio Management Team (Commercial Banking)](https://www.linkedin.com/jobs/view/4491266071/) — BMO
-- 📍 **Location:** Vancouver, British Columbia, Canada
-- 💰 **Salary:** $85,500.00 - $185,000.00
-- 🕒 **Posted:** 2026-11-30
-
-### [Regional Director of Trust - Prairies](https://www.linkedin.com/jobs/view/4486412335/) — BMO
-- 📍 **Location:** Calgary, Alberta, Canada
-- 💰 **Salary:** $120,000.00 - $215,000.00
-- 🕒 **Posted:** 2026-11-30
-
-### [VP Sales Lead](https://www.linkedin.com/jobs/view/4490993901/) — BMO
-- 📍 **Location:** Waterloo, Ontario, Canada
-- 💰 **Salary:** $80,000.00 - $160,000.00
-- 🕒 **Posted:** 2026-11-30
-
-### [Director, Corporate and Commercial Credit Risk](https://www.linkedin.com/jobs/view/4491702275/) — BMO
-- 📍 **Location:** Montreal, Quebec, Canada
-- 💰 **Salary:** $85,500.00 - $185,000.00
-- 🕒 **Posted:** 2026-11-30
-
-### [Senior Director, Business Enablement, Trust Co.](https://www.linkedin.com/jobs/view/4488003360/) — BMO
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $120,000.00 - $215,000.00
-- 🕒 **Posted:** 2026-11-30
-
-### [Director, Corporate and Commercial Credit Risk](https://www.linkedin.com/jobs/view/4491708036/) — BMO
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $85,500.00 - $185,000.00
-- 🕒 **Posted:** 2026-11-30
-
-### [Director, Office and Critical Environments Projects, Corporate Real Estate](https://www.linkedin.com/jobs/view/4492061700/) — BMO
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $120,000.00 - $215,000.00
-- 🕒 **Posted:** 2026-11-30
-
-### [Vice President, Corporate Finance](https://www.linkedin.com/jobs/view/4487687610/) — MNP
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $90,000–$140,000
-- 🕒 **Posted:** 2026-11-30
-
-### [Director - Commission scolaire francophone du Yukon (CSFY)](https://www.linkedin.com/jobs/view/4496343061/) — Government of Yukon
-- 📍 **Location:** Whitehorse, Yukon Territory, Canada
+### [Head of Tech & Operations](https://www.linkedin.com/jobs/view/4495969739/) — Jobgether
+- 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-11-30
