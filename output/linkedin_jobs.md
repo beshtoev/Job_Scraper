@@ -1,13 +1,21 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-11-30 09:43 UTC*
+*Last updated: 2026-11-30 10:12 UTC*
 
-**2 new role(s)** since last run · 6 total in last 1h
+**4 new role(s)** since last run · 10 total in last 1h
 
-### [Digital Consulting Director-Oracle EPM Planning (Bilingual French and English)](https://www.linkedin.com/jobs/view/4423616636/) — Huron
-- 📍 **Location:** Montreal, Quebec, Canada
-- 💰 **Salary:** $165,000-$225,000
+### [Director, Software Development](https://www.linkedin.com/jobs/view/4479935781/) — Autodesk
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-11-30
 
-### [Director, US Reinsurance Operations](https://www.linkedin.com/jobs/view/4487676627/) — Manulife
+### [Area Vice President, Sales, Financial Services - CANADA ENTERPRISE](https://www.linkedin.com/jobs/view/4496334173/) — Salesforce Partner Canada
 - 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Private Equity Fund Administration - Vice President](https://www.linkedin.com/jobs/view/4207822318/) — JPMorganChase
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Director, Ethics, Regulatory Compliance & Privacy (Bilingual)](https://www.linkedin.com/jobs/view/4496327512/) — FCC / FAC
+- 📍 **Location:** Alberta, Canada
+- 💰 **Salary:** $140,280 - $189,780
 - 🕒 **Posted:** 2026-11-30
