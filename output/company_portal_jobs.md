@@ -1,9 +1,20 @@
 # Company Portals — Executive Data, AI & Transformation Roles
-*Last updated: 2026-11-30 02:16 UTC*
+*Last updated: 2026-11-30 05:29 UTC*
 
-**1 new role(s)** since last run · 1246 total in current portal openings
+**4 new role(s)** since last run · 1238 total in current portal openings
 
-### [Valuations Financial Instruments, Director](https://jobs-ca.pwc.com/ca/en/job/765279WD) — PwC Canada
+### [Head of Technology & Digital Product](https://stemhealth.applytojobs.ca/technology/52714) — Stem Health
 - 📍 **Location:** Toronto, Ontario, Canada
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-10-14
+- 🕒 **Posted:** November 2
+
+### [Associate Medical Director](https://stemhealth.applytojobs.ca/clinical/49792) — Stem Health
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** July 31, 2
+
+### [Medical Director](https://stemhealth.applytojobs.ca/clinical/49791) — Stem Health
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** July 31, 2
+
+### [Director of Sales](https://stemhealth.applytojobs.ca/sales/52027) — Stem Health
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** October 29
