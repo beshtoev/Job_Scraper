@@ -1,59 +1,48 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-11-30 11:52 UTC*
+*Last updated: 2026-11-30 12:42 UTC*
 
-**11 new role(s)** since last run · 11 total in last 1h
+**10 new role(s)** since last run · 13 total in last 1h
 
-### [Technology Director - Global Sourcing Technology, Supply Chain](https://www.linkedin.com/jobs/view/4494519735/) — lululemon
-- 📍 **Location:** Vancouver, British Columbia, Canada
-- 💰 **Salary:** $190,400 - $249,900 annually
+### [Expert Opportunity - Head of FP&A ($100/hr, up to $2,000/week)](https://www.linkedin.com/jobs/view/4455133430/) — Begun
+- 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-11-30
 
-### [Head of Performance Marketing](https://www.linkedin.com/jobs/view/4461937004/) — PERGOLUX
-- 📍 **Location:** Vancouver, British Columbia, Canada
-- 💰 **Salary:** $170,000.00/yr - CA$180,000.00/yr
-- 🕒 **Posted:** 2026-11-30
-
-### [Director, High Risk Portfolio Management Team (Commercial Banking)](https://www.linkedin.com/jobs/view/4491256441/) — BMO
-- 📍 **Location:** Calgary, Alberta, Canada
-- 💰 **Salary:** $85,500.00 - $185,000.00
-- 🕒 **Posted:** 2026-11-30
-
-### [Director, High Risk Portfolio Management Team (Commercial Banking)](https://www.linkedin.com/jobs/view/4491245883/) — BMO
-- 📍 **Location:** Edmonton, Alberta, Canada
-- 💰 **Salary:** $85,500.00 - $185,000.00
-- 🕒 **Posted:** 2026-11-30
-
-### [Director, Corporate and Commercial Credit Risk](https://www.linkedin.com/jobs/view/4491702275/) — BMO
-- 📍 **Location:** Montreal, Quebec, Canada
-- 💰 **Salary:** $85,500.00 - $185,000.00
-- 🕒 **Posted:** 2026-11-30
-
-### [Director, High Risk Portfolio Management Team (Commercial Banking)](https://www.linkedin.com/jobs/view/4491246925/) — BMO
+### [Director of Health and Wellness](https://www.linkedin.com/jobs/view/4496334779/) — Summit Search Group
 - 📍 **Location:** Winnipeg, Manitoba, Canada
-- 💰 **Salary:** $85,500.00 - $185,000.00
 - 🕒 **Posted:** 2026-11-30
 
-### [Director, Corporate and Commercial Credit Risk](https://www.linkedin.com/jobs/view/4491708036/) — BMO
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $85,500.00 - $185,000.00
+### [Director - Commission scolaire francophone du Yukon (CSFY)](https://www.linkedin.com/jobs/view/4496343061/) — Government of Yukon
+- 📍 **Location:** Whitehorse, Yukon Territory, Canada
 - 🕒 **Posted:** 2026-11-30
 
-### [Director, Credit Adjudication, Non-Bank Financial & Asset Dealer Finance](https://www.linkedin.com/jobs/view/4491272473/) — BMO
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $120,000.00 - $215,000.00
+### [Market Leader - Financial Planning](https://www.linkedin.com/jobs/view/4489643604/) — BMO
+- 📍 **Location:** Halifax, Nova Scotia, Canada
+- 💰 **Salary:** $80,000.00 - $160,000.00
 - 🕒 **Posted:** 2026-11-30
 
-### [Vice President & Market Leader, BMO Private Wealth](https://www.linkedin.com/jobs/view/4492223345/) — BMO
+### [Regional Director of Trust - Prairies](https://www.linkedin.com/jobs/view/4486412335/) — BMO
 - 📍 **Location:** Calgary, Alberta, Canada
 - 💰 **Salary:** $120,000.00 - $215,000.00
 - 🕒 **Posted:** 2026-11-30
 
-### [Vice President & Market Leader (GTA West), Private Wealth](https://www.linkedin.com/jobs/view/4494177318/) — BMO
-- 📍 **Location:** Oakville, Ontario, Canada
+### [Regional Vice President, Personal Banking, Durham](https://www.linkedin.com/jobs/view/4484272704/) — BMO
+- 📍 **Location:** Whitby, Ontario, Canada
 - 💰 **Salary:** $120,000.00 - $215,000.00
 - 🕒 **Posted:** 2026-11-30
 
-### [Associate Director, Commercial Banking (Corporate Finance Group)](https://www.linkedin.com/jobs/view/4492730553/) — BMO
-- 📍 **Location:** Kelowna, British Columbia, Canada
-- 💰 **Salary:** $65,000.00 - $130,000.00
+### [Director EIAM Strategy &Technical Product Management (Global Security)](https://www.linkedin.com/jobs/view/4472226322/) — RBC
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Director, Operational Excellence](https://www.linkedin.com/jobs/view/4441062718/) — DECIEM | THE ABNORMAL BEAUTY COMPANY
+- 📍 **Location:** Etobicoke, Ontario, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Senior Director, Program Management](https://www.linkedin.com/jobs/view/4488843276/) — MDA Space
+- 📍 **Location:** Sainte-Anne-de-Bellevue, Quebec, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Senior Director, Business Enablement, Trust Co.](https://www.linkedin.com/jobs/view/4488003360/) — BMO
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $120,000.00 - $215,000.00
 - 🕒 **Posted:** 2026-11-30
