@@ -1,64 +1,60 @@
 # Company Portals — Executive Data, AI & Transformation Roles
-*Last updated: 2026-11-30 15:26 UTC*
+*Last updated: 2026-11-30 18:46 UTC*
 
-**14 new role(s)** since last run · 1239 total in current portal openings
+**14 new role(s)** since last run · 1236 total in current portal openings
 
-### [Director, Investment Product Platform](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Director--Investment-Product-Platform_R260027789) — BMO
-- 📍 **Location:** Toronto, ON, CAN
+### [Director of Human Resources](https://jobs.ashbyhq.com/AeroVect/d774db13-6d61-4abf-81c2-db264d44cc25) — Aerovect
+- 📍 **Location:** Toronto  - Remote
+- **Work mode:** Remote in-state eligible
 - 🕒 **Posted:** 2026-11-30
 
-### [National Director, Wills and POA](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/National-Director--Wills-and-POA_R260030133) — BMO
-- 📍 **Location:** Toronto, ON, CAN
+### [Director, Chapter Lead, Media Analytics](https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Director--Media-Analytics_2620722) — CIBC
+- 📍 **Location:** Toronto, ON
 - 🕒 **Posted:** 2026-11-30
 
-### [Director, Life Underwriting](https://jobs.canadalife.com/job/Canada-Director%2C-Life-Underwriting-ON/1454460933/) — Canada Life
-- 📍 **Location:** Canada, ON, CA
-- 🕒 **Posted:** 2026-11-04
+### [Senior Developer (Data Governance & Data Quality) - Vice President](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mississauga-Ontario-Canada/Senior-Developer--Data-Governance---Data-Quality----Vice-President_261012644) — CITI
+- 📍 **Location:** Mississauga Ontario Canada
+- 🕒 **Posted:** 2026-11-30
 
-### [Director, EHR (Epic) Excellence](https://jobs.lever.co/jobgether/ee3b95b3-f231-406a-a27e-72eae3f37ca0) — Jobgether
-- 📍 **Location:** Canada
+### [Senior Director - AMER Customer Success Management Leader](https://equinix.wd1.myworkdayjobs.com/en-US/External/job/New-York-City-Office-NYO1/Senior-Director---AMER-Customer-Success-Management-Leader_JR-164882) — Equinix
+- 📍 **Location:** New York City Office NYO1; Redwood City; Toronto; Dallas Infomart Office DAI
+- 🕒 **Posted:** 2026-11-30
+
+### [Senior Director, AI Product Management](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Senior-Director--AI-Product-Management_R-0000182550-1) — RBC
+- 📍 **Location:** TORONTO, Ontario, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Senior Director, Program Delivery](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Senior-Director--Program-Delivery_R-0000173777-1) — RBC
+- 📍 **Location:** TORONTO, Ontario, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Director, Strategy](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Director--Strategy_R-0000181211-1) — RBC
+- 📍 **Location:** TORONTO, Ontario, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Financial Reporting and Tax Compliance, Director (Bilingual FR/EN)](https://jobs-ca.pwc.com/ca/en/job/753446WD) — PwC Canada
+- 📍 **Location:** Quebec, Canada
 - **Work mode:** On-site
+- 🕒 **Posted:** 2026-09-15
+
+### [Director, Social & Content (contract)](https://builtintoronto.com/job/director-social-content-contract/12607585) — Dentsu Creative
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-11-30
 
-### [Head of Growth / Customer Acquisition (Prop Trading)](https://jobs.lever.co/jobgether/01ecf0f0-a71b-4a1a-8b33-8ae4f9528ce4) — Jobgether
+### [Senior Director, Information Security and Compliance](https://builtintoronto.com/job/senior-director-information-security-and-compliance/12607421) — Foundant Technologies
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Associate Director, Global Regulatory Strategy](https://builtintoronto.com/job/associate-director-global-regulatory-strategy/12605794) — Telix Pharmaceuticals Limited
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [VP, Software Engineering, Quality and Developer Experience - 11981](https://builtintoronto.com/job/vp-software-engineering-quality-and-developer-experience-11981/12604279) — Coupa
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Senior Director Media Services And Distribution Toronto As0930](https://summitsearchgroup.com/job/senior-director-media-services-and-distribution-toronto-on-as0930/) — Summit Search Group
 - 📍 **Location:** Canada
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-11-30
 
-### [Head of Search](https://jobs.lever.co/jobgether/d2693dc8-d5b7-4473-89d6-28cb90cecc8b) — Jobgether
+### [Executive Director Month Term Winnipeg W1389](https://summitsearchgroup.com/job/executive-director-18-month-term-winnipeg-mb-w1389/) — Summit Search Group
 - 📍 **Location:** Canada
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-11-30
-
-### [Head of Tech & Operations](https://jobs.lever.co/jobgether/8a0b8f41-cd27-4c68-a0b3-fa3cc2577821) — Jobgether
-- 📍 **Location:** Canada
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-11-30
-
-### [VP of Legal Engineering](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Canada-Toronto-Ontario/VP-of-Legal-Engineering_JREQ205506) — Thomson Reuters
-- 📍 **Location:** Canada, Toronto, Ontario
-- 🕒 **Posted:** 2026-11-30
-
-### [Associate Medical Director](https://stemhealth.applytojobs.ca/clinical/52722) — Stem Health
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** November 3
-
-### [Medical Director](https://stemhealth.applytojobs.ca/clinical/52721) — Stem Health
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** November 3
-
-### [Director of Alliances](https://builtintoronto.com/job/director-alliances/12602305) — Eon.io
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-11-30
-
-### [VP of Legal Engineering](https://builtintoronto.com/job/vp-legal-engineering/12391057) — Thomson Reuters
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-11-30
-
-### [Turnaround & Restructuring Senior Vice President](https://builtintoronto.com/job/turnaround-restructuring-senior-vice-president/12602246) — AlixPartners
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-11-30
-
-### [VP Product Innovation, Modern Campus](https://builtintoronto.com/job/vp-product-innovation-modern-campus/12601852) — Modern Campus
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-11-30
