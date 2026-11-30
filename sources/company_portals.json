@@ -54,8 +54,8 @@
     "awstrack.me"
   ],
   "counts": {
-    "companies": 407,
-    "pollable": 278,
+    "companies": 408,
+    "pollable": 279,
     "unresolved": 129
   },
   "companies": [
@@ -5387,6 +5387,19 @@
       "ats": "ashby",
       "slug": "benevity",
       "careers_url": "https://jobs.ashbyhq.com/benevity",
+      "source": "murat 2026-11-30",
+      "include": [],
+      "exclude": [],
+      "searches": [],
+      "enabled": true,
+      "resolution_status": "resolved"
+    },
+    {
+      "company": "Interac",
+      "archetype": "D",
+      "ats": "workday",
+      "slug": "",
+      "careers_url": "https://interac.wd3.myworkdayjobs.com/en-US/Interac",
       "source": "murat 2026-11-30",
       "include": [],
       "exclude": [],
