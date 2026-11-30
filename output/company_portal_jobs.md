@@ -1,8 +1,9 @@
 # Company Portals — Executive Data, AI & Transformation Roles
-*Last updated: 2026-11-29 22:55 UTC*
+*Last updated: 2026-11-30 02:16 UTC*
 
-**1 new role(s)** since last run · 1257 total in current portal openings
+**1 new role(s)** since last run · 1246 total in current portal openings
 
-### [Associate Director, Policy, Advocacy & Government Affairs, Canada](https://builtintoronto.com/job/associate-director-policy-advocacy-government-affairs-canada/12597621) — CSL
+### [Valuations Financial Instruments, Director](https://jobs-ca.pwc.com/ca/en/job/765279WD) — PwC Canada
 - 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-11-29
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-10-14
