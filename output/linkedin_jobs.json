@@ -1,32 +1,7 @@
 {
-  "scraped_at": "2026-11-30 04:16 UTC",
-  "total": 1,
+  "scraped_at": "2026-11-30 05:22 UTC",
+  "total": 0,
   "new_count": 0,
-  "jobs": [
-    {
-      "company": "O'Briens Corporate Group",
-      "title": "Director of Finance",
-      "location": "Kapuskasing, Ontario, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4495662861/",
-      "date_posted": "2026-11-30",
-      "salary": "",
-      "ats": "LinkedIn",
-      "description": "Company Description\nO'Briens Corporate Group is a growing organization that focuses on delivering high-quality services and solutions to its clients. The company values strong financial stewardship, operational excellence, and collaborative leadership across all business units. Team members are encouraged to contribute ideas, improve processes, and support long-term organizational growth. O'Briens Corporate Group offers opportunities for professional development and advancement, with an emphasis on integrity and accountability in all financial and business operations.\nRole Description\nThe Director of Finance is a full-time, on-site role based in Kapuskasing, ON, responsible for overseeing all financial activities of O'Briens Corporate Group. This role includes leading the preparation and analysis of financial statements, managing budgeting and forecasting processes, and ensuring accurate and timely financial reporting. The Director of Finance will monitor cash flow, support strategic financial planning, and provide insight and recommendations to senior leadership on business performance and risk management. Day-to-day responsibilities also involve maintaining internal controls, coordinating with external auditors, ensuring compliance with applicable regulations, and mentoring finance team members to support a high-performing, collaborative environment.\nQualifications\n\nStrong foundation in Finance, including experience leading corporate finance functions and supporting strategic decision-making.\nProficiency in Financial Planning and budgeting, including forecasting, cash flow management, and long-term financial modeling.\nExperience preparing and interpreting Financial Statements, with a focus on accuracy, compliance, and clarity for stakeholders.\nSolid background in Financial Reporting, including management reports, variance analysis, and board-level financial presentations.\nAdvanced Analytical Skills, with the ability to interpret complex financial data, identify trends, and recommend actionable solutions.\nRelevant post-secondary degree in Finance, Accounting, Business, or a related field; professional designation (CPA, CMA, CFA) is an asset.\nExperience managing and developing finance teams, with strong leadership, communication, and collaboration skills.\nDemonstrated ability to work on-site in Kapuskasing, ON, and partner effectively with cross-functional stakeholders and senior management.\n\nShow more\n\nShow less\n\nSeniority level\n\nDirector\n\nEmployment type\n\nFull-time\n\nIndustries\n\nBusiness Consulting and Services",
-      "work_mode": "On-site",
-      "work_mode_evidence": "description",
-      "geo_category": "Ontario",
-      "geo_label": "Ontario",
-      "geo_city": "Kapuskasing",
-      "geo_province": "ON",
-      "geo_lat": 49.41667,
-      "geo_lon": -82.43333,
-      "geo_distance_km": 675.8,
-      "geo_rank": 206758,
-      "geo_source": "posting-city",
-      "geo_confidence": "medium",
-      "geo_detail": "",
-      "geo_version": 1
-    }
-  ],
+  "jobs": [],
   "new_jobs": []
 }
