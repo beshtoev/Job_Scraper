@@ -1,6 +1,8 @@
 # 🟩 Glassdoor — Executive Data, AI & Transformation Roles
-*Last updated: 2026-11-30 16:11 UTC*
+*Last updated: 2026-11-30 17:54 UTC*
 
-**0 new role(s)** since last run · 57 total in last 24h
+**1 new role(s)** since last run · 3 total in last 24h
 
-No new roles since the last run.
+### [Head of Technology & Digital Product](https://www.glassdoor.ca/job-listing/j?jl=1010338726151) — Stem Health Inc.
+- 📍 **Location:** Toronto, Canada
+- 🕒 **Posted:** 2026-11-30
