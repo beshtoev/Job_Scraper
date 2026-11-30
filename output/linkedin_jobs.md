@@ -1,21 +1,42 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-11-30 10:12 UTC*
+*Last updated: 2026-11-30 10:50 UTC*
 
-**4 new role(s)** since last run · 10 total in last 1h
+**8 new role(s)** since last run · 14 total in last 1h
 
-### [Director, Software Development](https://www.linkedin.com/jobs/view/4479935781/) — Autodesk
+### [VP, Product & Engineering](https://www.linkedin.com/jobs/view/4443176386/) — Flywheel
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-11-30
 
-### [Area Vice President, Sales, Financial Services - CANADA ENTERPRISE](https://www.linkedin.com/jobs/view/4496334173/) — Salesforce Partner Canada
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Director, Software Development](https://www.linkedin.com/jobs/view/4479945393/) — Autodesk
+- 📍 **Location:** Montreal, Quebec, Canada
 - 🕒 **Posted:** 2026-11-30
 
-### [Private Equity Fund Administration - Vice President](https://www.linkedin.com/jobs/view/4207822318/) — JPMorganChase
+### [Director, Field Engineering](https://www.linkedin.com/jobs/view/4413350564/) — Databricks
 - 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $325,000—$395,000
 - 🕒 **Posted:** 2026-11-30
 
-### [Director, Ethics, Regulatory Compliance & Privacy (Bilingual)](https://www.linkedin.com/jobs/view/4496327512/) — FCC / FAC
-- 📍 **Location:** Alberta, Canada
+### [Director, Ethics, Regulatory Compliance & Privacy (Bilingual)](https://www.linkedin.com/jobs/view/4496321760/) — FCC / FAC
+- 📍 **Location:** Manitoba, Canada
+- 💰 **Salary:** $140,280 - $189,780
+- 🕒 **Posted:** 2026-11-30
+
+### [Director, Ethics, Regulatory Compliance & Privacy (Bilingual)](https://www.linkedin.com/jobs/view/4496329426/) — FCC / FAC
+- 📍 **Location:** Saskatchewan, Canada
+- 💰 **Salary:** $140,280 - $189,780
+- 🕒 **Posted:** 2026-11-30
+
+### [Director, Ethics, Regulatory Compliance & Privacy (Bilingual)](https://www.linkedin.com/jobs/view/4496313930/) — FCC / FAC
+- 📍 **Location:** Quebec, Canada
+- 💰 **Salary:** $140,280 - $189,780
+- 🕒 **Posted:** 2026-11-30
+
+### [Director, Ethics, Regulatory Compliance & Privacy (Bilingual)](https://www.linkedin.com/jobs/view/4496312986/) — FCC / FAC
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $140,280 - $189,780
+- 🕒 **Posted:** 2026-11-30
+
+### [Director, Ethics, Regulatory Compliance & Privacy (Bilingual)](https://www.linkedin.com/jobs/view/4496325588/) — FCC / FAC
+- 📍 **Location:** Ontario, Canada
 - 💰 **Salary:** $140,280 - $189,780
 - 🕒 **Posted:** 2026-11-30

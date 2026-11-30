@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-11-30 10:12 UTC",
+  "updated_at": "2026-11-30 10:50 UTC",
   "jobs": [
+    {
+      "company": "Flywheel",
+      "title": "VP, Product & Engineering",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4443176386/",
+      "date_posted": "2026-11-30",
+      "salary": "",
+      "ats": "LinkedIn",
+      "description": "Agency\n\nFlywheel\n\nJob Function\n\nData and Analytics\n\nJob Subfunction\n\nData Engineering\n\nJob Description\n\nVP Product and Engineering, Perpetua\n\nAbout Flywheel\n\nFlywheel’s suite of digital commerce solutions accelerate growth across all major digital marketplaces for the world’s leading brands. We give clients access to near real-time performance measurement and improve sales, share, and profit. With teams across the Americas, Europe and APAC we offer a career with real impact, endless growth opportunities and the support you need to be the best you can be.\n\nThe Opportunity\n\nPerpetua is the Challenger brand retail media platform within the Flywheel Commerce Network, and we are looking for a VP of Product and Engineering to own it end to end. Reporting to the General Manager of Perpetua, you will be the definitive product and engineering leader for the business accountable for the roadmap, the architecture, the team, and the outcomes. This is not a role that inherits a strategy and executes it. You will set the technical and product direction for a focused, high-leverage team and have the autonomy to move quickly, the backing of a global commerce network behind you, and a direct line to the GM to clear the path.\n\nRetail media is the fastest-growing corner of digital advertising, and the ground is shifting fast. Amazon and the other large retailers are now shipping their own AI agents that plan, build, and optimize campaigns natively inside their consoles. That raises the bar for what an independent platform has to do to stay essential, and it is exactly where Perpetua wins. Perpetua is built for the challenger brand and the agencies who serve them: the operators who cannot out-spend the category leader and have to out-execute instead. Perpetua works across Amazon, Walmart, Instacart, and more within the retail media landscape.\n\nWhat You'll Do\n\nOwn the complete product and engineering strategy for Perpetua, including roadmap prioritization, resource allocation, and business outcomes aligned to company KPIs.\n\nBuild and scale high-performing product and engineering teams, including hiring, mentoring, and developing leaders who drive innovation and operational excellence.\n\nPartner with executive leadership to define business strategy, manage P&L, and drive GTM initiatives.\n\nOwn the product end to end, from discovery through delivery, across Amazon, Walmart, Instacart, and emerging retail media networks.\n\nOwn system design and architecture for the platform; the GCP-hosted services and data pipelines that ingest and act on retail media data at scale, and the newer layer of AI inference, evaluation, and agent orchestration that increasingly sits on top of it.\n\nOwn Perpetua's AI strategy across its different forms from the machine-learning systems that already optimize and execute campaign decisions autonomously to the generative and agentic layer that plans, reasons, and explains in natural language, with a clear point of view on which approach is right for which problem.\n\nShape Perpetua’s platform strategy around the Model Context Protocol (MCP): both consuming external MCP servers (including retailers’ own) and exposing Perpetua’s capabilities as an MCP server, so that AI agents, ours and our customers’, can plan and transact against the platform directly.\n\nChampion an AI-native engineering culture, equipping the team with modern AI development tooling, Claude Code among them, and establishing the practices that let a focused team ship at a pace well above its headcount.\n\nSet the bar for engineering quality on code review, security, testing, and deployment and keep it high as the team adopts AI-assisted development, so that velocity and rigor rise together.\n\nIdentify and execute key technology initiatives, architectural improvements, and infrastructure investments that reduce technical debt and improve platform scalability.\n\nDrive product-market fit expansion and feature development through deep customer insights, competitive analysis, and market research.\n\nFoster a culture of innovation, ownership, and collaboration across product, engineering, design, and go-to-market teams.\n\nManage vendor relationships, third-party integrations, and platform partnerships critical to Perpetua's growth.\n\nDrive metrics-driven decision making by establishing KPIs, monitoring performance, and iterating on product and operational strategies.\n\nWho You Are\n\nA track record of leading both product and engineering, including 5+ years in senior leadership (VP, Director, or equivalent) owning a product line or business unit, not just a function.\n\nDeep technical credibility in full-stack development; comfortable making architecture calls and earning the trust of senior engineers. Direct experience with our stack (Python/Django, React/TypeScript) is an asset; the ability to go deep in any modern stack matters more.\n\nDemonstrated ability to define and execute product strategy that drives revenue growth, market expansion, and competitive differentiation.\n\nExpert-level knowledge of distributed systems design, cloud architecture (GCP/AWS), microservices, and data infrastructure at scale.\n\nGenuine fluency in building with AI; LLM-based product features, agentic workflows, and protocols like MCP. You should be opinionated about where AI creates real leverage and where it does not.\n\nBackground in retail media, digital advertising, ecommerce, or a comparable data-and-API-intensive B2B SaaS domain.\n\nProven ability to recruit, develop, and retain top engineering and product talent in competitive markets.\n\nExperience with cross-functional leadership spanning sales, customer success, marketing, finance and operations.\n\nTrack record of successful product launches, go-to-market strategies, and market expansion in competitive segments.\n\nExceptional communication skills (both strategic and tactical) with ability to influence stakeholders at all levels.\n\nStrong emphasis on customer obsession and user-centric design with demonstrated ability to translate customer insights into product strategy.\n\nSolid understanding of security, compliance, and data privacy requirements in regulated environments.\n\nExperience with agile methodologies, continuous delivery, and rapid iteration cycles.\n\n$180,000 CAD - $200,000 CAD\n\nOmnicom’s policy requires employees to work in the office for a minimum of three days a week, unless additional in-office days are directed by their agency or manager. Our objective is to increase this requirement over time, and many of our agencies as well as Omnicom’s corporate group already require five days of in-office attendance.\n\nOmnicom is committed to hiring and developing exceptional talent. We agree that talent is uniquely distributed, and we’re focused on developing inclusive teams that can bring the best solutions to everything we do. We strongly believe that celebrating what makes us different makes us better together. Join us—we look forward to getting to know you. We will process your personal data in accordance with our Recruitment Privacy Notice.\n\nLink to Recruitment Privacy Notice: https://www.omc.com/privacy-notice/\n\n,\n\n$180,000 CAD - $200,000 CAD\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nAdvertising Services",
+      "first_seen": "2026-11-30T10:50:10Z",
+      "work_mode": "On-site",
+      "work_mode_evidence": "description",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
     {
       "company": "Autodesk",
       "title": "Director, Software Development",
@@ -24,7 +49,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4479945393/"
+      ]
     },
     {
       "company": "FCC / FAC",
@@ -49,7 +77,14 @@
       "geo_source": "inferred",
       "geo_confidence": "low",
       "geo_detail": "only province AB stated",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4496312986/",
+        "https://www.linkedin.com/jobs/view/4496313930/",
+        "https://www.linkedin.com/jobs/view/4496321760/",
+        "https://www.linkedin.com/jobs/view/4496325588/",
+        "https://www.linkedin.com/jobs/view/4496329426/"
+      ]
     },
     {
       "company": "HelloFresh",
@@ -93530,7 +93565,11 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "salary": "$325,000—$395,000",
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4413350564/"
+      ]
     },
     {
       "company": "Djeholdings",
