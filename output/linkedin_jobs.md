@@ -1,27 +1,50 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-11-30 15:18 UTC*
+*Last updated: 2026-11-30 16:09 UTC*
 
-**5 new role(s)** since last run · 8 total in last 1h
+**11 new role(s)** since last run · 18 total in last 1h
 
-### [Vice President, Corporate Development & Innovation (18-Month Contract)](https://www.linkedin.com/jobs/view/4433122888/) — BCAA
-- 📍 **Location:** Burnaby, British Columbia, Canada
-- 💰 **Salary:** $180,000 to $210,000
+### [Research Director, IT Financial Management](https://www.linkedin.com/jobs/view/4472220161/) — Infotech
+- 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-11-30
 
-### [Management Consulting Director, Supply Chain Advisory](https://www.linkedin.com/jobs/view/4461692895/) — RSM Canada
+### [Vice President, Corporate Finance](https://www.linkedin.com/jobs/view/4487687610/) — MNP
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $123,000 - $225,800
+- 💰 **Salary:** $90,000–$140,000
 - 🕒 **Posted:** 2026-11-30
 
-### [Directeur.rice national.e des opérations_National Director of Operations](https://www.linkedin.com/jobs/view/4495962944/) — Groupe Scandinave
-- 📍 **Location:** Mont-Tremblant, Quebec, Canada
-- 🕒 **Posted:** 2026-11-30
-
-### [Director of Engineering](https://www.linkedin.com/jobs/view/4453143464/) — Lazer Technologies
+### [Head of Revenue](https://www.linkedin.com/jobs/view/4496348979/) — BeMo Academic Consulting
 - 📍 **Location:** Canada
-- 💰 **Salary:** $0 to $200
 - 🕒 **Posted:** 2026-11-30
 
-### [Head of Tech & Operations](https://www.linkedin.com/jobs/view/4495969739/) — Jobgether
+### [Head of Revenue Growth](https://www.linkedin.com/jobs/view/4496362211/) — BeMo Academic Consulting
 - 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Director, Estimating and Project Management (HVAC/Plumbing)](https://www.linkedin.com/jobs/view/4496345950/) — MT Talent Solutions Inc.
+- 📍 **Location:** Regional Municipality of Waterloo, Ontario, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Directeur(trice) principal(e) de l’architecture de solutions/Senior Director, Solution Architecture](https://www.linkedin.com/jobs/view/4463730413/) — McKesson
+- 📍 **Location:** Montreal, Quebec, Canada
+- 💰 **Salary:** $144,000 - $240,000
+- 🕒 **Posted:** 2026-11-30
+
+### [Director, EHR (Epic) Excellence](https://www.linkedin.com/jobs/view/4495966990/) — Jobgether
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Leader Procédés Méthode Outils Données  / Process, Methods, Tools, and Data Leader](https://www.linkedin.com/jobs/view/4461480027/) — Airbus Aircraft
+- 📍 **Location:** Montreal, Quebec, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Head of Platform Engineering](https://www.linkedin.com/jobs/view/4487154709/) — Canadian Bank Note Company, Limited
+- 📍 **Location:** Ottawa, Ontario, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Head of Cyber Risk and Compliance](https://www.linkedin.com/jobs/view/4495986125/) — Maple Leaf Foods Inc
+- 📍 **Location:** Mississauga, Ontario, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Directeur régional des technologies de l’information - Région de Montréal/Information Technology Regional Director - Montreal](https://www.linkedin.com/jobs/view/4487686860/) — MDA Space
+- 📍 **Location:** Sainte-Anne-de-Bellevue, Quebec, Canada
 - 🕒 **Posted:** 2026-11-30
