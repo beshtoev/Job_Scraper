@@ -54,8 +54,8 @@
     "awstrack.me"
   ],
   "counts": {
-    "companies": 405,
-    "pollable": 276,
+    "companies": 406,
+    "pollable": 277,
     "unresolved": 129
   },
   "companies": [
@@ -5367,6 +5367,19 @@
       "enabled": true,
       "resolution_status": "resolved",
       "careers_url": "https://saputo.wd5.myworkdayjobs.com/Saputo_External_Careers?locationCountry=a30a87ed25634629aa6c3958aa2b91ea"
+    },
+    {
+      "company": "Stem Health",
+      "archetype": "D",
+      "ats": "jazzhr",
+      "slug": "stemhealth.applytojobs.ca",
+      "careers_url": "https://stemhealth.applytojobs.ca/",
+      "source": "murat 2026-11-29",
+      "include": [],
+      "exclude": [],
+      "searches": [],
+      "enabled": true,
+      "resolution_status": "resolved"
     }
   ]
 }
