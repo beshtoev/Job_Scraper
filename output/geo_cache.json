@@ -34,6 +34,7 @@
       43.649652,
       -79.382332
     ],
+    "100 king street west, can; edmonton, ab, canada": null,
     "100 king street west, toronto, canada": [
       43.6487681,
       -79.3816921
@@ -512,6 +513,10 @@
       -73.5587317
     ],
     "can |  -friendly, ab, canada": null,
+    "can; edmonton, ab, canada": [
+      53.513781,
+      -113.539623
+    ],
     "can; prince george, bc, canada": [
       53.9679961,
       -122.8862452
