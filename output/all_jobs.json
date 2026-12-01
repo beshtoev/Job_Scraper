@@ -1,6 +1,709 @@
 {
-  "updated_at": "2026-12-01 15:22 UTC",
+  "updated_at": "2026-12-01 15:31 UTC",
   "jobs": [
+    {
+      "company": "Nobelia Wealth Inc",
+      "title": "Vice President, Portfolio Management, Investing & Oversight",
+      "location": "Toronto, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010339831880",
+      "date_posted": "2026-12-01",
+      "description": "The VP plays a critical leadership role in advancing the Wealth businesses’ digital strategy, improving advisor productivity, strengthening compliance by design…",
+      "salary": "$130k–$145k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "queens estate retirement home",
+      "title": "GM/Executive Director - Senior Living (North York)",
+      "location": "North York, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010341463975",
+      "date_posted": "2026-12-01",
+      "description": "Maintains Metta Lifestyles’ high standards of superior customer service while building and maintaining strong relationships with the local community, current…",
+      "salary": "$100k–$125k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "North York",
+      "geo_province": "ON",
+      "geo_lat": 43.7615,
+      "geo_lon": -79.4111,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "People Exchange",
+      "title": "Associate Vice President, Wealth Management (Sales Leadership), SISIP FINANCIAL",
+      "location": "Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010338733132",
+      "date_posted": "2026-11-30",
+      "description": "Lead the development and execution of national sales strategies, distribution and business-development strategies that create member value and deliver…",
+      "salary": "$105k–$150k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Canada (unspecified)",
+      "geo_label": "Canada (unspecified)",
+      "geo_city": "",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 599999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "only country stated",
+      "geo_version": 1
+    },
+    {
+      "company": "Onni Property Management Services Ltd",
+      "title": "Vice President, Information Technology",
+      "location": "Vancouver, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340234858",
+      "date_posted": "2026-12-01",
+      "description": "Bachelor’s degree in Computer Science, Information Technology, Engineering, or a related field, or equivalent experience; a Master’s degree or MBA is an asset.",
+      "salary": "$175k–$250k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Other Canada",
+      "geo_label": "Other Canada (BC)",
+      "geo_city": "Vancouver",
+      "geo_province": "BC",
+      "geo_lat": 49.2827,
+      "geo_lon": -123.1207,
+      "geo_distance_km": 3355.3,
+      "geo_rank": 433553,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Royal Canadian Mint",
+      "title": "Vice-President, Finance and Administration & CFO",
+      "location": "Ottawa, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340702241",
+      "date_posted": "2026-12-01",
+      "description": "As part of the Leadership Team of the Mint, participates in the development of the Corporation’s strategic direction, and leads the development of the five-year…",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Ontario",
+      "geo_label": "Ontario",
+      "geo_city": "Ottawa",
+      "geo_province": "ON",
+      "geo_lat": 45.4215,
+      "geo_lon": -75.6972,
+      "geo_distance_km": 349.5,
+      "geo_rank": 203495,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "BEST Books Inc.",
+      "title": "VP Finance",
+      "location": "Remote, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010339025417",
+      "date_posted": "2026-11-30",
+      "description": "Act as the senior finance lead for a portfolio of clients, advising owners and management teams on strategy, cash flow and profitability.",
+      "salary": "$82k–$96k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "work_arrangement": "Remote in-state eligible",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "Remote",
+      "work_mode_evidence": "title/location",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (Canada-wide)",
+      "geo_city": "",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 399999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "only country stated",
+      "geo_version": 1
+    },
+    {
+      "company": "Renaissance Repair and Supply",
+      "title": "VP of Finance & Administration",
+      "location": "Kanata, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340616326",
+      "date_posted": "2026-12-01",
+      "description": "Maintain sound technical accounting policies and standards (including revenue recognition), with strong discipline over cash, working capital, billing,…",
+      "salary": "$150k–$180k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Canada (unspecified)",
+      "geo_label": "Canada (unspecified)",
+      "geo_city": "Kanata",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 599999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Hotel Grand Pacific",
+      "title": "Director of Accounting",
+      "location": "Victoria, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010339778124",
+      "date_posted": "2026-12-01",
+      "description": "Valid provincial driver’s license. Alcohol awareness certification as required by local or provincial government agency. Reports to: Director of Finance.",
+      "salary": "$80k–$95k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Other Canada",
+      "geo_label": "Other Canada (BC)",
+      "geo_city": "Victoria",
+      "geo_province": "BC",
+      "geo_lat": 48.4284,
+      "geo_lon": -123.3656,
+      "geo_distance_km": 3384.8,
+      "geo_rank": 433848,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "The Nashville Takeover",
+      "title": "Director of Operations",
+      "location": "London, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010338726637",
+      "date_posted": "2026-11-30",
+      "description": "Strong understanding of organizational structure, employee performance, and leadership development. Take ownership of operational challenges, allowing the CEO…",
+      "salary": "$90k–$120k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Ontario",
+      "geo_label": "Ontario",
+      "geo_city": "London",
+      "geo_province": "ON",
+      "geo_lat": 42.9849,
+      "geo_lon": -81.2453,
+      "geo_distance_km": 169.8,
+      "geo_rank": 201698,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "ARS Responds Canada",
+      "title": "Director, Marketing",
+      "location": "North York, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010341557978",
+      "date_posted": "2026-12-01",
+      "description": "The Director oversees ARS’s marketing function, including brand implementation, digital marketing, content and communications, website and social media,…",
+      "salary": "$125k–$150k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "North York",
+      "geo_province": "ON",
+      "geo_lat": 43.7615,
+      "geo_lon": -79.4111,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "TD Bank",
+      "title": "Director, Digital Experience Design Strategy- Transaction Banking",
+      "location": "Toronto, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340301620",
+      "date_posted": "2026-12-01",
+      "description": "Design systems and people leadership: Govern and evolve shared design libraries, patterns, and standards; promote reuse, accessibility, and consistency; partner…",
+      "salary": "$150k–$185k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "TORONTO INTERNATIONAL FILM FESTIVAL",
+      "title": "Director, Major Gifts & Campaigns",
+      "location": "Toronto, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340172215",
+      "date_posted": "2026-12-01",
+      "description": "Oversee the development, execution, and performance of Beyond the Red Carpet, Share Her Journey, Annual and Intermediate Giving, and End-of-Year fundraising…",
+      "salary": "$90k–$130k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Onni Property Management Services Ltd",
+      "title": "Director of Operational Technology",
+      "location": "Vancouver, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340331593",
+      "date_posted": "2026-12-01",
+      "description": "This role may involve the use of artificial intelligence (AI) tools to support research, analysis, content development, design, reporting, or operational…",
+      "salary": "$125k–$175k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Other Canada",
+      "geo_label": "Other Canada (BC)",
+      "geo_city": "Vancouver",
+      "geo_province": "BC",
+      "geo_lat": 49.2827,
+      "geo_lon": -123.1207,
+      "geo_distance_km": 3355.3,
+      "geo_rank": 433553,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "KingFisher Boats Inc.",
+      "title": "Director of Finance",
+      "location": "Vernon, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340169570",
+      "date_posted": "2026-12-01",
+      "description": "Partner with the President and leadership team to develop and execute business strategy. Support strategic decisions related to pricing, product development,…",
+      "salary": "$130k–$160k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Canada (unspecified)",
+      "geo_label": "Canada (unspecified)",
+      "geo_city": "Vernon",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 599999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "London Stock Exchange Group",
+      "title": "Programme Director - Content Automation",
+      "location": "London, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010341528536",
+      "date_posted": "2026-12-01",
+      "description": "Success in this role requires strategic judgement, financial discipline and decisive programme leadership, together with the ability to manage complex…",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Ontario",
+      "geo_label": "Ontario",
+      "geo_city": "London",
+      "geo_province": "ON",
+      "geo_lat": 42.9849,
+      "geo_lon": -81.2453,
+      "geo_distance_km": 169.8,
+      "geo_rank": 201698,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Ontario Tech University",
+      "title": "Director, University Communications & Reputation",
+      "location": "Oshawa, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010339930002",
+      "date_posted": "2026-12-01",
+      "description": "Provide strategic oversight of campus-life and community-focused social media within the internal communications and engagement portfolio, working through the…",
+      "salary": "$129k–$162k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "GTA",
+      "geo_label": "GTA",
+      "geo_city": "Oshawa",
+      "geo_province": "ON",
+      "geo_lat": 43.8971,
+      "geo_lon": -78.8658,
+      "geo_distance_km": 47.5,
+      "geo_rank": 100475,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Stellantis Financial Services Canada",
+      "title": "Director, Risk Management - Canada",
+      "location": "Toronto, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340217339",
+      "date_posted": "2026-12-01",
+      "description": "This role requires personal initiative to develop pricing, portfolio analysis, risk reporting, data processing and a trail blazer for leadership within the team…",
+      "salary": "$160k–$210k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Resolution Staffing Inc",
+      "title": "Director of Finance",
+      "location": "Cobourg, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340003299",
+      "date_posted": "2026-12-01",
+      "description": "Experience providing financial guidance and strategic recommendations to senior leadership. Manage cash flow, working capital, and financial resources to ensure…",
+      "salary": "$125k–$130k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Canada (unspecified)",
+      "geo_label": "Canada (unspecified)",
+      "geo_city": "Cobourg",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 599999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "BMO Financial",
+      "title": "Director, Institutional Sales & Service",
+      "location": "Calgary, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010341064936",
+      "date_posted": "2026-12-01",
+      "description": "Engage respectfully with community leadership and governance structures while developing an understanding of community priorities, values, and long-term…",
+      "salary": "$105k–$215k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Other Canada",
+      "geo_label": "Other Canada (AB)",
+      "geo_city": "Calgary",
+      "geo_province": "AB",
+      "geo_lat": 51.0447,
+      "geo_lon": -114.0719,
+      "geo_distance_km": 2706.9,
+      "geo_rank": 427069,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "EBlock Inc.",
+      "title": "Director, National Accounts - Fleet, Lease & Lending",
+      "location": "Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340509565",
+      "date_posted": "2026-12-01",
+      "description": "A bachelor's degree in business or a related field, or equivalent experience. You'll own the full sale, from first conversation to first units sold.",
+      "salary": "$125k–$145k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Canada (unspecified)",
+      "geo_label": "Canada (unspecified)",
+      "geo_city": "",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 599999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "only country stated",
+      "geo_version": 1
+    },
+    {
+      "company": "Sixth Avenue Arbutus Management Corp.",
+      "title": "Director, Corporate and Development Accounting",
+      "location": "Vancouver, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340254811",
+      "date_posted": "2026-12-01",
+      "description": "Demonstrated experience with development or project accounting, including job costing, construction-in-progress, budgets, commitments, change orders, retainage,…",
+      "salary": "$150k–$170k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Other Canada",
+      "geo_label": "Other Canada (BC)",
+      "geo_city": "Vancouver",
+      "geo_province": "BC",
+      "geo_lat": 49.2827,
+      "geo_lon": -123.1207,
+      "geo_distance_km": 3355.3,
+      "geo_rank": 433553,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Finning International Inc.",
+      "title": "Director, Business Development - Data Centers",
+      "location": "Surrey, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340300921",
+      "date_posted": "2026-12-01",
+      "description": "Develop and execute a comprehensive business development strategy focused on the data center market. The successful candidate will build and strengthen…",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Other Canada",
+      "geo_label": "Other Canada (BC)",
+      "geo_city": "Surrey",
+      "geo_province": "BC",
+      "geo_lat": 49.1913,
+      "geo_lon": -122.849,
+      "geo_distance_km": 3336.8,
+      "geo_rank": 433368,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Royal Bank of Canada",
+      "title": "Director, Digital Product – Wealth Management Online",
+      "location": "Toronto, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010341014349",
+      "date_posted": "2026-12-01",
+      "description": "Strong capability in talent development, coaching, and organizational leadership. Foster a culture of strategic thinking, customer-centricity, and continuous…",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Empire Living Centre",
+      "title": "Sales Director",
+      "location": "North Bay, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010341557090",
+      "date_posted": "2026-12-01",
+      "description": "A valid driver’s licence and access to reliable transportation. Work with the Experience Coordinator on events, social media and community initiatives that…",
+      "salary": "$60k–$80k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Canada (unspecified)",
+      "geo_label": "Canada (unspecified)",
+      "geo_city": "North Bay",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 599999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "ABB Canada Inc",
+      "title": "Director of Product Marketing (Low Voltage)",
+      "location": "Saint-Laurent, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010341545256",
+      "date_posted": "2026-12-01",
+      "description": "Bachelor’s degree in engineering (preferred) or another relevant discipline; at least 12 years of experience, including 5 years in a management role, and…",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Canada (unspecified)",
+      "geo_label": "Canada (unspecified)",
+      "geo_city": "Saint-Laurent",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 599999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "BWX Technologies",
+      "title": "Director, DWM Project Support Services - CA Posting",
+      "location": "Chalk River, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340533167",
+      "date_posted": "2026-12-01",
+      "description": "Significant leadership experience within project management, project controls, PMO, project support services, or major project environments.",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T15:31:58Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Canada (unspecified)",
+      "geo_label": "Canada (unspecified)",
+      "geo_city": "Chalk River",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 599999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "",
+      "geo_version": 1
+    },
     {
       "company": "Canonical",
       "title": "OEM / IHV Alliances Sales Director",
@@ -224,7 +927,7 @@
       "location": "Saskatoon, Saskatchewan, Canada",
       "url": "https://www.linkedin.com/jobs/view/4496725637/",
       "date_posted": "2026-12-01",
-      "salary": "",
+      "salary": "$209k–$261k/yr",
       "ats": "LinkedIn",
       "first_seen": "2026-12-01T15:22:19Z",
       "work_mode": "",
@@ -240,7 +943,11 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "description": "As Cameco’s senior owner representative, you will set the project direction, lead governance, and integrate the owner, site and external delivery organizations…",
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010341311943"
+      ]
     },
     {
       "company": "CGI",
@@ -916,7 +1623,7 @@
       "company_url": "https://ca.indeed.com/cmp/Legacy-Supply-Chain-Services",
       "date_posted": "2026-11-30",
       "description": "Job Overview:\n\nLegacy Supply Chain is hiring a Director of Enterprise Sales \\- Warehousing to support our growing business units. Qualified candidates will be a results\\-oriented professional who is enthusiastic and has the ability to align with potential client needs while maintaining the integrity of our business core values. The Director of Enterprise Sales will focus on identifying, scoping, designing, and selling multiple channels, including dedicated distribution and transportation services to targeted industry verticals. This position includes a competitive salary and bonus plan with a comprehensive benefits package including RRSP Match with up to 4% company match.\nSchedule and Compensation:\n* Monday – Friday 8am to 5pm\n* Hybrid Schedule\n* $120,000\\-$150,000 CAD per year \\+ commission\n\n\nJob Details:\n**What to expect as a Director of Enterprise Sales:*** Act as lead on solution and pricing development on new business opportunities.\n* Cross\\-selling of other services within the company offering.\n* Develop relationships with decision makers within a targeted group of customers.\n* Understanding of warehouse management systems (WMS), inventory tracking systems and Transportation Management tools.\n* Act as lead player in developing formal presentations to customers at the executive level.\n* Ability to work independently and deliver results.\n* An expert in at least one area of the supply chain domains providing thought leadership and detailed solutions.\n* Ability to successfully present and influence customers through thought leadership to senior and mid\\-level managers.\n* Support sales calls, proposals, and participate in oral presentations.\n* Expand competencies across supply chain domains and apply to industry specific solutions.\n* Participate in developing creative thought leading solutions tailored to meet industry and customer needs.\n* Develop business cases and quantify change impact.\n* Help define and articulate differentiated value and competitive advantages.\n* Participate in providing consultative, on\\-site solutions development.\n* Collaborate with internal teams to develop and deliver effective business solutions.\n* Develop proactive and reactive business collateral (solutions to problems, RFP/RFI/Proposals/White Papers).\n* Participate in industry events, provide content to thought leadership speeches and papers to help increase vertical industry exposure\n* Other duties as assigned.\n\n**Qualifications:*** College degree, MBA preferred.\n* 5\\-10 years of progressive logistics / supply chain experience.\n* Minimum of 5 years selling dedicated warehousing/storage or distribution warehousing.\n* Deep understanding of one or more of the following verticals: High Tech, Consumer Products, Life Sciences (Health Care), Industrial/Mfg., Retail and Food \\& Beverage.\n* Consulting experience or experience in consultative sales approach.\n* Strong interpersonal skills / team player.\n* Strong team building skills.\n* Keen ability to articulate concepts both verbally and through written documentation.\n* Keen ability to think creatively, integrates ideas, and develops effective solutions.\n* Ability to manage multiple activities at one time.\n* Strong computer skills.\n* Strong communication skills.\n* Ability to influence customer’s decision process through creative solution development.\n* Ability to Travel 50%\\-75%.\n\n**Why Legacy Supply Chain?*** **Competitive Pay**: Highly competitive wages\n* **Retirement Support**: RRSP with top match percentage in the industry\n* **Job Skills Development**: On\\-the\\-job supply chain skills development, in person and online training\n* **Leadership Development**: Programs to prepare future supply chain leaders including new manager training and Leadership Excellence Summit\n* **Career Opportunities**: Build a career path at a growing company that focuses on development, succession planning, and HIPO identification\n\n\nAbout Legacy Supply Chain:\n\nLEGACY Supply Chain Services is a privately\\-owned 3PL specializing in providing full\\-service solutions that are flexible and customizable, designed to adapt quickly to the demands of your business and an ever\\-changing economic landscape.  \n\nWe have a team of professionals with years of experience designing, building and implementing high\\-performing supply chain and logistics solutions.  \n\nFor more information about LEGACY, visit https://legacyscs.com\nThe Company welcomes and encourages applications from people with disabilities.\nAccommodations are available upon request for candidates taking part in all aspects of the selection process.\nLegacy does not use Artificial Intelligence (AI) to screen, assess or screen applicants.  \n\nNote: This position is a new position  \n\nLegacy Supply Chain is an equal opportunity employer. Legacy Supply Chain does not discriminate based on race, color, religion, sex, national origin, veteran, disability, age, sexual orientation, gender identity, or any other characteristic protected by law.",
-      "salary": "",
+      "salary": "$120k–$150k/yr",
       "salary_source": "",
       "salary_currency": "",
       "job_type": "fulltime",
@@ -938,7 +1645,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010341218145"
+      ]
     },
     {
       "company": "The CSL Group",
@@ -1127,7 +1837,7 @@
       "company_url": "https://ca.indeed.com/cmp/Loblaw",
       "date_posted": "2026-12-01",
       "description": "Come make your difference in communities across Canada, where authenticity, trust and making connections is valued – as we shape the future of Canadian retail, together. Our unique position as one of the country's largest employers, coupled with our commitment to positively impact the lives of all Canadians, provides our colleagues a range of opportunities and experiences to help Canadians Live Life Well®.  \n\n  \n\nAt Loblaw Companies Limited, we succeed through collaboration and commitment and set a high bar for ourselves and those around us. Whether you are just starting your career, re\\-entering the workforce, or looking for a new job, this is where you belong.\n\n\nThe Sr. Category Director has ultimate accountability for the sales, market share, shrink and EBIT of a category(ies) across all formats and is responsible for understanding and driving their business end\\-to\\-end from strategy to tactics. The Sr. Category Director will coach, mentor and develop their team and provide them direction in planning, vendor management, product assortment, space allocations, pricing and promotion in support of overall group objectives and all functions that impact financial objectives. The incumbent will liaise with various internal and external stakeholders and teams in order to achieve category objectives, including but not limited to Marketing, Finance, Promotions \\& Allocations, Brands, Operations \\& Vendors.\n\n **Accountabilities:**\n\n* Ensure your team of Category Directors’ product assortment, sales and buying plans are in place to support the achievement of individual category and roll up targets.\n* Develop, monitor and manage within annual category budgets in order to achieve national category P\\&L and GMROI for assigned category(ies), including inventory carrying costs.\n* Responsible for weekly Category reports and LE’s by category including Other Vendor Income.\n* Implement product assortment, sales and buying plans, while advocating for their customers’ needs, in order to achieve category targets and review implementation throughout the year, adjusting as required to meet targets.\n* Work with control label brand team to develop innovative and differentiated products that grow the brand and help to achieve overall strategy, sales and market share.\n* Deliver against control label objectives in order to achieve annual sales, market share and profit objectives.\n* Develop and communicate merchandising direction for each retail format for assigned category(ies).\n* Develop and implement promotions and programs for the assigned category(ies).\n* Lead weekly store tours\n* Coach, develop and mentor direct reports. This includes explicit consideration of on\\-the\\-job training needs for each colleague, arranging appropriate training, providing timely feedback and overseeing colleague development.\n* Collaboratively plan activities and develop strong relationships with the vendor community in order to maximize sales \\& profit.\n* Build strong, collaborative relationships and leverage all key stakeholders to invest in their business for growth ahead of market.\n* Take full ownership of all key decisions and results, has a passion for their business and a desire to develop their team to similar vision\n* Attend and participate in other meetings as required (JBP, Merch Readiness, Blue Print to Sell, IR etc.)\n* Other duties as assigned.\n\n **Role Requirements:**\n\n* 5\\-7 years of business experience in marketing, merchandising or pricing role\n* Excellent communicator up, down and across the enterprise\n* Strong Financial Acumen and experience managing P\\&L statements\n* A strong understanding of the market and competitive landscape in order to recognize and capitalize on opportunities\n* Proven strength in having a ‘customer lens’ in all decision making process\n* Proven ability to develop short and long term plans in line with corporate strategies\n* Progressive and innovative: aggressively seeks out opportunities to improve competitiveness and demonstrates an innovative spirit.\n* Ability to gather and synthesize customer, competitor and market insight and information\n* Strong data management and analytical skills with strict attention to detail and the ability to develop business insights and effectively communicate them to the business\n* Creative problem solver and strategic thinker with a strong work ethic\n* Proven ability to deliver results in a high\\-pressure environment with the ability to set priorities and meet challenging deadlines.\n* An effective change agent who possesses the influencing skills needed to help the organization adopt new ways of thinking and to embrace more sophisticated business tools\n* Ability to coach and mentor direct reports and team with a focus on Colleague Development\n* Post\\-secondary education (university or professionally accredited college) or equivalent experience\n\n\nOur commitment to Sustainability and Social Impact is an essential part of the way we do business, and we focus our attention on areas where we can have the greatest impact. Our approach to sustainability and social impact is based on three pillars – Environment, Sourcing and Community – and we are constantly looking for ways to demonstrate leadership in these important areas. Our CORE Values – Care, Ownership, Respect and Excellence – guide all our decision\\-making and come to life through our Blue Culture. We offer our colleagues progressive careers, comprehensive training, flexibility, and other competitive benefits – these are some of the many reasons why we are one of Canada’s Top Employers, Canada’s Best Diversity Employers, Canada’s Greenest Employers \\& Canada’s Top Employers for Young People.\n\n\nIf you are unsure whether your experience matches every requirement above, we encourage you to apply anyway. We are looking for varied perspectives which include diverse experiences that we can add to our team.  \n\n  \n\nWe have a long\\-standing focus on diversity, equity and inclusion because we know it will make our comp",
-      "salary": "",
+      "salary": "$170k–$220k/yr",
       "salary_source": "",
       "salary_currency": "",
       "job_type": "fulltime",
@@ -1149,7 +1859,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340922968"
+      ]
     },
     {
       "company": "CloudKettle, a Bell Canada company",
@@ -1282,7 +1995,7 @@
       "req_id": "",
       "date_posted": "2026-12-01",
       "date_seen": "2026-12-01T07:15:01Z",
-      "description": "",
+      "description": "The Director will lead design and modernization of the enterprise risk register, establish risk data standards and controls, develop KRI and risk appetite…",
       "is_remote": null,
       "department": "",
       "ats": "Builtin",
@@ -1302,7 +2015,11 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "salary": "$143k–$152k/yr",
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340236769"
+      ]
     },
     {
       "company": "L'Occitane En Provence",
@@ -1444,7 +2161,11 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "description": "Leadership Track: Minimum of 5 years of demonstrated people leadership and management experience, with a proven track record of coaching teams, navigating…",
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340835927"
+      ]
     },
     {
       "company": "Sectigo",
@@ -1476,6 +2197,7 @@
       "work_arrangement": "Remote in-state eligible",
       "duplicate_urls": [
         "https://ca.indeed.com/viewjob?jk=17e4c6e33e5ea1d6",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340742091",
         "https://www.linkedin.com/jobs/view/4496709049/"
       ]
     },
@@ -1725,7 +2447,7 @@
       "req_id": "",
       "date_posted": "2026-12-01",
       "date_seen": "2026-12-01T04:08:06Z",
-      "description": "",
+      "description": "In this role, you will act as the technical authority and strategic business partner to regional sales leadership, driving pre-sales execution, architecting…",
       "is_remote": null,
       "department": "",
       "ats": "Builtin",
@@ -1745,7 +2467,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340569397"
+      ]
     },
     {
       "company": "Antares Capital LP",
@@ -1847,7 +2572,7 @@
       "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340317200",
       "date_posted": "2026-12-01",
       "description": "Professional learning and development in project delivery, infrastructure development, program management, business planning, commercial management, healthcare…",
-      "salary": "",
+      "salary": "$185k–$215k/yr",
       "salary_source": "",
       "salary_currency": "CAD",
       "ats": "Glassdoor",
@@ -2189,7 +2914,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010341189792"
+      ]
     },
     {
       "company": "ATB Financial",
@@ -2214,7 +2942,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340286735"
+      ]
     },
     {
       "company": "Raymond James Ltd.",
@@ -2264,7 +2995,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340558278"
+      ]
     },
     {
       "company": "Scotiabank",
@@ -2289,7 +3023,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010339933545"
+      ]
     },
     {
       "company": "Recruit Action inc.",
@@ -2550,7 +3287,7 @@
       "company_url": "https://ca.indeed.com/cmp/Bmo-Financial-Group",
       "date_posted": "2026-11-30",
       "description": "Application Deadline:\n\n\n01/15/2027\nAddress:\n\n\n100 King Street West\nJob Family Group:\n\n\nStrategy \\& Change\nThe Managing Director, Strategic Workforce Planning, is the enterprise process owner accountable for designing, building, and executing BMO's Strategic Workforce Planning capability. Acting as a strategic thought partner to the COOs, CFOs, and CHROs of each business group and function, the role integrates human capital, financial planning, enterprise strategy, skills and development, procurement, and real estate to ensure BMO has the right workforce, with the right skills, in the right locations, at the right cost, over the right time horizon. The role embeds decision discipline, transparent trade\\-offs, and rigorous performance tracking so workforce decisions advance enterprise priorities and productivity goals.  \n\n\n\n  \n\n**Essential Job Functions**\n\n  \n\n**Methodology and Planning**\n\n* Owns and continuously evolves BMO's enterprise Strategic Workforce Planning methodology, frameworks, tools, and standards, seeking regular feedback to ensure they remain relevant, practical, and useful.\n* Designs a multi\\-horizon SWP framework (short, mid, long term) aligned to BMO's A30 strategy, business plans, and financial forecasts.\n* Leads the annual SWP planning process, integrated with the strategy and financial planning cycles, identifying where future demand differs from existing workforce capacity or capability.\nLeads integration of SWP with location strategy initiatives (ex. BMOs North America and Global footprint), in conjunction with business, workforce transformation, real estate and procurement  \n* \n\n  \n\n**Partnership**\n\n* Partners with Enterprise Strategy and Finance to translate strategic priorities into workforce and capability implications and ensure on\\-strategy resource allocation.\n* Acts as a strategic thought partner to the COOs, CFOs, and CHROs of each business group and function, providing an enterprise lens on workforce plans and financial forecasts.\nPartners with Corporate Real Estate to inform location strategy, space planning, hybrid work, and footprint optimization.  \n* \n\n  \n\n**Governance and Decisions**\n\n* Establishes the SWP Resource Planning and Forecasting operating model, including roles, decision rights, governance forums, and escalation paths, aligned with enterprise decision\\-making frameworks.\nDefines and scopes workforce initiatives with investment\\-benefits business cases to ensure decisions are based on a full understanding of cost, cross\\-impacts, and anticipated benefits.  \n* \n\n  \n\n**Performance Management**\n\n* Accountable for allocated labour productivity improvement targets: sets clear leading and lagging metrics, tracks progress transparently with regular reporting to the Executive Committee and at QPRs, diagnoses what's working, what's not, and why, and recommends corrective actions or resource reallocation as needed.\nCompares workforce plan projections to actuals and improves forecast accuracy over time.  \n* \n\n  \n\n**Insight and Adoption**\n\n* Leverages internal and external labour market data, competitive moves, and industry best practices to identify workforce risks and opportunities.\n* Translates complex data into clear insights and executive\\-ready recommendations, including materials for the Executive Committee, Board, and other senior forums.\nDrives enterprise adoption of Strategic Workforce Planning through leader workshops, reporting, tracking, and monitoring.  \n* \n\n  \n\n**Risk Management**\n\nWithin the mandate of this role, promotes and supports the Bank’s risk culture including ensuring employees understand their accountabilities for risk\\-taking activities, promoting an environment of open communication and effective challenge, and establishing the “tone from the top” through leading by example.  \n\n* \n\n  \n\n**People / Culture Leadership**\n\n* Role models driving simplicity and productivity enhancements for optimization across groups, driving continuous improvement on key measures.\n* Activates our winning culture, aligned with Purpose. Ignites engagement by aligning our culture to our strategy and fueling exceptional execution.\n* Fosters an inclusive environment for all employees by eliminating barriers to inclusion.\n* Develops leaders, plans for succession, and fosters a high\\-performance culture.\n* Drives top talent acquisition and retention, developing organizational capabilities to drive competitive advantage.\n* Leads and mentors a team with diverse risk and business experience, skills, and orientation.\n* Leads, promotes, and reinforces the Bank’s Ambition; personally, role models One Bank leadership; drives sustainable improvements in customer loyalty and business growth; adheres and supports enterprise customer experience and brand standards.\n* Enterprise mindset with strong systems thinking\n* Ability to translate strategy into practical execution\n* Comfort navigating ambiguity and complexity\n* High credibility and executive presence\nStrong change leadership and influence without authority  \n* \n\n  \n\n**Qualifications and Key Skills**\n\n  \n\n* 10\\+ years of progressive experience in workforce planning, human capital strategy, finance, consulting, strategy, or related disciplines within a large, complex organization.\n* Strategic Operator\n* Proven strategic thinker with a well\\-established track record of turning complex business challenges into clear, executable strategies that drive impact.\n* Enterprise Mindset\n* Skilled at influencing across silos to drive enterprise\\-first outcomes; able to align diverse stakeholders to shared goals without formal authority.\n* Analytical Excellence\n* Exceptional ability to synthesize financial, customer, competitor, and operational data into actionable insights.\n* Change Leadership \\& ‘EQ’\n* Excels when leading in high\\-change, high\\-ambiguity environments; strong emotional intelligence to navigate executive dynamics and build trust.\n* Communication \\& Influence\n* Clear, concise communicator with the presence an",
-      "salary": "",
+      "salary": "$170k–$215k/yr",
       "salary_source": "",
       "salary_currency": "",
       "job_type": "fulltime",
@@ -2572,7 +3309,10 @@
       "geo_source": "posting-address",
       "geo_confidence": "high",
       "geo_detail": "100 King Street West",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340255497"
+      ]
     },
     {
       "company": "BMO Financial Group",
@@ -2583,7 +3323,7 @@
       "company_url": "https://ca.indeed.com/cmp/Bmo-Financial-Group",
       "date_posted": "2026-11-30",
       "description": "Application Deadline:\n\n\n12/27/2026\nAddress:\n\n\n33 Dundas Street West\nJob Family Group:\n\n\nAudit, Risk \\& Compliance\n*\\#FutureOfRetailLending*\n\n**Join a pioneering team shaping the future of Canadian Retail Credit Strategies.**  \n\n  \n\nWe’re building next\\-generation, end\\-to\\-end credit solutions that span the entire lifecycle—from acquisition and account management to collections—anchored in a holistic **Lending Decision Strategy** and aligned with **Canadian Personal \\& Business Banking (P\\&BB)** priorities.\n  \n\nOur approach combines cutting\\-edge decisioning software, advanced decision trees, and innovative credit models to deliver smarter, faster, and more customer\\-centric outcomes. This is your opportunity to influence credit cycles using modern modeling techniques and best\\-in\\-class decisioning applications, all within a high\\-performance, customer\\-focused environment.\n  \n\nIf you’re passionate about leveraging data, technology, and strategy to transform lending decisions and drive meaningful impact across Canadian P\\&BB, this is the team for you.\n\n\nThe **Director, Collections Strategy \\& Performance** owns the future direction, development, and execution of BMO’s Collections strategies across the Unsecured Lending, Real Estate Secured Lending (RESL), and Business Banking portfolios. This leader is accountable for building a next‑generation collections ecosystem one that leverages advanced analytics, modern decisioning tools, and best‑in‑class scores/models to proactively manage delinquency, reduce losses, optimize recoveries, and elevate the customer experience.\n\n\nAs a designated model user, the Director provides strategic direction on the models, scores, and analytical signals that drive differentiated risk segmentation and treatment design. They partner closely with collections operations and modeling to ensure that models are effectively used, continuously improved, and aligned to portfolio needs while also ideating new tools and signals to drive performance uplift.\n\n\nThe Director plays a key leadership role in shaping enterprise collections strategy, fostering innovation, strengthening operational execution, and steering the organization toward modern, data‑driven, customer‑centric recovery practices.  \n\n\n\n**Key Responsibilities**\n\n**Strategy Leadership \\& Future\\-State Design**\n\n* **Own the end‑to‑end collections strategy roadmap** , setting the future direction for treatment design, prioritization, and capability development across all retail credit portfolios.\n* **Drive modernization of Collections** by championing advanced analytics, automation, new segmentation tools, and digital engagement strategies.\n* **Define forward\\-looking requirements** for decision engines, workflow platforms, and analytical tools to enhance risk segmentation and operational effectiveness.\n\n**Model Use, Analytics \\& Risk Differentiation**\n\n* Serve as a primary model user, directing how models, scores, and risk signals are applied across pre‑delinquency, early‑stage, late‑stage, and recoveries strategies ensuring the are aligned with account management tactics for an integrated customer lifecycle approach.\n* Collaborate with model development teams to ensure effective model design, calibration, and operational use, providing strategic input into new or enhanced collections models.\n* Identify and champion new analytical tools, behavioural scores, challenger models, and alternative data sources that improve predictiveness and performance.\n* Ensure all strategies are designed with strong measurement frameworks, including predictive score monitoring, segmentation effectiveness, and treatment lift analysis.\n\n**Pre‑Delinquency, Treatment \\& Controls Design**\n\n* Continuous improvement of pre‑delinquency interventions that balance customer experience with strong repayment outcomes.\n* Design treatment paths and controls informed by behavioural segmentation, customer attributes, risk level, and operational capacity.\n* Develop differentiated strategies digital, agent‑led, settlement, hardship, and collections offers to maximize recovery and reduce roll rates.\n\n**Performance Management \\& Optimization**\n\n* Continuously monitor strategy performance, diagnosing under‑ or over‑performance and implementing real‑time corrective actions.\n* Lead A/B and multivariate testing approach to refine strategies, operational processes, and customer interaction approaches.\n* Assess and forecast capacity, staffing, and technological needs based on portfolio trends and macroeconomic conditions, ensuring alignment with Collections Operations.\n\n**Recoveries Strategy \\& Loss Mitigation**\n\n* Own the strategic framework for recoveries, including in‑house recoveries, third‑party agencies, debt sales, and legal channels.\n* Optimize inventory levels, recovery allocation, and agency performance to maximize net recoveries.\n\n**Governance, Risk Alignment \\& Reporting**\n\n* Ensure all strategies align with risk appetite, regulatory requirements, and 2LOD oversight.\n* Present strategy insights, emerging trends, and performance results to senior leadership, forums, and risk committees.\n* Lead remediation and root‑cause‑based strategy adjustments to address operational gaps or control issues.\n\n**Leadership, Culture \\& Talent Development**\n\n* Build and lead a high‑performing collections strategy team with deep analytical, risk, and business expertise.\n* Foster a culture of inclusion, innovation, accountability, and continuous learning.\n* Develop successors, mentor emerging leaders, and strengthen functional capabilities across the team.\n\n**Qualifications**\n\n* **10\\+ years of progressive experience** in Credit Risk, Collections Strategy, Portfolio Management, or related retail lending domains.\n* Strong understanding of **collections lifecycle management** across pre‑delinquency, early‑stage, late‑stage, and recoveries, ideally within a large financial institution.\n* Proven ability to serve as a **designated model user** , translating model outputs",
-      "salary": "",
+      "salary": "$120k–$215k/yr",
       "salary_source": "",
       "salary_currency": "",
       "job_type": "fulltime",
@@ -2605,7 +3345,10 @@
       "geo_source": "posting-address",
       "geo_confidence": "high",
       "geo_detail": "33 Dundas Street West",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340255470"
+      ]
     },
     {
       "company": "Onni Group",
@@ -2666,7 +3409,8 @@
       "geo_version": 1,
       "direct_url": "https://builtintoronto.com/job/vice-president-enterprise-applications/12617846",
       "duplicate_urls": [
-        "https://builtintoronto.com/job/vice-president-enterprise-applications/12617846"
+        "https://builtintoronto.com/job/vice-president-enterprise-applications/12617846",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340255215"
       ]
     },
     {
@@ -2782,7 +3526,8 @@
       "direct_url": "https://jobs.scotiabank.com/job/Toronto-Director%2C-Strategic-Business-Initiatives-Toronto-ON-M5H-4A9/608533117/",
       "work_arrangement": "On-site",
       "duplicate_urls": [
-        "https://ca.indeed.com/viewjob?jk=8d32a49793c99519"
+        "https://ca.indeed.com/viewjob?jk=8d32a49793c99519",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340376787"
       ]
     },
     {
@@ -2883,7 +3628,10 @@
       "geo_source": "inferred",
       "geo_confidence": "low",
       "geo_detail": "only province ON stated",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340455253"
+      ]
     },
     {
       "company": "The Mason Group - Strategic Search Partners",
@@ -2981,6 +3729,7 @@
       "geo_version": 1,
       "duplicate_urls": [
         "https://builtintoronto.com/job/head-engineering/12619987",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340069327",
         "https://www.linkedin.com/jobs/view/4496224887/"
       ]
     },
@@ -3017,6 +3766,7 @@
       "geo_detail": "",
       "geo_version": 1,
       "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340041848",
         "https://www.linkedin.com/jobs/view/4496528779/"
       ]
     },
@@ -3029,7 +3779,7 @@
       "company_url": "https://ca.indeed.com/cmp/Bells-of-Steel",
       "date_posted": "2026-11-30",
       "description": "**About Bells of Steel Inc.**\n\n\nAt Bells of Steel, our mission is to make fitness and strength training approachable, affordable, and fun. We design and manufacture high\\-quality strength and exercise equipment for home gym owners and fitness professionals, helping people of all experience levels achieve their goals.\n\n\nWe’re not your typical fitness equipment brand. We’re down\\-to\\-earth, a little cheeky, and focused on making fitness more rewarding and less intimidating. If you enjoy a fast\\-paced, no\\-BS environment and want to help shape the future of strength training, you’ll fit right in.\n\n **Our Core Values: A.C.T.**\n\n**Adaptability – Raise the Bar**  \n\nWe challenge the status quo, learn quickly, and continuously improve. We embrace change, seek better ways of working, and take initiative to drive results.\n\n**Customer Centricity – Always Spot the Customer**  \n\nEverything we do is focused on helping our customers succeed. We lead with empathy, build trust through action, and create value for both external and internal customers.\n\n**Teamwork – We Win Together**  \n\nWe operate with honesty, transparency, trust, and respect. We collaborate openly, take shared ownership of outcomes, and succeed as a team.\n\n**About Bells of Steel Inc.**\n-----------------------------\n\n\nWe’re a rapidly growing e\\-commerce company that designs and sells strength equipment across Canada, the USA, the UK, Australia, and now Europe, starting with Germany. We compete with the biggest names in the industry by moving fast, listening to customers, and building products that punch above their weight.\n\n\nOur purpose is to make strength training accessible to all, and have fun doing it. Our 10\\-year target is 1 million customers made stronger, and over the next three years we’re growing to $50 million USD in annual revenue.\n\n\nAs we continue to grow, we're looking for a **Director of Marketing** to own how Bells of Steel reaches, wins, and keeps customers in every market we serve.\n\n\nThis is a strategic leadership role responsible for deciding **where we show up, what we say, and how every marketing dollar earns its place.**\n\n\nYou'll own our marketing strategy, brand positioning, channel and campaign calendar, paid media strategy, creative strategy and testing, and the marketing Scorecard. You'll work closely with our founder, e\\-commerce, product, sales, customer service, finance, and our international teams to turn great products into growth.\n\n\nYou'll lead a marketing team of about 16 people across marketing operations, retention, affiliates and partnerships, social and community, creative and video, and paid search and paid social. You don't need to do it all yourself, but you need to be strong enough in each area to coach your channel owners and hold them to a high standard.\n\n\nThis is an **AI\\-first role**. Over your first year, you'll lead an AI transformation across marketing: upgrading and replacing manual workflows with AI, and working with our in\\-house developers to build our own tools that outperform the paid software we use today.\n\n\nIf you're someone who reads a Scorecard like a story, moves budget toward what works and away from what doesn't, and can build a brand that real lifters trust, we'd love to meet you.\n\n\nThis is a hybrid role based in Calgary, with about half your time in the office and half working from home. Your office days are where the best marketing happens: in the photo studio for a shoot, on the showroom floor talking to customers, walking over to the product team to plan a launch, and lifting on the equipment you're selling.\n\n\nRelocation support is available for the right candidate.\n\n**What You'll Be Doing**\n========================\n\n**Marketing Strategy \\& Brand Positioning**\n-------------------------------------------\n\n* Own the 1–3 year marketing strategy, tied to our company goals of $50M USD revenue by 2029 and 1 million customers made stronger.\n* Own our brand positioning across every market, built on our three uniques: maximum training value per square foot, function over hype, and real people with real strength.\n* Grow our reach with former lifters, practical beginners, parents, and professionals without losing the core lifters who built the brand.\n* Make sure our customer journey, from discovery to setup to training, and our 30\\-day money back guarantee show up consistently in every customer touchpoint.\n\n**Leadership**\n--------------\n\n* Lead, coach, and develop the Marketing team (\\~16 people) using EOS principles.\n* Create clarity around priorities, accountability, and execution, with KPIs for every seat.\n* Give every Quarterly Goal a definition of done, milestones and an owner at the start of the quarter.\n* Bring in outside experts where we are weak, and check their work before it ships.\n* Build a high\\-performing team capable of making excellent marketing decisions without constant executive involvement.\n\n**AI Transformation**\n---------------------\n\n* Work AI\\-first, and set the standard for how the marketing team uses AI to plan, create, analyze, and report.\n* Lead a 12\\-month AI transformation across marketing: map every manual workflow, then upgrade it or replace it with AI.\n* Partner with our in\\-house developers to build internal tools that work better than our paid SaaS stack, and retire subscriptions once the replacement is proven.\n* Measure the results in hours saved, output per person, and software spend cut, and report them on the marketing Scorecard.\n* Coach every member of the team to work AI\\-first, and develop an AI champion within marketing.\n\n**Paid Media Strategy**\n-----------------------\n\n* Own paid media strategy across Google, Meta, Amazon, Reddit, and display.\n* Set targets for return on ad spend, acquisition cost, and new customer growth, and hold channel owners to them.\n* Make sure creative, landing pages, and offers work together from the first click to checkout.\n\n**Scorecard, Performance \\& Budget**\n------------------------------------\n\n* Own the marketin",
-      "salary": "",
+      "salary": "$110k–$145k/yr",
       "salary_source": "",
       "salary_currency": "",
       "job_type": "fulltime",
@@ -3051,7 +3801,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340218276"
+      ]
     },
     {
       "company": "Our Place Peel",
@@ -3084,7 +3837,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340184596"
+      ]
     },
     {
       "company": "Disability Can",
@@ -3282,6 +4038,7 @@
       "geo_version": 1,
       "salary": "$2 to $300",
       "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340300844",
         "https://www.linkedin.com/jobs/view/4496542728/"
       ]
     },
@@ -3712,7 +4469,7 @@
       "company_url": "https://ca.indeed.com/cmp/Humber-College",
       "date_posted": "2026-11-30",
       "description": "Director, Financial Planning \\& Performance \\- Financial Services \\- FT Admin \\- (37592\\)**Description**\n---------------\n\n **Find Your Spot at Humber**  \n\nAt Humber, our career paths open up a world of infinite possibilities for you to explore. People are at the heart of the Humber experience. Here, every day we work shoulder to shoulder to deliver excellence, and in doing so, we redefine what it means to be a leader in polytechnic education. Humber employees are a diverse group of committed, caring and fun\\-loving people.  \n\n  \n\nWe take finding and growing the right talent very seriously. We strive to find and nurture extraordinary employees who bring their best each day.  \n\n  \n\nIf you are interested in working in higher education and are looking to contribute to the largest Polytechnic in Ontario, as we shape the future of our students and communities, here is your opportunity to join our team.  \n\n  \n\n**Job Details:**\n\n **Position Title:** Director, Financial Planning \\& Performance  \n\n**Status:** FT Admin  \n\n**Hours:** 37\\.5 hours per week  \n\n**Faculty/Department:** Financial Services  \n\n**Campus/Location:** North Campus; minimum 4 days in office and 1 hybrid day  \n\n**Minimum Starting Salary:** $165,258; starting salaries are determined based on qualifications and years of related experience.\n\n**About** **Director, Financial Planning \\& Performance** **Position:**\n\n\nUnder the general direction of the Vice President, Administration and CFO, the Director, Financial Planning \\& Performance is responsible for the provision of effective financial planning related to, but not necessarily limited to:\n\n* College budget development, approval \\& Ministry submission;\n* Financial analysis \\& forecasting, approval \\& Board submission;\n* Monthly/Quarterly/Yearly Internal Management reporting;\n* Review of Government Contracts/Statements/Audit\n* Program Costing\n* Special/Strategic Projects including evaluation of new market development/revenue diversification opportunities\n* Reporting/budgeting system (including Enrolment reporting)\n* Year\\-end, audits \\& Ministry annual \\& special projects reporting;\n* University of Guelph Humber – all related financial dealings including audited Financial Statements\n* This position may be required to act on behalf of the Vice President in their absence.\n\n **Lead the Financial Planning Department:**\n\n* Prepare the departmental budget and goals; recruit, evaluate, train and direct staff and contractors;\n* Research and implement approved best practices for continuous improvement;\n* Set the College\\-wide budgeting and forecasting schedule and link budgets to the strategic plan\n\n **Lead Financial Planning, Budgeting, Forecasting, Analysis \\& Reporting:**\n\n* Develop the College financial plan, the annual budget (for Board approval and Ministry submission) and revenue and expenditure forecast model;\n* Guide academic and non\\-academic departments on budgets and cost control; establish budget management policies and conduct mid\\-year reviews;\n* Produce enrolment, monthly/quarterly/yearly management, year\\-end, audit and Ministry (CFIS) reports for executive, Board and Ministry stakeholders;\n* Analyze financial trends and recommend improvements to budgeting and forecasting practices\n\n **Special/Strategic Projects:**\n\n* Build business cases, workplans and cross\\-functional teams; develop analysis frameworks; present recommendations to leadership\n\n **Government Programs \\& Reporting:**\n\n* Review and approve Government contracts from a finance perspective and lead related budget, reporting and audit requirements\n\n **Program Costing:**\n\n* Implement academic and non\\-academic program costing models and analytical tools to identify risks and opportunities, including a viability model for part\\-time courses\n\n **Reporting/Budgeting System:**\n\n* Define financial report specifications, recommend and implement new reporting/budgeting systems, and direct user training and manuals\n\n **University of Guelph\\-Humber Reporting:**\n\n* Lead financial forecasting, analysis and reporting, and be responsible for financial statements and audit\n\n **Member of the Financial Services \\& Planning and/or College Management Team:**\n\n* Act as signing officer and advise senior management of fiscal concerns in a timely manner;\n* Contribute to departmental plans, foster a collaborative team approach and serve on committees as assigned;\n* Act on behalf of the Vice\\-President in their absence\n\n  \n\n**Qualifications**\n------------------\n\n **About You:**  \n\nYou are passionate about working at Ontario's largest Polytechnic; you thrive on improving productivity and quality that contribute to team success! If this sounds like you, keep reading:\n\n**Education:**\n\n* The successful candidate will possess a masters degree in Business Administrations/Mathematics/Accounting, plus Certified Professional Accountant (CPA) professional designation.\n\n**Experience \\& Skills:**\n\n  \n\nThe incumbent must have a minimum of 12 years of related experience and should demonstrate the following:\n\n* Demonstrated experience in monthly financial reporting, including budgets, variance analysis\n* Demonstrated leadership skills with experience in team development \\& provision of indirect supervision of clerical/analytical staff;\n* Superior verbal \\& written communication skills;\n* Well\\-developed negotiation \\& presentation skills;\n* Demonstrated commitment to client service, but with ability to balance client requirements within policy \\& fiscal constraints;\n* Well\\-developed analytical, time management \\& organizational skills to thrive in busy office environment with multiple \\& sometimes competing deadlines;\n* Experience with implementation of enterprise resource systems would be an asset.\n\n  \n\nIf this sounds like you, we'd love to hear from you! At Humber Polytechnic we don't just accept difference we celebrate it! Experience comes in many forms, skills are transferable, and a progressive mindset goes a long way at Humber. If your experienc",
-      "salary": "",
+      "salary": "$165k/yr",
       "salary_source": "",
       "salary_currency": "",
       "job_type": "fulltime",
@@ -3734,7 +4491,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340022554"
+      ]
     },
     {
       "company": "Unity Health Toronto",
@@ -3767,7 +4527,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010339885493"
+      ]
     },
     {
       "company": "helloDarwin",
@@ -4000,7 +4763,8 @@
       "job_type": "fulltime",
       "work_arrangement": "On-site",
       "duplicate_urls": [
-        "https://ca.indeed.com/viewjob?jk=051169c43dd22247"
+        "https://ca.indeed.com/viewjob?jk=051169c43dd22247",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010339953175"
       ]
     },
     {
@@ -4009,7 +4773,7 @@
       "location": "Winnipeg, Manitoba, Canada",
       "url": "https://www.linkedin.com/jobs/view/4496202866/",
       "date_posted": "2026-11-30",
-      "salary": "",
+      "salary": "$80k–$100k/yr",
       "ats": "LinkedIn",
       "first_seen": "2026-11-30T19:29:22Z",
       "work_mode": "",
@@ -4026,7 +4790,10 @@
       "geo_confidence": "high",
       "geo_detail": "62 Albert Street, Winnipeg",
       "geo_version": 1,
-      "description": "Help Shape Manitoba's Technology Future\n\nWhat if your next role helped grow an entire industry?  New Media Manitoba is looking for a strategic, ambitious, and highly organized leader who thrives at the intersection of operations, innovation, business growth, and emerging technology.  \n\nAs Director of Operations, you'll support the Executive Director in leading one of Manitoba's fastest-growing industry associations while overseeing the operations behind transformative initiatives such as: StudioLab xR, AI Interactive, and GameBiz Lab.  \n\nNMM supports Manitoba's Interactive Digital Media sector through workforce development, business growth support, advocacy, technology adoption, and innovation. Today, more than 150 companies benefit annually from our services and programs, and our vision is to continue expanding our impact across Manitoba's economy.  \n\nWhy This Role Is Different\n\nThis isn't a traditional operations position.  You'll lead a talented team of senior managers while helping scale initiatives that support: Artificial Intelligence adoption, Extended Reality (XR), Virtual Production, Digital Twins, Simulation Technologies, Advanced visualization, and Cross-sector innovation.  \n\nWorking alongside the NMM Team as well as industry leaders, government, researchers, and technology innovators, you'll help bring emerging technologies into sectors such as construction, manufacturing, education, transportation, film and entertainment, and the biosciences.  \n\nWe Want Someone Who\n\nLoves turning strategy into execution  \nCan manage multiple projects, budgets, and priorities simultaneously  \nUnderstands how organizations grow and scale  \nEnjoys building teams and empowering leaders  \nIs energized by innovation and emerging technology  \nCan write compelling funding proposals and strategic reports  \nThinks in metrics, KPIs, outcomes, and impact  \nWants to help Manitoba companies innovate and compete globally  \n\nYou'll Lead in the Key Areas of:\n\nStrategic operations and major projects  \nFinance and revenue growth  \nMajor project and portfolio management  \nProject performance, reporting and KPI management  \nFunding development and grants management  \nHuman resource and organizational development  \nEmerging technology and innovation leadership  \nStakeholder relations, marketing and communications  \nFacility management and capital asset acquisitions  \nRisk, governance and compliance  \n\nQualifications Required\n\nDegree or diploma in Business Administration, Commerce, Management, Public Administration, or related discipline.  \nSeven or more years of progressive management experience.  \nExperience managing budgets, operations, projects, and teams.  \nExperience preparing funding applications, government reports, and business plans.  \nDemonstrated financial management expertise.  \nStrong project management capabilities.  \nExcellent written, verbal, and presentation skills.  \n\nAssets\n\nExperience in technology, innovation, economic development, workforce development, education, digital media, AI, X R, gaming, film, advanced manufacturing, construction technology, biomedical innovation, or related sectors.  \nExperience working with government-funded programs.  \nCPA designation or equivalent financial management and accounting training.  \nPMP designation or equivalent project management training.  \nExperience with CRM, LMS, KPI dashboards, and reporting systems.  \n\nJoin Us\n\nIf you're a builder, problem-solver, operator, innovator, and leader who wants to make a lasting impact on Manitoba's economic future, we'd like to hear from you.  \n\nApply by January 3, 2027 and cover letter to:\n\nHuman Resource Services \n\nNew Media Manitoba \n\n100-62 Albert Street \n\nWinnipeg, Manitoba\n\nEmail: humanresources@newmediamanitoba.com\n\nNew Media Manitoba is committed to creating an inclusive workplace and encourages applications from all qualified candidates.\n\nNew Media Manitoba is an equal opportunity employer committed to fostering a diverse and inclusive academic environment. We are dedicated to enhancing diversity and inclusion in all aspects of recruitment and employment. All qualified applicants will receive consideration for employment without regard to race, color, religion, age, sex, sexual orientation, gender identity, gender expression, national origin, ancestry, physical disability, mental disability, medical condition, marital status, pregnancy, genetic information or any other characteristic protected by provincial or federal law. We encourage members of underrepresented groups to apply.  Accommodations for applicants with disabilities are available upon request during the assessment and selection process.  \n\nShow more\n\nShow less\n\nSeniority level\n\nDirector\n\nEmployment type\n\nFull-time\n\nIndustries\n\nIT Services and IT Consulting"
+      "description": "Help Shape Manitoba's Technology Future\n\nWhat if your next role helped grow an entire industry?  New Media Manitoba is looking for a strategic, ambitious, and highly organized leader who thrives at the intersection of operations, innovation, business growth, and emerging technology.  \n\nAs Director of Operations, you'll support the Executive Director in leading one of Manitoba's fastest-growing industry associations while overseeing the operations behind transformative initiatives such as: StudioLab xR, AI Interactive, and GameBiz Lab.  \n\nNMM supports Manitoba's Interactive Digital Media sector through workforce development, business growth support, advocacy, technology adoption, and innovation. Today, more than 150 companies benefit annually from our services and programs, and our vision is to continue expanding our impact across Manitoba's economy.  \n\nWhy This Role Is Different\n\nThis isn't a traditional operations position.  You'll lead a talented team of senior managers while helping scale initiatives that support: Artificial Intelligence adoption, Extended Reality (XR), Virtual Production, Digital Twins, Simulation Technologies, Advanced visualization, and Cross-sector innovation.  \n\nWorking alongside the NMM Team as well as industry leaders, government, researchers, and technology innovators, you'll help bring emerging technologies into sectors such as construction, manufacturing, education, transportation, film and entertainment, and the biosciences.  \n\nWe Want Someone Who\n\nLoves turning strategy into execution  \nCan manage multiple projects, budgets, and priorities simultaneously  \nUnderstands how organizations grow and scale  \nEnjoys building teams and empowering leaders  \nIs energized by innovation and emerging technology  \nCan write compelling funding proposals and strategic reports  \nThinks in metrics, KPIs, outcomes, and impact  \nWants to help Manitoba companies innovate and compete globally  \n\nYou'll Lead in the Key Areas of:\n\nStrategic operations and major projects  \nFinance and revenue growth  \nMajor project and portfolio management  \nProject performance, reporting and KPI management  \nFunding development and grants management  \nHuman resource and organizational development  \nEmerging technology and innovation leadership  \nStakeholder relations, marketing and communications  \nFacility management and capital asset acquisitions  \nRisk, governance and compliance  \n\nQualifications Required\n\nDegree or diploma in Business Administration, Commerce, Management, Public Administration, or related discipline.  \nSeven or more years of progressive management experience.  \nExperience managing budgets, operations, projects, and teams.  \nExperience preparing funding applications, government reports, and business plans.  \nDemonstrated financial management expertise.  \nStrong project management capabilities.  \nExcellent written, verbal, and presentation skills.  \n\nAssets\n\nExperience in technology, innovation, economic development, workforce development, education, digital media, AI, X R, gaming, film, advanced manufacturing, construction technology, biomedical innovation, or related sectors.  \nExperience working with government-funded programs.  \nCPA designation or equivalent financial management and accounting training.  \nPMP designation or equivalent project management training.  \nExperience with CRM, LMS, KPI dashboards, and reporting systems.  \n\nJoin Us\n\nIf you're a builder, problem-solver, operator, innovator, and leader who wants to make a lasting impact on Manitoba's economic future, we'd like to hear from you.  \n\nApply by January 3, 2027 and cover letter to:\n\nHuman Resource Services \n\nNew Media Manitoba \n\n100-62 Albert Street \n\nWinnipeg, Manitoba\n\nEmail: humanresources@newmediamanitoba.com\n\nNew Media Manitoba is committed to creating an inclusive workplace and encourages applications from all qualified candidates.\n\nNew Media Manitoba is an equal opportunity employer committed to fostering a diverse and inclusive academic environment. We are dedicated to enhancing diversity and inclusion in all aspects of recruitment and employment. All qualified applicants will receive consideration for employment without regard to race, color, religion, age, sex, sexual orientation, gender identity, gender expression, national origin, ancestry, physical disability, mental disability, medical condition, marital status, pregnancy, genetic information or any other characteristic protected by provincial or federal law. We encourage members of underrepresented groups to apply.  Accommodations for applicants with disabilities are available upon request during the assessment and selection process.  \n\nShow more\n\nShow less\n\nSeniority level\n\nDirector\n\nEmployment type\n\nFull-time\n\nIndustries\n\nIT Services and IT Consulting",
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010339940390"
+      ]
     },
     {
       "company": "eStruxture Data Centers",
@@ -4084,7 +4851,7 @@
       "location": "Brockville, Ontario, Canada",
       "url": "https://www.linkedin.com/jobs/view/4495980617/",
       "date_posted": "2026-11-30",
-      "salary": "",
+      "salary": "$67k–$73k/yr",
       "ats": "LinkedIn",
       "first_seen": "2026-11-30T19:29:22Z",
       "work_mode": "On-site",
@@ -4101,7 +4868,10 @@
       "geo_confidence": "medium",
       "geo_detail": "",
       "geo_version": 1,
-      "description": "In response to the continued growth of the Brockville and Area Food Bank, evolving community needs and increasing organizational complexity, the Board of Directors has established a new Executive Director position to support the organization’s ongoing development, strategic leadership and long-term sustainability.\nThe Brockville and Area Food Bank is seeking an experienced and collaborative leader to serve as its Executive Director, providing strategic and operational leadership while building upon existing organizational strengths, staff contributions and established practices.\nThis is an opportunity for a leader who combines strategic vision with practical management skills and a commitment to providing respectful, inclusive and accessible services to individuals and families experiencing food insecurity.\nReporting to the Board of Directors through the Board Chair, the Executive Director will provide overall leadership and management of the organization, working in partnership with the Board, staff, volunteers, donors and community partners.\nA key priority of this position will be to work collaboratively with the Board of Directors to support its ongoing transition toward a governance-focused model. The Executive Director will build upon the governance and human resources work completed to date, recognizing existing organizational strengths, staff contributions and established practices, while supporting organizational continuity, effective operations and long-term sustainability.\nKey Responsibilities\n• Strategic Leadership and Governance: Translate strategic priorities into action, support the Board’s governance transition and support the ongoing development of organizational systems, accountability and reporting.\n• Staff and Volunteer Leadership: Provide leadership and support to staff while fostering a positive, inclusive and collaborative environment that values the contributions of volunteers.\n• Financial Management: Oversee budgeting, financial reporting, resource allocation and internal controls to ensure financial accountability and long-term sustainability.\n• Fundraising and Resource Development: Lead fundraising initiatives, grant applications, donor stewardship, sponsorships and community partnerships.\n• Community Relations and Advocacy: Serve as a primary spokesperson for the Food Bank, build upon existing community relationships and advocate for meaningful responses to food insecurity.\n• Operations and Program Management: Ensure the delivery of safe, accessible and effective services while maintaining appropriate operational standards, regulatory compliance and risk management practices.\n• Organizational Development: Support organizational development, build upon established management practices and promote continuous improvement across the organization.\nWho We Are Looking For\nThe successful candidate will bring:\n• Demonstrated senior leadership experience in a nonprofit or comparable organization.\n• A strong understanding of nonprofit governance and the relationship between the Board and Executive Director.\n• Experience supporting organizational development and managing change, developing management systems and building organizational capacity.\n• Strong strategic planning, fiscal management, decision-making and critical thinking skills.\n• Demonstrated experience in fundraising, grant management, donor relations and community partnership development.\n• Excellent people management, coaching, delegation and conflict resolution skills.\n• An understanding of food insecurity, poverty, cyclical poverty and the barriers affecting individuals and families.\n• Excellent communication, public speaking and relationship-building skills.\n• Sound judgment, integrity, adaptability and a practical, collaborative leadership approach.\n• A commitment to inclusion, accountability, continuous improvement and respectful service.\n• Experience supporting a Board governance transition is considered an asset.\nWhy Join Us?\nThis is more than a leadership position. It is an opportunity to help shape the future of an essential community organization.\n• Make a meaningful difference in the lives of individuals and families experiencing food insecurity.\n• Contribute to the Food Bank’s continued growth and organizational development.\n• Work alongside dedicated staff, volunteers, Board members and community partners.\n• Contribute to the continued strength and sustainability of the organization as it responds to evolving community needs.\n• Bring your leadership experience, ideas and vision to an organization committed to community service.\nWorking Conditions\nThe position involves working in office, community and Food Bank operational environments. Occasional evening and weekend work may be required.\nHow to Apply\nThe Brockville and Area Food Bank welcomes applications from qualified internal and external candidates.\nInterested candidates are invited to submit a résumé and cover letter outlining their leadership experience, qualifications and interest in the position.\nSubmit applications to: Loretta Corbeil at corbeilloretta@gmail.com\nApplication deadline: Wednesday, December 23, 2026\nSubject line: Executive Director Application\nThe Brockville and Area Food Bank is committed to fostering an inclusive, respectful and accessible workplace. Accommodation is available upon request throughout the recruitment and selection process.\nWe thank all applicants for their interest; however, only those selected for an interview will be contacted.\n\nShow more\n\nShow less\n\nSeniority level\n\nExecutive\n\nEmployment type\n\nFull-time"
+      "description": "In response to the continued growth of the Brockville and Area Food Bank, evolving community needs and increasing organizational complexity, the Board of Directors has established a new Executive Director position to support the organization’s ongoing development, strategic leadership and long-term sustainability.\nThe Brockville and Area Food Bank is seeking an experienced and collaborative leader to serve as its Executive Director, providing strategic and operational leadership while building upon existing organizational strengths, staff contributions and established practices.\nThis is an opportunity for a leader who combines strategic vision with practical management skills and a commitment to providing respectful, inclusive and accessible services to individuals and families experiencing food insecurity.\nReporting to the Board of Directors through the Board Chair, the Executive Director will provide overall leadership and management of the organization, working in partnership with the Board, staff, volunteers, donors and community partners.\nA key priority of this position will be to work collaboratively with the Board of Directors to support its ongoing transition toward a governance-focused model. The Executive Director will build upon the governance and human resources work completed to date, recognizing existing organizational strengths, staff contributions and established practices, while supporting organizational continuity, effective operations and long-term sustainability.\nKey Responsibilities\n• Strategic Leadership and Governance: Translate strategic priorities into action, support the Board’s governance transition and support the ongoing development of organizational systems, accountability and reporting.\n• Staff and Volunteer Leadership: Provide leadership and support to staff while fostering a positive, inclusive and collaborative environment that values the contributions of volunteers.\n• Financial Management: Oversee budgeting, financial reporting, resource allocation and internal controls to ensure financial accountability and long-term sustainability.\n• Fundraising and Resource Development: Lead fundraising initiatives, grant applications, donor stewardship, sponsorships and community partnerships.\n• Community Relations and Advocacy: Serve as a primary spokesperson for the Food Bank, build upon existing community relationships and advocate for meaningful responses to food insecurity.\n• Operations and Program Management: Ensure the delivery of safe, accessible and effective services while maintaining appropriate operational standards, regulatory compliance and risk management practices.\n• Organizational Development: Support organizational development, build upon established management practices and promote continuous improvement across the organization.\nWho We Are Looking For\nThe successful candidate will bring:\n• Demonstrated senior leadership experience in a nonprofit or comparable organization.\n• A strong understanding of nonprofit governance and the relationship between the Board and Executive Director.\n• Experience supporting organizational development and managing change, developing management systems and building organizational capacity.\n• Strong strategic planning, fiscal management, decision-making and critical thinking skills.\n• Demonstrated experience in fundraising, grant management, donor relations and community partnership development.\n• Excellent people management, coaching, delegation and conflict resolution skills.\n• An understanding of food insecurity, poverty, cyclical poverty and the barriers affecting individuals and families.\n• Excellent communication, public speaking and relationship-building skills.\n• Sound judgment, integrity, adaptability and a practical, collaborative leadership approach.\n• A commitment to inclusion, accountability, continuous improvement and respectful service.\n• Experience supporting a Board governance transition is considered an asset.\nWhy Join Us?\nThis is more than a leadership position. It is an opportunity to help shape the future of an essential community organization.\n• Make a meaningful difference in the lives of individuals and families experiencing food insecurity.\n• Contribute to the Food Bank’s continued growth and organizational development.\n• Work alongside dedicated staff, volunteers, Board members and community partners.\n• Contribute to the continued strength and sustainability of the organization as it responds to evolving community needs.\n• Bring your leadership experience, ideas and vision to an organization committed to community service.\nWorking Conditions\nThe position involves working in office, community and Food Bank operational environments. Occasional evening and weekend work may be required.\nHow to Apply\nThe Brockville and Area Food Bank welcomes applications from qualified internal and external candidates.\nInterested candidates are invited to submit a résumé and cover letter outlining their leadership experience, qualifications and interest in the position.\nSubmit applications to: Loretta Corbeil at corbeilloretta@gmail.com\nApplication deadline: Wednesday, December 23, 2026\nSubject line: Executive Director Application\nThe Brockville and Area Food Bank is committed to fostering an inclusive, respectful and accessible workplace. Accommodation is available upon request throughout the recruitment and selection process.\nWe thank all applicants for their interest; however, only those selected for an interview will be contacted.\n\nShow more\n\nShow less\n\nSeniority level\n\nExecutive\n\nEmployment type\n\nFull-time",
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010338731305"
+      ]
     },
     {
       "company": "Secure Digital Markets",
@@ -4360,8 +5130,10 @@
       "work_arrangement": "On-site",
       "duplicate_urls": [
         "https://builtintoronto.com/job/director-social-content-contract/12624087",
-        "https://ca.indeed.com/viewjob?jk=935ee653d372b750"
-      ]
+        "https://ca.indeed.com/viewjob?jk=935ee653d372b750",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340550821"
+      ],
+      "salary": "$105k–$120k/yr"
     },
     {
       "company": "Foundant Technologies",
@@ -4536,6 +5308,7 @@
       "geo_version": 1,
       "description": "About Us\n\nWorley is a global company of energy, chemicals and resources experts headquartered in Australia. We partner with our customers to deliver projects and create value across the life of their assets. We specialize in consulting, engineering, procurement and construction across the project lifecycle, with services extending through to operations and decommissioning. Leveraging extensive experience and AI-enabled delivery, we support customers in navigating complexity as they meet today's needs and transition to more sustainable solutions.\n\nAbout The Role\n\nThe Director, Operating Model, Organizational Design and Change Management is a senior leadership role responsible for leading operating model transformation, organizational design and change initiatives across a business area, function, geography or major transformation program. The role partners with senior leaders to translate strategic priorities into practical operating model, organizational and change solutions that improve performance, enable business outcomes and generate sustainable growth.\n\nThis is a hands-on leadership role that spans both high-level operating strategy and detailed design and analysis. The Director personally leads design and diagnostic work, applying operating model, organizational design and change management expertise to design, implement and embed new ways of working.\n\nResponsibilities\n\nAs Director, Change Management, Operating Model and Organizational Design, you will:\n\nLead the design and implementation of operating model, organizational design and transformation initiatives across a business area, function, geography or major program.\nTranslate strategic priorities into practical operating model, organizational and change solutions.\nConduct organizational diagnostics and analysis to identify opportunities, risks and recommendations relating to operating model effectiveness, structure, spans and layers, capability, governance and role design.\nDesign future-state operating models, including organizational capabilities, delivery model, structure, processes, technology and data, governance, culture and ways of working.\nIdentify and apply opportunities to leverage AI and digital enablement in the design of future-state operating models, ways of working and workforce transformation.\nLead organizational design activities including organizational structures, accountabilities, roles and responsibilities, workforce and capability planning, leadership effectiveness and organizational performance.\nDevelop evidence-based recommendations and implementation approaches that balance business outcomes, customer impacts, workforce experience, financial objectives and enterprise design principles.\nDevelop implementation roadmaps that support transition to new operating models, organizational structures and ways of working.\nLead implementation activities and project teams, ensuring work is planned, sequenced and delivered at pace to achieve agreed outcomes.\nDevelop and execute change management strategies that enable successful adoption and sustainment of operating model and organizational design changes.\nPartner with leaders to build alignment, readiness and adoption of new operating models, organizational designs and ways of working.\nSupport leaders and stakeholders through the people impacts of transformation, ensuring changes are well managed, meet relevant obligations and are people-centered.\nLead behavioral and cultural change initiatives to embed new ways of working and leadership behaviors.\nSupport and help shape the enterprise-wide operating model and transformation initiatives led by senior transformation leaders, contributing diagnostic, design and implementation expertise.\n\nAbout You\n\nUniversity degree or equivalent tertiary qualification in Business, Organizational Development, Human Resources, Psychology, Management, or related discipline, or equivalent experience.\nTypically 20+ years’ experience in leading complex people, workforce and business transformation initiatives from design through to implementation.\nIdeally 5-10 years' experience in a management consulting environment, with the ability to work hands-on across both high-level strategy and detailed design and analysis.\nDemonstrated experience across operating model design, organizational design, workforce transformation, governance and implementation.\nAbility to quickly understand complex business problems, diagnose root causes and develop practical, evidence-based solutions.\nProven experience engaging and influencing senior and executive stakeholders.\nStrong capability in strategic thinking, problem solving, influencing, communication, facilitation, and coaching.\nCommercially aware with sound judgment and the ability to balance strategic objectives with practical implementation outcomes.\nHigh levels of judgment, resilience, credibility, and ability to build trust across diverse stakeholders.\nCollaborative leadership style with strong accountability and commercial awareness.\n\nWhy you should apply\n\nLead impactful transformation initiatives across critical business areas\nPartner with senior leaders to shape organizational strategy and performance\nWork in a global organization delivering sustainable change\nCollaborative and inclusive culture focused on engagement and innovation\n\nFor applicants based in the province of Ontario, the salary range is $212,908 to $250,480 CAD.\n\nApplication of the pay band: Variation in salary is determined by factors such as the candidate’s qualifications, relevant years of experience, geographic location, internal pay equity, and prevailing market conditions for the specific role.\n\nPlease note: No agency representation or submissions will be recognized for this vacancy.\n\nWorley is committed to providing a fair and equitable hiring process for all applicants. As part of this commitment, Worley will ensure that persons with disabilities are provided reasonable accommodations for the hiring process. If you require any accommodations or assistance, please contact us at: TA.AMERICAS@worley.com\n\nMoving forward together\n\nWe want our people to be energized and empowered to drive sustainable impact. So, our focus is on a values-inspired culture that unlocks brilliance through belonging, connection and innovation. We're building a diverse, inclusive and respectful workplace. Creating a space where everyone feels they belong, can be themselves, and are heard.\n\nAnd we're not just talking about it; we're doing it. We're reskilling our people, leveraging transferable skills, and supporting the transition of our workforce to become experts in today's low carbon energy infrastructure and technology. Whatever your ambition, there's a path for you here.\n\nAnd there's no barrier to your potential career success. Join us to broaden your horizons, explore diverse opportunities, and be part of delivering sustainable change.\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nProfessional Services",
       "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010339369257",
         "https://www.linkedin.com/jobs/view/4496377796/"
       ]
     },
@@ -5545,7 +6318,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010339448897"
+      ]
     },
     {
       "company": "Benevity",
@@ -5602,7 +6378,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010338855713"
+      ]
     },
     {
       "company": "Fiera Capital",
@@ -5660,7 +6439,8 @@
       "geo_detail": "",
       "geo_version": 1,
       "duplicate_urls": [
-        "https://stemhealth.applytojobs.ca/clinical/52722"
+        "https://stemhealth.applytojobs.ca/clinical/52722",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010339457043"
       ]
     },
     {
@@ -5694,7 +6474,8 @@
       "geo_detail": "",
       "geo_version": 1,
       "duplicate_urls": [
-        "https://stemhealth.applytojobs.ca/clinical/52721"
+        "https://stemhealth.applytojobs.ca/clinical/52721",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010339456222"
       ]
     },
     {
@@ -42078,7 +42859,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340263581"
+      ]
     },
     {
       "company": "Royal Bank of Canada",
@@ -49234,7 +50018,8 @@
       "geo_detail": "",
       "geo_version": 1,
       "duplicate_urls": [
-        "https://www.glassdoor.ca/job-listing/j?jl=1010332848624"
+        "https://www.glassdoor.ca/job-listing/j?jl=1010332848624",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010341064940"
       ]
     },
     {
@@ -59994,7 +60779,7 @@
       "req_id": "",
       "date_posted": "2026-12-01",
       "date_seen": "2026-11-19T00:37:26Z",
-      "description": "",
+      "description": "You’ll be involved from the early stages of conceptualization and ideation, developing creative ideas and pitch decks, while also bringing those ideas to life…",
       "is_remote": null,
       "department": "",
       "ats": "Builtin",
@@ -60016,8 +60801,10 @@
       "geo_detail": "",
       "geo_version": 1,
       "duplicate_urls": [
-        "https://builtintoronto.com/job/art-director-thinkingbox/12622917"
-      ]
+        "https://builtintoronto.com/job/art-director-thinkingbox/12622917",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340328728"
+      ],
+      "salary": "$90k–$110k/yr"
     },
     {
       "company": "The Foray Group",
@@ -97525,6 +98312,7 @@
       "geo_detail": "",
       "geo_version": 1,
       "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010338703501",
         "https://www.linkedin.com/jobs/view/4494277822/"
       ]
     },
