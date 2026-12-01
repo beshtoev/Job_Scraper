@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-01 07:08 UTC",
-  "total": 2,
-  "new_count": 0,
+  "scraped_at": "2026-12-01 07:30 UTC",
+  "total": 3,
+  "new_count": 1,
   "jobs": [
     {
       "company": "Thomson Reuters",
@@ -50,7 +50,56 @@
       "geo_confidence": "high",
       "geo_detail": "550 West Hastings Street, Vancouver",
       "geo_version": 1
+    },
+    {
+      "company": "CloudKettle, a Bell Canada company",
+      "title": "Director Client Services (Remote)",
+      "location": "Canada",
+      "url": "https://www.linkedin.com/jobs/view/4496263806/",
+      "date_posted": "2026-12-01",
+      "salary": "$250,000 – $300,000",
+      "ats": "LinkedIn",
+      "description": "Director, Client Services\nLocation: Remote within Canada\nCompensation: CAD $250,000 – $300,000 OTE (50% Base / 50% Performance)\nTravel: Up to 25% to client sites\nThe Work\nAre you an experienced sales professional who prioritizes delivering true value from new client acquisition through to long-term client partnerships?\nYou should be motivated by achieving positive, measurable outcomes for clients who view you as a trusted advisor. In this role, you will lead the engagement strategy for enterprise Salesforce clients, managing the relationship from initial contact through years of growth. This is a consultative, revenue-generating position focused on navigating complex technology transformations leveraging the Salesforce platform and products. Rather than transactional sales, you will build a book of business by leveraging your professional network and acumen to provide strategic guidance to organizations as a peer and partner.\nThis is a quota-carrying role. If that's not what you're looking for, this isn't the right fit.\nWho Will Succeed Credible command of enterprise technology. Not that you architect a solution, but you can speak credibly about what a client’s technology should accomplish and where implementations fail.\n\nAnalytical horsepower applied to operational reality. You structure ambiguous problems in real time, in front of executives, in contexts where the analysis carries real commercial consequences.\n\nIntellectual humility as discipline. Your value is helping clients see the true shape of a problem - working as a true partner to understand the breadth, depth, and complexity with your client, not for them.\n\nEqual stature with the C-suite. You partner with clients as a peer and can point to moments where pushing back on an executive's framing produced a sharper analysis they then defended as their own.\n\nWillingness to disqualify. You can describe deals you walked away from, fully aligned with why that decision was made, and without seeing it as failure.\n\nLong-arc relationships. Your references have stayed with you across multiple engagements, roles, and organizational transitions.\n\nSubstantive vertical expertise. You know an industry's realities and language, and hold decision-maker relationships that predate this role.\n\nKey Responsibilities Serve as primary advisor and executive sponsor for top-tier accounts, building C-suite relationships that endure and growing a retainer-based book of business.\n\nOwn the full commercial process, prospecting through close, renewal, and expansion, with the discipline of strategy consulting rather than the velocity of transactional sales.\n\nRun hypothesis-driven discovery, decline early capability demos in favor of diagnostic depth, and produce communications suitable for executive committees & boards.\n\nCollaborate with delivery leads and technical architects so the analytical work is realized in delivery, and coordinate joint pursuits with Salesforce account teams while protecting Ateko's commercial and analytical integrity.\n\nQualifications Required\n7-10+ years in management consulting, technology consulting, professional services, or senior strategic advisory; strategy consulting backgrounds particularly relevant.\n\nProven commercial accountability: you have carried and exceeded a services-based revenue target in the $3M–$6M+ range and can speak to how, with emphasis on engagement quality over transaction volume.\n\n5+ years of engaging directly with C-suite and board-level executives\n\nSubstantive vertical expertise with established decision-maker relationships.\n\nAnalytical and structured-communication capability at the strategy-consulting standard.\n\nWorking familiarity with enterprise technology platforms.\n\nResides and is legally authorized to work in the United States.\n\nExperience using AI tools in your work, or a clear aptitude for it, and the judgement to stand behind what it produces.\n\nPreferred\nSalesforce certifications or comparable platform fluency.\n\nExperience combining consulting rigor with commercial accountability.\n\nAbout Ateko Ateko partners with enterprises on technology transformations too consequential to manage transactionally, at the intersection of strategy consulting and platform implementation. Our best clients choose us because we have the uncomfortable conversation early and hold the line on the rigor the work requires. We are deliberately smaller and more analytically rigorous than the integrators we compete against, not a limitation we apologize for, but the advantage our clients hire us for. We are actively deploying AI tools across the practice and expect practitioners to embrace them as those tools prove their value.\nWhat We Offer Remote-first and flexible, across Canada.\n\nCAD $250,000 – $300,000 OTE (50% Base / 50% Performance).\n\nThree weeks vacation plus ten personal days (illness, family, mental health).\n\nMedical and dental benefits.\n\nSubsidized professional development, including certification exam coverage.\n\nSupport for publishing, conference speaking, and profile development.\n\nPeer-nominated recognition and performance bonuses.\n\nA deliberately gender-balanced practice (near 50/50).\n\nPledge 1%: 20 working hours per year for volunteering.\n\nAteko is an equal opportunity employer. We welcome applications from candidates of all backgrounds and identities.\n*Artificial intelligence may be used to screen, assess or select applicants\n\nCompensation details:\n250000-300000 Yearly Salary\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nBusiness Consulting and Services",
+      "work_mode": "Remote",
+      "work_mode_evidence": "title/location",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (Canada-wide)",
+      "geo_city": "",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 399999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "only country stated",
+      "geo_version": 1
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "CloudKettle, a Bell Canada company",
+      "title": "Director Client Services (Remote)",
+      "location": "Canada",
+      "url": "https://www.linkedin.com/jobs/view/4496263806/",
+      "date_posted": "2026-12-01",
+      "salary": "$250,000 – $300,000",
+      "ats": "LinkedIn",
+      "description": "Director, Client Services\nLocation: Remote within Canada\nCompensation: CAD $250,000 – $300,000 OTE (50% Base / 50% Performance)\nTravel: Up to 25% to client sites\nThe Work\nAre you an experienced sales professional who prioritizes delivering true value from new client acquisition through to long-term client partnerships?\nYou should be motivated by achieving positive, measurable outcomes for clients who view you as a trusted advisor. In this role, you will lead the engagement strategy for enterprise Salesforce clients, managing the relationship from initial contact through years of growth. This is a consultative, revenue-generating position focused on navigating complex technology transformations leveraging the Salesforce platform and products. Rather than transactional sales, you will build a book of business by leveraging your professional network and acumen to provide strategic guidance to organizations as a peer and partner.\nThis is a quota-carrying role. If that's not what you're looking for, this isn't the right fit.\nWho Will Succeed Credible command of enterprise technology. Not that you architect a solution, but you can speak credibly about what a client’s technology should accomplish and where implementations fail.\n\nAnalytical horsepower applied to operational reality. You structure ambiguous problems in real time, in front of executives, in contexts where the analysis carries real commercial consequences.\n\nIntellectual humility as discipline. Your value is helping clients see the true shape of a problem - working as a true partner to understand the breadth, depth, and complexity with your client, not for them.\n\nEqual stature with the C-suite. You partner with clients as a peer and can point to moments where pushing back on an executive's framing produced a sharper analysis they then defended as their own.\n\nWillingness to disqualify. You can describe deals you walked away from, fully aligned with why that decision was made, and without seeing it as failure.\n\nLong-arc relationships. Your references have stayed with you across multiple engagements, roles, and organizational transitions.\n\nSubstantive vertical expertise. You know an industry's realities and language, and hold decision-maker relationships that predate this role.\n\nKey Responsibilities Serve as primary advisor and executive sponsor for top-tier accounts, building C-suite relationships that endure and growing a retainer-based book of business.\n\nOwn the full commercial process, prospecting through close, renewal, and expansion, with the discipline of strategy consulting rather than the velocity of transactional sales.\n\nRun hypothesis-driven discovery, decline early capability demos in favor of diagnostic depth, and produce communications suitable for executive committees & boards.\n\nCollaborate with delivery leads and technical architects so the analytical work is realized in delivery, and coordinate joint pursuits with Salesforce account teams while protecting Ateko's commercial and analytical integrity.\n\nQualifications Required\n7-10+ years in management consulting, technology consulting, professional services, or senior strategic advisory; strategy consulting backgrounds particularly relevant.\n\nProven commercial accountability: you have carried and exceeded a services-based revenue target in the $3M–$6M+ range and can speak to how, with emphasis on engagement quality over transaction volume.\n\n5+ years of engaging directly with C-suite and board-level executives\n\nSubstantive vertical expertise with established decision-maker relationships.\n\nAnalytical and structured-communication capability at the strategy-consulting standard.\n\nWorking familiarity with enterprise technology platforms.\n\nResides and is legally authorized to work in the United States.\n\nExperience using AI tools in your work, or a clear aptitude for it, and the judgement to stand behind what it produces.\n\nPreferred\nSalesforce certifications or comparable platform fluency.\n\nExperience combining consulting rigor with commercial accountability.\n\nAbout Ateko Ateko partners with enterprises on technology transformations too consequential to manage transactionally, at the intersection of strategy consulting and platform implementation. Our best clients choose us because we have the uncomfortable conversation early and hold the line on the rigor the work requires. We are deliberately smaller and more analytically rigorous than the integrators we compete against, not a limitation we apologize for, but the advantage our clients hire us for. We are actively deploying AI tools across the practice and expect practitioners to embrace them as those tools prove their value.\nWhat We Offer Remote-first and flexible, across Canada.\n\nCAD $250,000 – $300,000 OTE (50% Base / 50% Performance).\n\nThree weeks vacation plus ten personal days (illness, family, mental health).\n\nMedical and dental benefits.\n\nSubsidized professional development, including certification exam coverage.\n\nSupport for publishing, conference speaking, and profile development.\n\nPeer-nominated recognition and performance bonuses.\n\nA deliberately gender-balanced practice (near 50/50).\n\nPledge 1%: 20 working hours per year for volunteering.\n\nAteko is an equal opportunity employer. We welcome applications from candidates of all backgrounds and identities.\n*Artificial intelligence may be used to screen, assess or select applicants\n\nCompensation details:\n250000-300000 Yearly Salary\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nBusiness Consulting and Services",
+      "work_mode": "Remote",
+      "work_mode_evidence": "title/location",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (Canada-wide)",
+      "geo_city": "",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 399999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "only country stated",
+      "geo_version": 1
+    }
+  ]
 }
