@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026-12-01 09:11 UTC",
+  "updated_at": "2026-12-01 09:47 UTC",
   "jobs": [
+    {
+      "company": "GHD",
+      "title": "Business Group Leader - Geotechnical Engineering/Technical Director",
+      "location": "Waterloo, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4487921931/",
+      "date_posted": "2026-12-01",
+      "salary": "",
+      "ats": "LinkedIn",
+      "description": "Job Description\n\nGeotechnical Business Group Leader – Canada Central\n\nWho are we looking for?\n\nThe Geotechnical Business Group Leader will lead the performance, growth and development of GHD’s Canada Central Geotechnical Business Group. This senior leadership role combines business and people leadership with technical and project-delivery experience.\n\nYou’ll set direction for the group, strengthen our technical capability, develop our people and support the successful delivery of complex projects. You’ll also play an important role in growing our business, building client relationships and ensuring the team has the capability and capacity to respond to current and future market opportunities.\n\nWorking closely with regional and national leaders, Team Leaders, Market Leaders, Project Directors and technical specialists, you’ll help connect our Central Canada geotechnical capability with expertise across GHD.\n\nBe part of the dynamic culture! Our workplace thrives on a hybrid model, combining in-office collaboration and flexibility. Join us in office, 3 days a week to contribute, connect and excel in our vibrant environment. This role can be based in any of our Ontario offices - Toronto, Mississauga, Markham , Waterloo or Whitby.\n\nWorking with an energetic and high performing team, this position offers a variety of work and will see you involved in:\n\nLead business performance and growth: Own the Business Group’s financial performance, including revenue, backlog, utilization, profitability and forecasting, while developing and executing a focused growth plan for Central Canada.\nBuild and develop the team: Lead workforce planning, hiring, succession and development, building the technical, project and leadership capability needed to support current and future growth.\nLead and empower others: Coach and support Team Leaders and senior staff, creating clear accountability for people leadership, resource planning, technical quality and project performance.\nStrengthen client and market relationships: Build relationships with priority clients, partners and stakeholders, maintain a healthy opportunity pipeline and guide strategic pursuits and go/no-go decisions.\nManage resources and capability: Maintain visibility of workload and capacity across the group, coordinating resources across offices, disciplines and other Canadian geotechnical teams to meet project and specialist needs.\nProvide project and technical leadership: Support major, complex and higher-risk geotechnical and geostructural projects, providing senior technical direction and oversight of scope, budgets, schedules, quality, commercial performance and risk.\nSupport complex and alternate delivery projects: Provide leadership across investigation, design and construction, including Design-Build, Progressive Design-Build and Technical Advisor assignments, engaging technical specialists where appropriate.\nCollaborate and champion excellence: Work across GHD’s regional, national and global network to strengthen technical capability, share knowledge and reinforce expectations for health, safety, quality and risk management.\n\nWhat you will bring to the team:\n\nBachelor’s degree in Civil, Geotechnical or a related engineering discipline.\nProfessional Engineer (P.Eng.) designation in Ontario, or eligibility to obtain Ontario licensure, required.\nMTO RAQS certification, or eligibility to obtain certification.\nTypically 15+ years of progressive geotechnical engineering experience, including senior responsibility for complex infrastructure or development projects.\nDemonstrated experience leading a professional services team or business group, with accountability for financial performance, growth, forecasting and workforce planning.\nBroad technical knowledge of geotechnical and geostructural engineering across investigation, analysis, design and construction, with the judgement to identify risk and engage appropriate technical specialists.\nExperience delivering projects across transportation, water, energy and resources, environment, municipal or commercial development markets; experience with major and alternate-delivery projects is an asset.\nDemonstrated ability to build and develop high-performing teams, including recruiting, succession planning and coaching Team Leaders, project managers and senior technical staff.\nStrong commercial and client-management skills, including scope and fee development, contract and change management, project recovery, client relationships and business development.\nCollaborative leadership style with strong communication and judgement, and a commitment to technical excellence, client service and One GHD.\n\nWe are committed to offering competitive compensation and adhere to all relevant pay transparency legislation.\n\nThe use of artificial intelligence (AI) in recruiting is just getting started and may be used during the process to improve efficiency and fairness. Your application may be reviewed by both AI and our hiring team. While AI supports some steps through the process, all final hiring decisions are made by humans\n\nAs a diverse and inclusive organization, we encourage individual achievement and recognize the strength of a diverse workforce. GHD is an equal opportunity employer. Upon request, GHD will provide reasonable accommodation for applicants with disabilities throughout the recruitment and selection process.\n\nThis position is for an existing vacancy.\n\nShow more\n\nShow less\n\nSeniority level\n\nDirector\n\nEmployment type\n\nFull-time\n\nIndustries\n\nCivil Engineering, Industrial Machinery Manufacturing, and Environmental Services",
+      "first_seen": "2026-12-01T09:47:52Z",
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4487924883/",
+        "https://www.linkedin.com/jobs/view/4487927423/",
+        "https://www.linkedin.com/jobs/view/4487929259/",
+        "https://www.linkedin.com/jobs/view/4487942009/"
+      ],
+      "work_mode": "Hybrid",
+      "work_mode_evidence": "description",
+      "geo_category": "Ontario",
+      "geo_label": "Ontario",
+      "geo_city": "Waterloo",
+      "geo_province": "ON",
+      "geo_lat": 43.4643,
+      "geo_lon": -80.5204,
+      "geo_distance_km": 94.5,
+      "geo_rank": 200945,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Synopsys Inc",
+      "title": "Senior Director R&D Engineering (Interface PHY / Ethernet SerDes)",
+      "location": "Ottawa, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4445396938/",
+      "date_posted": "2026-12-01",
+      "salary": "$194,400-$291,600",
+      "ats": "LinkedIn",
+      "description": "We Are\n\nSynopsys is the leader in engineering solutions from silicon to systems, enabling customers to rapidly innovate AI-powered products. We deliver industry-leading silicon design, IP, simulation and analysis solutions, and design services. We partner closely with our customers across a wide range of industries to maximize their R&D capability and productivity, powering innovation today that ignites the ingenuity of tomorrow.\n\nYou Are\n\nYou have spent your career building and leading teams that ship advanced SerDes IP, and you understand that execution is everything. The difference between a program that delivers and one that slips is usually a decision made six months earlier, and you are the kind of leader who sees it coming and adjusts before it becomes a crisis.\n\nManaging distributed teams across time zones does not intimidate you. You create alignment between analog designers, verification engineers, and firmware developers while keeping customer commitments front and center. When silicon bring-up hits an unexpected issue, you are the person the team calls because you cut through noise and mobilize the right people without creating panic. At Synopsys, you will lead the team building 112G and 224G Ethernet SerDes IP that powers AI infrastructure and hyperscale data centers.\n\nWhat You'll Be Doing\n\nLead an R&D organization developing 112G/224G Ethernet SerDes and Interface PHY IP for AI/HPC, networking, and data center markets\nOwn execution planning, staffing, and delivery commitments across multiple concurrent programs and customer milestones\nDrive technical alignment across architecture, analog, digital, verification, firmware, and customer support teams\nPartner with product and program management to translate roadmap priorities into executable engineering plans\nDefine processes for milestone reviews, risk management, and decision-making that keep programs moving\nLead resolution of customer-critical issues from triage through root-cause analysis and corrective action\nDevelop engineering talent through coaching, performance management, hiring, and succession planning\n\nThe Impact You Will Have\n\nDeliver production-quality Ethernet SerDes IP that enables customers to meet performance and time-to-market goals\nBuild execution discipline that consistently meets delivery commitments without burning out the team\nEstablish quality practices that reduce post-release issues and customer escalations\nDevelop future technical and managerial leaders through structured coaching\nDrive methodology improvements and automation that measurably improve productivity\nShape the technical direction of next-generation SerDes platforms\n\nWhat You'll Need\n\nBS/MS/PhD in Electrical Engineering, Computer Engineering, or related discipline\n15+ years of semiconductor development experience with progression into engineering leadership\nProven experience leading engineering teams with significant schedule, quality, and customer impact\nStrong understanding of SerDes PHY digital development flows including architecture, RTL, verification, firmware, integration, and release\nExperience with Ethernet, PCIe/CXL, or other high-speed protocols; Ethernet SerDes experience strongly preferred\nTrack record managing execution across distributed teams and multiple stakeholders\n\nWho You Are\n\nYou can walk into a program review, hear five opinions on why a milestone is at risk, and synthesize the real issue in under ten minutes\nWhen a customer escalation lands, you get into the details and own the communication until it is resolved\nYou know the difference between process that helps and process that slows people down, and you kill the latter\nBuilding teams is the technical work; you spend real time on hiring, coaching, and creating growth paths\nYou have strong opinions but listen first and change your mind when the data says you should\n\nRewards and Benefits\n\nWe offer a comprehensive range of health, wellness, and financial benefits to cater to your needs. Our total rewards include both monetary and non-monetary offerings. Your recruiter will provide more details about the salary range and benefits during the hiring process.\n\n```\n\nSynopsys Canada ULC values the diversity of our workforce. We are committed to provide access & opportunity to individuals with disabilities and will provide reasonable accommodation to individuals throughout the recruitment and employment process. Should you require an accommodation, please contact hr-help-canada@synopsys.com.\n\nBase Salary Range:\n\nOttawa, Ottawa (Hines Road), Canada - $194,400-$291,600\n\nShow more\n\nShow less\n\nSeniority level\n\nMid-Senior level\n\nEmployment type\n\nFull-time\n\nIndustries\n\nSemiconductor Manufacturing, Software Development, and Computer Hardware Manufacturing",
+      "first_seen": "2026-12-01T09:47:52Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Ontario",
+      "geo_label": "Ontario",
+      "geo_city": "Ottawa",
+      "geo_province": "ON",
+      "geo_lat": 45.4215,
+      "geo_lon": -75.6972,
+      "geo_distance_km": 349.5,
+      "geo_rank": 203495,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
     {
       "company": "BrandBastion",
       "title": "Commercial Director (Enterprise SaaS)",
@@ -26418,7 +26474,7 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "ZipRecruiter",
-      "work_mode": "On-site",
+      "work_mode": "Hybrid",
       "work_mode_evidence": "description",
       "geo_category": "Canada (unspecified)",
       "geo_label": "Canada (unspecified)",
@@ -71627,7 +71683,8 @@
       "geo_version": 1,
       "salary": "$140,000 - $160,000",
       "duplicate_urls": [
-        "https://www.linkedin.com/jobs/view/4311962649/"
+        "https://www.linkedin.com/jobs/view/4311962649/",
+        "https://www.linkedin.com/jobs/view/4352646157/"
       ]
     },
     {
@@ -91509,7 +91566,8 @@
       "geo_version": 1,
       "duplicate_urls": [
         "https://www.linkedin.com/jobs/view/4492338854/",
-        "https://www.linkedin.com/jobs/view/4494286200/"
+        "https://www.linkedin.com/jobs/view/4494286200/",
+        "https://www.linkedin.com/jobs/view/4494835087/"
       ]
     },
     {
