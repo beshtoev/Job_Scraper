@@ -1,6 +1,198 @@
 {
-  "updated_at": "2026-12-01 03:41 UTC",
+  "updated_at": "2026-12-01 04:01 UTC",
   "jobs": [
+    {
+      "company": "Infrastructure Ontario",
+      "title": "Senior Vice President, Healthcare Implementation Req# 589",
+      "location": "Toronto, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340317200",
+      "date_posted": "2026-12-01",
+      "description": "Professional learning and development in project delivery, infrastructure development, program management, business planning, commercial management, healthcare…",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T04:01:35Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Estruxture Data Centers",
+      "title": "Vice-President, Financial Planning & Analysis (FP&A)",
+      "location": "Toronto, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340615740",
+      "date_posted": "2026-12-01",
+      "description": "Bachelor’s degree in Finance, Accounting, Economics, Engineering or a related discipline. Lead the annual budget and quarterly forecasting processes including P…",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T04:01:35Z",
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340615743"
+      ],
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Inland Deicing Services, LLC",
+      "title": "Director Corporate HR & Compliance",
+      "location": "Truro, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340278150",
+      "date_posted": "2026-12-01",
+      "description": "This role oversees HR operations, talent management, workforce planning, compensation programs, employee development, HR technology, and employee engagement…",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T04:01:35Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Canada (unspecified)",
+      "geo_label": "Canada (unspecified)",
+      "geo_city": "Truro",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 599999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Business Development Bank of Canada",
+      "title": "EXECUTIVE ASSISTANT TO THE CHIEF CORPORATE STRATEGY OFFICER (CSO)",
+      "location": "Montreal, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340321944",
+      "date_posted": "2026-12-01",
+      "description": "Coordinate strategic initiatives and senior leadership priorities, ensuring effective follow-up and timely delivery.",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T04:01:35Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Other Canada",
+      "geo_label": "Other Canada (QC)",
+      "geo_city": "Montreal",
+      "geo_province": "QC",
+      "geo_lat": 45.5019,
+      "geo_lon": -73.5674,
+      "geo_distance_km": 502.6,
+      "geo_rank": 405026,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "BC Pavco",
+      "title": "Chief Financial Officer",
+      "location": "Vancouver, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340215150",
+      "date_posted": "2026-12-01",
+      "description": "Strategic Leadership: Partner with the President & CEO and executive leadership team to develop and execute corporate strategy, annual business plans, financial…",
+      "salary": "$210k–$250k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T04:01:35Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Other Canada",
+      "geo_label": "Other Canada (BC)",
+      "geo_city": "Vancouver",
+      "geo_province": "BC",
+      "geo_lat": 49.2827,
+      "geo_lon": -123.1207,
+      "geo_distance_km": 3355.3,
+      "geo_rank": 433553,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Stellantis Financial Services Canada",
+      "title": "Chief Financial Officer - Canada",
+      "location": "Toronto, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340217338",
+      "date_posted": "2026-12-01",
+      "description": "Direct accounting policy development, technical accounting research, and implementation of new accounting standards, regulatory requirements, and accounting…",
+      "salary": "$160k–$210k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T04:01:35Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Estruxture Data Centers",
+      "title": "VP, Planification et analyse financière / VP, Financial Planning & Analysis",
+      "location": "Montreal, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010340615742",
+      "date_posted": "2026-12-01",
+      "description": "Économie de l'énergie : Réaliser des modélisations économiques avancées des structures tarifaires des services publics (p. ex., Hydro-Québec, IESO, AESO, BC…",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-01T04:01:35Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Other Canada",
+      "geo_label": "Other Canada (QC)",
+      "geo_city": "Montreal",
+      "geo_province": "QC",
+      "geo_lat": 45.5019,
+      "geo_lon": -73.5674,
+      "geo_distance_km": 502.6,
+      "geo_rank": 405026,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
     {
       "company": "PartnerRe",
       "title": "Head of Rewards & HR Operations",
@@ -57,7 +249,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340558973"
+      ]
     },
     {
       "company": "Infrastructure Ontario",
@@ -82,7 +277,10 @@
       "geo_source": "posting-address",
       "geo_confidence": "high",
       "geo_detail": "1 Dundas St West",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340524755"
+      ]
     },
     {
       "company": "MAQUETTE VlRTUELLE",
@@ -361,7 +559,7 @@
       "req_id": "",
       "date_posted": "2026-12-01",
       "date_seen": "2026-12-01T00:52:42Z",
-      "description": "",
+      "description": "Lead paid media strategy across community launches, ongoing community marketing, and brand and promotional campaigns. Measure, learn and stay ahead.",
       "is_remote": null,
       "department": "",
       "ats": "Builtin",
@@ -381,7 +579,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340325746"
+      ]
     },
     {
       "company": "EBC Inc.",
@@ -660,7 +861,8 @@
       "job_type": "fulltime",
       "work_arrangement": "On-site",
       "duplicate_urls": [
-        "https://ca.indeed.com/viewjob?jk=8f30a082592acc27"
+        "https://ca.indeed.com/viewjob?jk=8f30a082592acc27",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340326379"
       ]
     },
     {
@@ -852,7 +1054,7 @@
       "company_url": "https://ca.indeed.com/cmp/World-Vision-Canada",
       "date_posted": "2026-11-30",
       "description": "Are you looking for more than a job? At World Vision Canada we offer challenging careers that change the lives of children all over the world and it will change yours too. Come and be part of a team of 400 Canadians with a vision for the world: Life in all its fullness for every child.\n  \n  \n\nYou will experience Christian faith in action helping to make real and lasting change in the lives of the world’s most vulnerable children. Join the World Vision Canada team and be part of a powerful and effective force for good:\n  \n  \n\nFor Children. For Change. For Life.\n  \n  \n\n**Position:** VP, Growth\n  \n**Reports to:** CMO\n  \n**Position Term:** Full Time Permanent\n  \n**Primary Location:** Mississauga, Ontario, Canada\n  \n**Workplace Type:** Hybrid\n  \n  \n\nJob Purpose\n  \n  \n\nThe Vice President, Growth leads the Growth division within the Marketing \\& Product Ministry Portfolio and is accountable for World Vision Canada's supporter acquisition strategy, investment, and results. This role sets the division's multi\\-year direction, allocates acquisition investment across channels, and owns net\\-new supporter and revenue outcomes. It is an AI\\-forward role: building a division that uses AI, automation, and data to find, convert, and grow supporters more efficiently and at greater scale.\n  \n  \n\nThe Vice President is the senior leader most responsible for how acquisition priorities, investment, and trade\\-offs are balanced across ministry portfolios, divisions, and departments. Reporting to the CMO and working closely with VP, Product and Brand Division leaders within Marketing \\& Product, and with leaders across Philanthropy \\& Partnerships, International Programs, and Enterprise Technology \\& Transformation, the Vice President ensures that growth strategy translates into measurable acquisition and sustainable revenue.\n  \n  \n\nResponsibilities\n  \n  \n\nAcquisition Strategy \\& Portfolio Leadership\n  \n* Set the multi\\-year acquisition strategy and annual growth plan, balancing near\\-term return with long\\-term supporter value.\n* Own net\\-new supporter and revenue results across the organization, including mass\\-market acquisition.\n* Serve as the senior leader most responsible for identifying and driving shifts in investment, priorities, and approach across ministry portfolios, divisions, and departments to strengthen acquisition outcomes; resolve competing priorities within the organization and bring clear recommendations and trade\\-offs to executive leadership.\n* Coordinate with Philanthropy \\& Partnerships, which leads mid\\-level, major, and transformational giving and church engagement, and International Programs, which leads grants, so that net\\-new growth across the organization is planned and measured coherently.\n* Establish growth targets, hold the division accountable for results, and track performance, risks, and opportunities.\n* Lead emergency fundraising: decide when to mobilize, at what scale, and across which channels, balancing trade\\-offs with other priorities.\n* Identify growth opportunities across audiences, channels, products, and partnerships, including AI\\-enabled approaches, and test and scale what works.\n\n\nChannel Performance \\& Investment Management\n  \n* Own direct acquisition channels (digital, direct response, email, social, paid media, and telemarketing) and set their performance standards.\n* Own the website and giving experience through checkout, prioritizing conversion and the supporter experience.\n* Allocate acquisition investment and manage trade\\-offs across channels, optimizing cost to acquire (CAC) relative to supporter lifetime value (LTV).\n* Apply AI and automation across channels to improve targeting, personalization, creative development, and media optimization, lifting conversion and return on investment.\n* Partner with Brand Division leaders on how awareness and acquisition investment work together to build demand and improve growth efficiency.\n* Manage the division's budget, forecasting, and financial performance.\n\n\nData, AI \\& Experimentation\n  \n* Establish measurement frameworks, attribution approaches, and reporting practices that guide investment decisions across the portfolio.\n* Lead testing, segmentation, and optimization, building a culture of calculated risk that scales what works.\n* Champion the use of data, analytics, and supporter insights to inform decision\\-making.\n* Monitor sector trends, donor behaviour, emerging technologies, and competitor activity.\n* Work with the Director of Operations to help lead and drive the division's AI transformation — set the vision, redesign workflows around AI, choose tools, and put responsible\\-use governance and team enablement in place — to drive efficiency, effectiveness, and sharper decisions\n\n\nCross\\-Functional \\& Executive Leadership\n  \n* Partner closely with Philanthropy \\& Partnerships, International Programs, Finance, and Enterprise Technology \\& Transformation to deliver shared objectives.\n* Partner with Enterprise Technology \\& Transformation so acquisition's data, platform, and AI needs are reflected.\n* Advise executive leadership on decisions affecting supporter acquisition and revenue growth.\n* Contribute to the Marketing \\& Product senior leadership team on strategy, budget, and OKRs.\n* Partner with VP, Product on the handoff from donation into onboarding and post\\-giving journeys, with shared early\\-retention and lifetime\\-value measures that inform acquisition targets and investment.\n* Share acquisition insights on what attracts and converts supporters to inform product and experience priorities.\n\n\nTeam Leadership\n  \n* Lead, develop, and hold accountable the division's senior leaders and their teams across growth, marketing, digital, and performance disciplines.\n* Make organizational design recommendations and build leadership capability within the division.\n* Identify and engage outside agencies, consultants, and contractors to bolster the capabilities required for growth.\n* Foster a culture of collaborati",
-      "salary": "",
+      "salary": "$160k–$185k/yr",
       "salary_source": "",
       "salary_currency": "",
       "job_type": "fulltime",
@@ -876,6 +1078,7 @@
       "geo_detail": "",
       "geo_version": 1,
       "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340207907",
         "https://www.linkedin.com/jobs/view/4494573605/"
       ]
     },
@@ -1617,7 +1820,8 @@
       "geo_detail": "",
       "geo_version": 1,
       "duplicate_urls": [
-        "https://builtintoronto.com/job/vice-president-customer-success/12608430"
+        "https://builtintoronto.com/job/vice-president-customer-success/12608430",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010339980437"
       ]
     },
     {
@@ -2201,10 +2405,12 @@
       "geo_version": 1,
       "duplicate_urls": [
         "https://builtintoronto.com/job/senior-developer-data-governance-data-quality-vice-president/12608746",
-        "https://ca.indeed.com/viewjob?jk=d421bf5131642a40"
+        "https://ca.indeed.com/viewjob?jk=d421bf5131642a40",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340155537"
       ],
       "job_type": "fulltime",
-      "work_arrangement": "On-site"
+      "work_arrangement": "On-site",
+      "salary": "$121k–$171k/yr"
     },
     {
       "company": "RBC",
