@@ -1,34 +1,41 @@
 # Company Portals — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-01 10:16 UTC*
+*Last updated: 2026-12-01 13:54 UTC*
 
-**7 new role(s)** since last run · 1217 total in current portal openings
+**9 new role(s)** since last run · 1204 total in current portal openings
 
-### [Senior Director Applied Machine Learning](https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Redwood-City/Senior-Director-AI--Chief-Revenue-Organization_JR-164181) — Equinix
-- 📍 **Location:** Redwood City; Toronto; Dallas Infomart Office DAI
+### [Director, Integrated Marketing](https://job-boards.greenhouse.io/range/jobs/5312687007) — Range
+- 📍 **Location:** Toronto, ON, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [Directeur(trice) / Director - Digital Platforms & Delivery Excellence](https://jobs.workable.com/view/naocSQpnVgFnefTvVnoo1S/hybrid-directeur(trice)-%2F-director---digital-platforms-%26-delivery-excellence-in-montreal-at-genetec) — Genetec
-- 📍 **Location:** Montreal, Quebec, Canada
+### [Senior Vice President, Partner Relations](https://job-boards.greenhouse.io/range/jobs/5312699007) — Range
+- 📍 **Location:** United States / Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [VP, Creative](https://job-boards.greenhouse.io/range/jobs/5312701007) — Range
+- 📍 **Location:** Toronto, ON, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Director, Climate Mobilization](https://jobs.workable.com/view/aME2PcKonYhVcPE9XU6D8e/hybrid-director%2C-climate-mobilization-in-toronto-at-findev-canada) — FinDev Canada
+- 📍 **Location:** Toronto, Ontario, Canada
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-09-01
+- 🕒 **Posted:** 2026-11-25
 
-### [Commercial Director (Enterprise SaaS)](https://jobs.workable.com/view/62738oNBQ2khv7K9vzD6we/remote-commercial-director-(enterprise-saas)-in-canada-at-brandbastion) — BrandBastion
-- 📍 **Location:** Canada
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-01
-
-### [Senior Director, Infrastructure Engineering](https://builtintoronto.com/job/senior-director-infrastructure-engineering/12628781) — Lyft
+### [Director, Dealer Channel & UEI Financing Operations](https://builtintoronto.com/job/director-dealer-channel-uei-financing-operations/12648724) — Reliance Home Comfort
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [Director, Segment CGT Innovation](https://builtintoronto.com/job/director-segment-cgt-innovation/12629404) — Kenvue
+### [Director, Facility Operations](https://builtintoronto.com/job/director-facility-operations/12634856) — BGIS
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [Application Development Tech Lead, Vice President](https://builtintoronto.com/job/application-development-tech-lead-vice-president/12417683) — Citi
+### [Director, Mechanical Engineering](https://builtintoronto.com/job/director-mechanical-engineering/12630392) — Hadrian
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [VP, Optical Engineering & Manufacturing](https://builtintoronto.com/job/vp-optical-engineering-manufacturing/11435069) — Nokia
+### [Head of Direct Sales (North America & EMEA- remote work)](https://builtintoronto.com/job/head-direct-sales-north-america-emea-remote-work/12636846) — TuxCare
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Head of Direct Sales (North America & EMEA- remote work)](https://builtintoronto.com/job/head-direct-sales-north-america-emea-remote-work/12636661) — Cloudlinux
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-01
