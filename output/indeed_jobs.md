@@ -1,51 +1,38 @@
 # 🟦 Indeed — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-01 19:04 UTC*
+*Last updated: 2026-12-01 21:07 UTC*
 
-**8 new role(s)** since last run · 33 total in last 24h
+**6 new role(s)** since last run · 34 total in last 24h
 
-### [Vice President Communications & Marketing](https://ca.indeed.com/viewjob?jk=133e6264c6760f37) — Covenant House International
+### [Director, Competitive Intelligence](https://ca.indeed.com/viewjob?jk=aefd7e1baee1fdea) — Salesforce
 - 📍 **Location:** Toronto, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-01
 
-### [Managing Director, Embedded Finance Technology](https://ca.indeed.com/viewjob?jk=1932262633468753) — BMO Financial Group
-- 📍 **Location:** Toronto, ON, CA
+### [Director, Customer Experience](https://ca.indeed.com/viewjob?jk=9511af7404e3a470) — BGIS
+- 📍 **Location:** Markham, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-01
 
-### [Director, Core Engineering](https://ca.indeed.com/viewjob?jk=bd3cf52151417047) — De Havilland Aircraft of Canada Ltd
-- 📍 **Location:** Mississauga, ON, CA
+### [Director, Transformation - Commercial & Vendor Strategy](https://ca.indeed.com/viewjob?jk=856367bdbc41af11) — Scotiabank
+- 📍 **Location:** Toronto, ON, CA
 - **Work mode:** On-site
-- **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-01
 
-### [Director, Servicing Operations and Shared Services - Canada](https://ca.indeed.com/viewjob?jk=8e29778cf0cb3c5b) — Stellantis
+### [Senior Vice President, Healthcare Implementation Req# 589](https://ca.indeed.com/viewjob?jk=d02db79b7fd91c88) — Infrastructure Ontario
 - 📍 **Location:** Toronto, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-11-23
+- 🕒 **Posted:** 2026-11-29
 
-### [Head of SEO](https://ca.indeed.com/viewjob?jk=c4170beda52e7f95) — OneCore Media
-- 📍 **Location:** North York, ON, CA
+### [Director, Enterprise Platforms](https://ca.indeed.com/viewjob?jk=f2485c325a26348c) — Kindred Credit Union
+- 📍 **Location:** Kitchener, ON, CA
 - **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-01
 
-### [Senior Vice President, Healthcare Implementation](https://ca.indeed.com/viewjob?jk=5679b2a9c32d0752) — Infrastructure Ontario
-- 📍 **Location:** Toronto, ON, CA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-11-30
-
-### [General Counsel and Head of Compliance](https://ca.indeed.com/viewjob?jk=f8e3ec62dd34a960) — Loop Financial
-- 📍 **Location:** Toronto, ON, CA
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-01
-
-### [Director, Pension Administration](https://ca.indeed.com/viewjob?jk=88bd69d81e11dfcb) — Prudent Benefits Administration Services Inc
-- 📍 **Location:** Etobicoke, ON, CA
+### [Director of Quality](https://ca.indeed.com/viewjob?jk=4250b93237cf1acf) — Tri-Mach Group Inc.
+- 📍 **Location:** Elmira, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-01
