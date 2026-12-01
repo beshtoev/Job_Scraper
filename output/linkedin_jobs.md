@@ -1,17 +1,17 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-01 10:26 UTC*
+*Last updated: 2026-12-01 11:10 UTC*
 
 **3 new role(s)** since last run · 4 total in last 1h
 
-### [Regional Vice President RVP Equipment Finance Sales](https://www.linkedin.com/jobs/view/4494834342/) — National Bank of Canada
-- 📍 **Location:** Mississauga, Ontario, Canada
+### [Director, Growth Marketing](https://www.linkedin.com/jobs/view/4496709651/) — League
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $145K-$180K
 - 🕒 **Posted:** 2026-12-01
 
-### [VP régionale Ventes en Financement d’équipement](https://www.linkedin.com/jobs/view/4494825668/) — National Bank of Canada
-- 📍 **Location:** Mississauga, Ontario, Canada
+### [Director, Challenging Pipelines](https://www.linkedin.com/jobs/view/4489145859/) — NDT Global
+- 📍 **Location:** Leduc, Alberta, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [Director, Finance](https://www.linkedin.com/jobs/view/4489106503/) — NB Energy and Utilities Board / Commission de l'énergie et des services publics du N.-B.
-- 📍 **Location:** Saint John, New Brunswick, Canada
-- 💰 **Salary:** $131,000.00/yr - CA$139,000.00/yr
+### [Project Director, Cross-Functional Programs (18 Month Contract)](https://www.linkedin.com/jobs/view/4496715502/) — Q4
+- 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-01
