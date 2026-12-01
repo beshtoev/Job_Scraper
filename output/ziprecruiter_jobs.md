@@ -1,5 +1,5 @@
 # 🟧 ZipRecruiter — Executive Data, AI & Transformation Roles
-*Last updated: 2026-11-30 22:37 UTC*
+*Last updated: 2026-12-01 00:04 UTC*
 
 **0 new role(s)** since last run · 7 total in last 24h
 
