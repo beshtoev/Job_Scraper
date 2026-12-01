@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 13:02 UTC",
+  "updated_at": "2026-12-01 13:46 UTC",
   "jobs": [
     {
       "company": "Capilaux Aero",
@@ -60,8 +60,8 @@
       "salary": "",
       "ats": "LinkedIn",
       "first_seen": "2026-12-01T13:02:32Z",
-      "work_mode": "",
-      "work_mode_evidence": "",
+      "work_mode": "Hybrid",
+      "work_mode_evidence": "description",
       "geo_category": "GTA",
       "geo_label": "GTA",
       "geo_city": "Greater Toronto Area",
@@ -73,7 +73,8 @@
       "geo_source": "inferred",
       "geo_confidence": "low",
       "geo_detail": "centre of Greater Toronto Area",
-      "geo_version": 1
+      "geo_version": 1,
+      "description": "Job Requisition ID #\n\n26WD101506\n\nPosition Overview\n\nAutodesk is seeking an exceptional product leader to shape the future of how the Architecture, Engineering, and Construction (AEC) industry creates, connects, and uses design and engineering data.\n\nAs Sr. Director of Product Management for AEC Data, you will lead the strategy for a portfolio of data products and capabilities powering Autodesk Forma Industry Cloud and our broader AEC ecosystem. This is an opportunity to shape a critical foundation for Autodesk's next generation of AEC products, unlocking new ways for customers and developers to work with connected design and engineering data.\n\nWe are looking for a leader with outstanding product judgment, deep experience building data products and platforms, and a proven ability to translate complex technology into customer and business value. You will lead a team of product managers and work across Autodesk's product and engineering organizations to drive strategy, alignment, and results.\n\nThis is a global, hybrid role based in the US, Canada, or UK, reporting to the VP of AEC Data, with travel up to 25%.\n\nPrimary Responsibilities\n\nProduct Strategy & Execution\n\nDrive the strategy for context-rich AEC data capabilities that connect domain entities, relationships, and semantics, enabling intelligent applications, connected workflows, and AI-powered experiences.\nOwn product priorities and roadmaps, balancing near-term customer value with long-term platform investments.\nLead product discovery, ensuring teams focus on meaningful customer problems and validate opportunities before committing to solutions.\nEstablish clear success metrics and drive accountability for product adoption, customer outcomes, and business impact.\nMake strategic product and investment trade-offs, influencing executive stakeholders and cross-functional leaders.\n\nData Products & Platforms\n\nLead the development of data products and platform capabilities that make complex AEC data accessible, interoperable, and reusable across applications and workflows.\nApply strong product thinking to data models, APIs, and services, treating them as products with clear customers, value propositions, and measurable outcomes.\nPartner with engineering leadership to balance customer needs, technical feasibility, scalability, and long-term architectural evolution.\nDrive adoption of shared data capabilities across Autodesk products, customers, and developer ecosystems.\n\nLeadership & Influence\n\nBuild and lead a high-performing product management organization, developing product leaders and establishing a culture of strong product judgment, customer focus, and accountability.\nEstablish rigorous prioritization, continuous discovery, and outcome-driven product management practices.\nLead through influence across Autodesk's product, engineering, and business organizations to align priorities and deliver results\nEngage with customers, partners, and senior executives to communicate product vision and shape strategic direction.\n\nMinimum Qualifications\n\n10+ years of software product management experience, including leadership of complex enterprise software, platform, or data products.\n5+ years leading and developing product management teams.\nDemonstrated success building product data platforms or capabilities that model, connect, manage, and expose complex domain data across applications, including domain data models, APIs, and shared data services.\nProven ability to define product strategy, identify customer opportunities, make investment trade-offs, and deliver measurable business outcomes.\nStrong product discovery skills and experience driving products from concept through adoption and growth.\nAbility to translate complex technical capabilities into compelling customer value and business opportunities.\nExceptional communication, storytelling, and presentation skills, with the ability to articulate complex product strategies, influence executive decisions, and inspire alignment across technical, business, and customer audiences.\n\nPreferred Qualifications\n\nExperience building data products and capabilities involving complex domain-specific data (e.g., engineering, design, manufacturing), including context graphs, knowledge graphs, semantic data models, or similar approaches to representing and connecting data relationships.\nUnderstanding of AEC workflows, BIM, and industry data standards such as IFC.\nExperience building platform ecosystems and driving adoption across multiple product teams or external developers.\nFamiliarity with domain modeling, interoperability, data lifecycle management, and AI-enabled product capabilities.\nMBA or equivalent business leadership experience.\n\nLearn More\n\nAbout Autodesk\n\nWelcome to Autodesk! Amazing things are created every day with our software – from the greenest buildings and cleanest cars to the smartest factories and biggest hit movies. We help innovators turn their ideas into reality, transforming not only how things are made, but what can be made.\n\nWe take great pride in our culture here at Autodesk – it’s at the core of everything we do. Our culture guides the way we work and treat each other, informs how we connect with customers and partners, and defines how we show up in the world.\n\nWhen you’re an Autodesker, you can do meaningful work that helps build a better world designed and made for all. Ready to shape the world and your future? Join us!\n\nBenefits\n\nFrom health and financial benefits to time away and everyday wellness, we give Autodeskers the best, so they can do their best work. Learn more about our benefits in the U.S. by visiting https://benefits.autodesk.com/\n\nSalary transparency\n\nSalary is one part of Autodesk’s competitive compensation package. For U.S.-based roles, we expect a starting base salary between $206,000 and $369,050. Offers are based on the candidate’s experience and geographic location, and may exceed this range. In addition to base salaries, our compensation package may include annual cash bonuses, commissions for sales roles, stock grants, and a comprehensive benefits package.\n\nEqual Employment Opportunity\n\nAt Autodesk, we're building a diverse workplace and an inclusive culture to give more people the chance to imagine, design, and make a better world. Autodesk is proud to be an equal opportunity employer and considers all qualified applicants for employment without regard to race, color, religion, age, sex, sexual orientation, gender, gender identity, national origin, disability, veteran status or any other legally protected characteristic. We also consider for employment all qualified applicants regardless of criminal histories, consistent with applicable law.\n\nBelonging\n\nWe take pride in cultivating a culture of belonging where everyone can thrive. Learn more here: https://www.autodesk.com/company/global-belonging\n\nIn-Person Onboarding and Identity Verification\n\nThis role may require in-person onboarding and/or in-person ID verification.\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nSoftware Development, Design Services, and IT Services and IT Consulting"
     },
     {
       "company": "BGIS",
@@ -97,7 +98,8 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "description": "Summary\n\nJOB DESCRIPTION\n\nThe Managing Director, Projects accountable for strategic program management, meeting business development, growth and profitability objectives, client relationship management and people leadership.\n\nKey Duties & Responsibilities\n\nStrategic Program Management & Delivery\n\nAccountable for strategic program management and overall program delivery for assigned client programs.\nDevelops strategic plans, priorities, objectives and budget for assigned programs.\nDirects program execution. Accountable for ensuring programs are delivered on-time, on-budget, within scope and in compliant with all regulatory, environmental, health and safety requirements.\nDirects the development and execution of risk management plans, where required.\nAccountable for meeting performance metrics for assigned programs.\nProvides strong leadership, guidance, coaching and support to the project management team in the continuous review, identification, development and implementation of processes and technological improvements to optimize program delivery.\n\nProfitability\n\nAccountable for meeting profitability targets through effective planning, leadership, operational, financial and risk management, and implementation of process and technological improvements for assigned programs.\nCollaborates with Finance team to ensure ongoing profitability.\nContributes to the development of product line strategy.\n\nBusiness Development\n\nContinuously engages clients in discussions to understand and anticipate needs, identify and recommend additional services.\nDevelops and implements program expansion plans.\nContributes to product line’s growth by providing input to the development of client retention and acquisition strategies and plans.\nCollaborates with relevant concerned parties on business pursuits.\nInterfaces and collaborates with client business groups to identify opportunities for additional businesses.\nContributes to proposal development.\nActively attends relevant events in order to establish market presence and contribute to brand awareness. Networks to maintain awareness of potential opportunities.\n\nClient Relationship Management\n\nDevelops and maintains effective relationships with clients. Position level of client representatives with whom this position interacts with include those at the executive and senior management level.\nAccountable for resolving escalated issues from project management team members, managing client expectations, and ensuring client satisfaction.\nContinuously engages clients in discussions to understand and anticipate needs.\nIdentifies and recommends opportunities for additional businesses.\n\nPeople Leadership\n\nAccountable for employee engagement, development and performance management, hiring and retention, compensation recommendations\nLeads by example to earn respect and trust of peers, employees and clients.\n\nKnowledge & Skills\n\nUniversity degree in Architecture or Engineering.\nAt least 15 years of project and program management work experience including at least 5 years of managing a team.\nFully developed strategic program management abilities.\nExceptionally-skilled business management ability and exceptional business acumen\nExceptionally-skilled business financial management ability and exceptional financial acumen. Significant experience in meeting financial and business profitability objectives\nExceptionally skilled at influencing, persuading and negotiating with client representatives at the senior management to executive position level\nExceptionally skilled at building and managing relationships with client representatives at the senior management to executive level\nExceptionally skilled at managing client expectations\nHighly skilled at leading and engaging a team of individuals\nHighly skilled at managing vendor performance.\nPossesses a continuous improvement and quality mindset along with a desire to continuously seek and incorporate innovative practices and technologies in order to deliver value to the client\nComputer proficiency in MS Office applications in particular – MS Project, MS Excel, MS Outlook, along with ability to quickly learn new applications\n\nLicenses and/or Professional Accreditation\n\nOne or more of the following, an asset:\nProject Management Institute Accreditation\nProgram Management Professional Accreditation.\nLEED certification\n\nAbout Us\n\nWe value transparency in our hiring processes. Please note, artificial intelligence may be used in certain stages to screen, assess, or select applicants, however, a human reviewer makes all final decisions. This posting is for an existing vacancy.\n\nAbout The Team\n\nBGIS is a global leader in integrated facility management services. With a combined team of over 10,000 globally, BGIS relentlessly focuses on delivering innovative service solutions that create value for its clients. Globally, BGIS manages over 50,000 facilities totaling more than 600 million square feet across several markets including government, higher education, utilities, telecommunications, financial services, oil & gas, healthcare and cloud enterprise. In addition to managing a diverse portfolio of corporate offices, retail, colleges, hospitals and industrial assets, BGIS is a world leader in the management of data centers and other critical environments.\n\nAt BGIS we believe that diversity and inclusion is a key business driver, such that we never lose sight of its importance as it is woven into the fabric if our organization. We are committed to maintaining a barrier-free recruitment process by providing equal employment opportunities through recruiting and retention of individuals of all backgrounds. We recognize that promoting diversity is an essential component of our continuing pursuit for organizational success!\n\nBGIS is an equal opportunity employer, and we welcome you to apply for a position with us! If you require accommodation during the recruitment process, please contact us at askPC@bgis.com. Upon request for accommodation, we will consult with the applicant in question and provide, or arrange for the provision of, a suitable accommodation in a manner that takes into account the applicant's accessibility needs due to disability.\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nFacilities Services"
     },
     {
       "company": "Begun",
@@ -26916,7 +26918,7 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "ZipRecruiter",
-      "work_mode": "On-site",
+      "work_mode": "Hybrid",
       "work_mode_evidence": "description",
       "geo_category": "Canada (unspecified)",
       "geo_label": "Canada (unspecified)",
@@ -41166,7 +41168,10 @@
       "geo_source": "inferred",
       "geo_confidence": "low",
       "geo_detail": "only country stated",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4489134194/"
+      ]
     },
     {
       "company": "CPP Investments | Investissements RPC",
@@ -43640,7 +43645,10 @@
       "geo_source": "inferred",
       "geo_confidence": "low",
       "geo_detail": "only country stated",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4489134048/"
+      ]
     },
     {
       "company": "EY",
@@ -62790,8 +62798,10 @@
       "geo_detail": "100 King Street West",
       "geo_version": 1,
       "duplicate_urls": [
-        "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Director---Assistant-Market-Leader--Private-Wealth_R260020481"
-      ]
+        "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Director---Assistant-Market-Leader--Private-Wealth_R260020481",
+        "https://www.linkedin.com/jobs/view/4439097415/"
+      ],
+      "salary": "$85,500.00 - $185,000.00"
     },
     {
       "company": "Mondelēz International",
@@ -65108,7 +65118,7 @@
       "url": "https://builtintoronto.com/job/director-strategic-alliances/11758832",
       "direct_url": "https://builtintoronto.com/job/director-strategic-alliances/11758832",
       "req_id": "",
-      "date_posted": "",
+      "date_posted": "2026-12-01",
       "date_seen": "2026-11-19T00:37:32Z",
       "description": "",
       "is_remote": null,
@@ -65130,7 +65140,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4481292635/"
+      ]
     },
     {
       "company": "Foundant Technologies",
@@ -95823,7 +95836,8 @@
       "geo_version": 1,
       "duplicate_urls": [
         "https://www.linkedin.com/jobs/view/4457632958/",
-        "https://www.linkedin.com/jobs/view/4479632466/"
+        "https://www.linkedin.com/jobs/view/4479632466/",
+        "https://www.linkedin.com/jobs/view/4487928197/"
       ]
     },
     {
@@ -136334,31 +136348,6 @@
         "https://www.linkedin.com/jobs/view/4474792056/",
         "https://www.linkedin.com/jobs/view/4490433449/"
       ]
-    },
-    {
-      "company": "Lakeshore Human Capital Inc.",
-      "title": "Vice President Finance",
-      "location": "Brampton, Ontario, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4485420171/",
-      "date_posted": "2026-11-01",
-      "salary": "$150,000 to $200,000",
-      "ats": "LinkedIn",
-      "description": "Our client is a diversified privately-held company that has been in business for over 25 years. They have over 500 employees and are growing across North America and have the immediate need for a Vice President, Finance. This is an on-site\nrole located in Brampton, ON.\n\nTHE POSITION\n\nReporting to the CFO, our client has the immediate need to recruit a VP Finance who will play an important role in leading and managing the financial operations and reporting of the company. You will be responsible for overseeing all aspects of financial management, providing strategic financial guidance, and contributing to the overall success and growth of the organization. Your expertise in financial analysis, forecasting, and decision-making will be crucial in driving the company’s financial performance and ensuring its long-term financial stability.\n\nSpecific responsibilities include, but are not limited, to the following:\n\n·Lead the financial reporting process and maintain effective controls over the responsibility, accuracy, and completeness of the results through a detailed understanding and ownership of the accounting processes and core operational systems. \n·Lead the budgeting, forecasting, and financial modelling processes to ensure accurate and comprehensive financial projections.\n·Conduct regular analysis of financial performance, identifying trends, risks, and opportunities for improvement. \n·Oversee day-to-day financial operations, including accounting, treasury, taxation, and financial systems.\n·Manage cash flow, working capital, and capital allocation to optimize financial resources.\n·Implement internal controls and best practices to safeguard company assets and maintain financial integrity.\n·Provide financial insights and analysis to support key business decisions, such as investments, mergers and acquisitions, and expansion initiatives.\n·Build, lead, and mentor a high-performing finance and accounting team, fostering a collaborative and results-driven culture.\n·Collaborate with external stakeholders, including auditors, tax advisors, and financial institutions.\n·Identify accounting simplification where appropriate. \n·Manage the annual external audit process. \n\nPROFESSIONAL EXPERIENCE AND QUALIFICATIONS\n\n·Approximately 12+ years of demonstrated technical financial acumen in accounting and reporting. Preferably have trained as a CPA with one of the public accounting firms. \n·A minimum of 3-5 years at the Director/VP level having managed a team. \n·Current or previous experience working in a public-company reporting environment either leading or having responsibility for multiple facets of the finance function.\n·Strong technical accountant with a preference for someone with IFRS reporting experience.     \n·An understanding of tax planning and tax structuring. \n\nPERSONAL CHARACTERISTICS\n\n·Strong communication and interpersonal skills.\n·Hands-on; will “roll up sleeves” to do the work. \n·Highly analytical and intellectually curious. Able to “connect the dots” and communicate financial data in a meaningful way. \n·High level of integrity, confidentiality, and accountability.\n·A positive and “can do” attitude and gets things done; demonstrates initiative.   \n\nEDUCATION\n\n·University Degree.\n·CPA designation\n\nCOMPENSATION\n\nOur client is targeting a base salary of approximately $150,000 to $200,000 plus annual bonus, and benefits. There is no RSP or LTI. There is some flexibility on the base salary for the right candidate.\n\nWe thank all applicants but only those selected for an interview will be contacted.\n\nShow more\n\nShow less\n\nSeniority level\n\nExecutive\n\nEmployment type\n\nFull-time\n\nIndustries\n\nBusiness Consulting and Services",
-      "first_seen": "2026-11-01T13:40:46Z",
-      "work_mode": "On-site",
-      "work_mode_evidence": "description",
-      "geo_category": "GTA",
-      "geo_label": "GTA",
-      "geo_city": "Brampton",
-      "geo_province": "ON",
-      "geo_lat": 43.7315,
-      "geo_lon": -79.7624,
-      "geo_distance_km": 29.6,
-      "geo_rank": 100296,
-      "geo_source": "posting-city",
-      "geo_confidence": "medium",
-      "geo_detail": "",
-      "geo_version": 1
     }
   ]
 }
