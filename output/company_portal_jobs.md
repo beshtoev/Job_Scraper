@@ -1,47 +1,56 @@
 # Company Portals — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-01 00:53 UTC*
+*Last updated: 2026-12-01 04:08 UTC*
 
-**11 new role(s)** since last run · 1210 total in current portal openings
+**13 new role(s)** since last run · 1220 total in current portal openings
 
-### [Director, Medical Insights](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/Director--Medical-Insights_4968113-1) — Pfizer
-- 📍 **Location:** United States - New York - New York City; North America - Any Pfizer Site
-- 🕒 **Posted:** 2026-11-20
-
-### [Director of Business Operations](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Director-of-Business-Operations_JREQ204122) — Thomson Reuters
-- 📍 **Location:** United States of America, Eagan, Minnesota; United States of America, Frisco, Texas; Canada, Toronto, Ontario; United States of America, Ann Arbor, Michigan
-- 🕒 **Posted:** 2026-11-30
-
-### [Senior Director, Global Tax Operations & Compliance](https://builtintoronto.com/job/senior-director-global-tax-operations-compliance/12617366) — Block
+### [Senior Director, Radiotracer Supply Strategy and External Engagement](https://builtintoronto.com/job/senior-director-radiotracer-supply-strategy-and-external-engagement/12266324) — Eli Lilly and Company
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [Director, Brand Marketing](https://builtintoronto.com/job/director-brand-marketing/12618365) — Mattamy Homes
+### [Art Director - Thinkingbox](https://builtintoronto.com/job/art-director-thinkingbox/12622917) — Thinkingbox
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [Project Director -  Tunnel & Underground Group](https://builtintoronto.com/job/project-director-tunnel-underground-group/12614499) — EBC Inc.
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-11-30
-
-### [Director, Social Marketing](https://builtintoronto.com/job/director-social-marketing/12613696) — Kenvue
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-11-30
-
-### [Director, Data Engineering](https://builtintoronto.com/job/director-data-engineering/11708422) — Mastercard
-- 📍 **Location:** Toronto, Ontario, Canada
-
-### [Senior Director, Product Security](https://builtintoronto.com/job/senior-director-product-security/12406904) — 1Password
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-11-22
-
-### [Director of Agent Access](https://builtintoronto.com/job/director-product-ai-growth/11585137) — 1Password
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-11-22
-
-### [Vice President, Enterprise Applications](https://builtintoronto.com/job/vice-president-enterprise-applications/12617846) — Nicola Wealth
+### [Director, Risk Management - Canada](https://builtintoronto.com/job/director-risk-management-canada/12622210) — First Investors Financial Services
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [Chief of Staff to the CTO (Technical Integrator)](https://builtintoronto.com/job/chief-staff-cto-technical-integrator/12615205) — NexScale
+### [Senior Director, Product Management – In-House Use Cases](https://builtintoronto.com/job/senior-director-product-management-house-use-cases/11215576) — Thomson Reuters
 - 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-11-30
+- 🕒 **Posted:** 2026-12-01
+
+### [Director of Business Operations](https://builtintoronto.com/job/director-business-operations/12621914) — Thomson Reuters
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Senior Director, Product Management – Transactional Use Cases](https://builtintoronto.com/job/senior-director-product-management-transactional-use-cases/11215566) — Thomson Reuters
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Senior Director - AMER Customer Success Management Leader](https://builtintoronto.com/job/senior-director-amer-customer-success-management-leader/12390324) — Equinix
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Regional VP Systems Engineering, Central Canada](https://builtintoronto.com/job/regional-vp-systems-engineering-central-canada/12622913) — Fortinet
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Vice President, Data Science & AI Lead](https://builtintoronto.com/job/vice-president-data-science-ai-lead/12622305) — Antares Capital LP
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Application Development Tech Lead, Vice President](https://builtintoronto.com/job/application-development-tech-lead-vice-president/12429024) — Citigroup
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Senior Developer (Data Governance & Data Quality) - Vice President](https://builtintoronto.com/job/senior-developer-data-governance-data-quality-vice-president/12620114) — Citigroup
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Head of Engineering](https://builtintoronto.com/job/head-engineering/12619987) — Gigi
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Chief Financial Officer - Canada](https://builtintoronto.com/job/chief-financial-officer-canada/12622209) — First Investors Financial Services
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-01
