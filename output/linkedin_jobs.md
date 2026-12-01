@@ -1,43 +1,88 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-01 03:41 UTC*
+*Last updated: 2026-12-01 04:50 UTC*
 
-**9 new role(s)** since last run · 21 total in last 1h
+**20 new role(s)** since last run · 40 total in last 1h
 
-### [Head of Rewards & HR Operations](https://www.linkedin.com/jobs/view/4496251077/) — PartnerRe
+### [Director, Digital Product – Wealth Management Online](https://www.linkedin.com/jobs/view/4496572651/) — RBC
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [Senior Vice President, Healthcare Implementation](https://www.linkedin.com/jobs/view/4496232876/) — Infrastructure Ontario
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $185,00 - $215,000K
+### [Director of Finance](https://www.linkedin.com/jobs/view/4495662861/) — O'Briens Corporate Group
+- 📍 **Location:** Kapuskasing, Ontario, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [Head of Marketing Operations](https://www.linkedin.com/jobs/view/4496239425/) — Cohere
-- 📍 **Location:** Ottawa, Ontario, Canada
-- 🕒 **Posted:** 2026-11-30
-
-### [Vice President, Enterprise Applications](https://www.linkedin.com/jobs/view/4496543536/) — Nicola Wealth
+### [Finance Director](https://www.linkedin.com/jobs/view/4496257235/) — University Settlement Toronto
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $190,000 - $220,000
-- 🕒 **Posted:** 2026-11-30
+- 🕒 **Posted:** 2026-12-01
 
-### [Director, Software Development](https://www.linkedin.com/jobs/view/4479932927/) — Autodesk
+### [Vice-President, Financial Planning & Analysis (FP&A)](https://www.linkedin.com/jobs/view/4496251718/) — eStruxture Data Centers
+- 📍 **Location:** Rocky View County, Alberta, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [VP, Planification et analyse financière / VP, Financial Planning & Analysis](https://www.linkedin.com/jobs/view/4496271030/) — eStruxture Data Centers
+- 📍 **Location:** Montreal, Quebec, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Director, Business Operations - Faculty of Arts](https://www.linkedin.com/jobs/view/4496542326/) — University of Calgary
+- 📍 **Location:** Calgary, Alberta, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Vice-President, Financial Planning & Analysis (FP&A)](https://www.linkedin.com/jobs/view/4496256550/) — eStruxture Data Centers
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Director of Business Operations](https://www.linkedin.com/jobs/view/4496257577/) — Thomson Reuters
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $137,200 USD - $254,800 USD
+- 🕒 **Posted:** 2026-12-01
+
+### [Director, Real Estate, Leasing, & Portfolio Planning](https://www.linkedin.com/jobs/view/4496240696/) — BC Housing
+- 📍 **Location:** Burnaby, British Columbia, Canada
+- 💰 **Salary:** $145,634 - $171,334 Annually
+- 🕒 **Posted:** 2026-12-01
+
+### [Lifeteams Managing Director](https://www.linkedin.com/jobs/view/4494802330/) — Greater Vancouver Youth Unlimited
+- 📍 **Location:** Abbotsford, British Columbia, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Director, Software Development](https://www.linkedin.com/jobs/view/4479945393/) — Autodesk
 - 📍 **Location:** Montreal, Quebec, Canada
 - 🕒 **Posted:** 2026-11-30
 
-### [Senior Director, Client Partner](https://www.linkedin.com/jobs/view/4496221837/) — Zaelab
+### [VP, Growth](https://www.linkedin.com/jobs/view/4494573605/) — World Vision Canada
+- 📍 **Location:** Mississauga, Ontario, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Director, Digital Product Management – Advisor Experience](https://www.linkedin.com/jobs/view/4496546574/) — Recruit Action inc.
+- 📍 **Location:** Waterloo, Ontario, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Director of Finance - Contract](https://www.linkedin.com/jobs/view/4494579401/) — The Mason Group - Strategic Search Partners
+- 📍 **Location:** Kitchener, Ontario, Canada
+- 💰 **Salary:** $150,000.00/yr - CA$160,000.00/yr
+- 🕒 **Posted:** 2026-11-30
+
+### [Executive Director](https://www.linkedin.com/jobs/view/4496513916/) — MAQUETTE VlRTUELLE
+- 📍 **Location:** Montreal, Quebec, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Managing Director, Commercial Diversified - Alberta South](https://www.linkedin.com/jobs/view/4496549374/) — ATB Financial
+- 📍 **Location:** Calgary, Alberta, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Chief Investment Officer - Chef des investissements](https://www.linkedin.com/jobs/view/4496232410/) — Boann
 - 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-11-30
 
-### [Director, Transformation Delivery](https://www.linkedin.com/jobs/view/4496234550/) — Manulife
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Site Director II](https://www.linkedin.com/jobs/view/4494578349/) — C.H. Guenther
+- 📍 **Location:** Dollard-des-Ormeaux, Quebec, Canada
 - 🕒 **Posted:** 2026-11-30
 
-### [Director, Strategic Business Initiatives - Toronto](https://www.linkedin.com/jobs/view/4496215991/) — Scotiabank
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Senior Director, Workforce Development](https://www.linkedin.com/jobs/view/4496528779/) — The Fedcap Group
+- 📍 **Location:** Hamilton, Ontario, Canada
+- 💰 **Salary:** $160,000–$185,000 annually
 - 🕒 **Posted:** 2026-11-30
 
-### [Director of Human Resources](https://www.linkedin.com/jobs/view/4496526769/) — AeroVect
+### [Managing Director, Strategic Workforce Planning](https://www.linkedin.com/jobs/view/4496529972/) — BMO
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $180,000.00/yr - CA$230,000.00/yr
 - 🕒 **Posted:** 2026-11-30
