@@ -1,16 +1,28 @@
 # 🟦 Indeed — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-01 05:35 UTC*
+*Last updated: 2026-12-01 07:38 UTC*
 
-**2 new role(s)** since last run · 23 total in last 24h
+**4 new role(s)** since last run · 27 total in last 24h
 
-### [Vice-President, Financial Planning & Analysis (FP&A)](https://ca.indeed.com/viewjob?jk=6227b9f496e84de3) — eStruxture Data Centers
+### [Director of Business Development (Full Time with Benefits)](https://ca.indeed.com/viewjob?jk=79a535955b412f48) — Integracare Inc.
 - 📍 **Location:** Toronto, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-11-30
 
-### [Director, Pricing Operations](https://ca.indeed.com/viewjob?jk=17e4c6e33e5ea1d6) — Sectigo
-- 📍 **Location:** Ottawa, ON, CA
-- **Work mode:** Remote in-state eligible
+### [Director, Digital Product – Wealth Management Online](https://ca.indeed.com/viewjob?jk=1cdfd95f652a39a7) — RBC
+- 📍 **Location:** Toronto, ON, CA
+- **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-11-30
+- 🕒 **Posted:** 2026-12-01
+
+### [Sr. Category Director, Center of Store](https://ca.indeed.com/viewjob?jk=a9ffa41045424678) — Loblaw
+- 📍 **Location:** Brampton, ON, CA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-01
+
+### [Senior Vice President, Healthcare Implementation Req# 589](https://ca.indeed.com/viewjob?jk=d02db79b7fd91c88) — Infrastructure Ontario
+- 📍 **Location:** Toronto, ON, CA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-11-29
