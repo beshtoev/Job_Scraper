@@ -1,6 +1,12 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-01 08:11 UTC*
+*Last updated: 2026-12-01 08:35 UTC*
 
-**0 new role(s)** since last run · 1 total in last 1h
+**2 new role(s)** since last run · 2 total in last 1h
 
-No new roles since the last run.
+### [Director, Pricing Operations](https://www.linkedin.com/jobs/view/4496709049/) — Sectigo
+- 📍 **Location:** Ottawa, Ontario, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Project Director, Major Infrastructure Delivery](https://www.linkedin.com/jobs/view/4482998748/) — Alto
+- 📍 **Location:** Montreal, Quebec, Canada
+- 🕒 **Posted:** 2026-12-01
