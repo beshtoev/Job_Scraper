@@ -1,42 +1,68 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-01 14:37 UTC*
+*Last updated: 2026-12-01 15:22 UTC*
 
-**9 new role(s)** since last run · 24 total in last 1h
+**16 new role(s)** since last run · 33 total in last 1h
 
-### [Director, Change Management](https://www.linkedin.com/jobs/view/4495235076/) — Dalhousie University
-- 📍 **Location:** Halifax, Nova Scotia, Canada
-- 🕒 **Posted:** 2026-12-01
-
-### [Director – SAP Consulting & Business Growth](https://www.linkedin.com/jobs/view/4386524351/) — CGI
+### [OEM / IHV Alliances Sales Director](https://www.linkedin.com/jobs/view/4489186537/) — Canonical
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $135,000–$185,000
 - 🕒 **Posted:** 2026-12-01
 
-### [Director of Internal Control](https://www.linkedin.com/jobs/view/4485091532/) — Boyd Interactive
-- 📍 **Location:** North York, Ontario, Canada
-- 💰 **Salary:** $100,000.00/yr - CA$130,000.00/yr
+### [Director of Finance And Accounting](https://www.linkedin.com/jobs/view/4496610602/) — Pivotal Integrated HR Solutions
+- 📍 **Location:** Greater Toronto Area, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [Chief Operating Officer](https://www.linkedin.com/jobs/view/4486771805/) — PSI Engineering
+### [Finance Director, Poultry Operations](https://www.linkedin.com/jobs/view/4487955330/) — Maple Leaf Foods Inc
 - 📍 **Location:** Mississauga, Ontario, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [AVP, Lead Data Engineer](https://www.linkedin.com/jobs/view/4496224263/) — Chubb
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Director of Finance And Accounting](https://www.linkedin.com/jobs/view/4495339214/) — Robert Half
+- 📍 **Location:** South Shore, Quebec, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [Corporate Audit- Compliance, Vice President](https://www.linkedin.com/jobs/view/4490503368/) — State Street
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Executive Director](https://www.linkedin.com/jobs/view/4496763247/) — Summit Search Group
+- 📍 **Location:** Winnipeg, Manitoba, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [Director - Compliance Program Governance](https://www.linkedin.com/jobs/view/4493943091/) — BMO
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Chief Executive Officer](https://www.linkedin.com/jobs/view/4487928197/) — MNP Executive Search & Professional Recruitment
+- 📍 **Location:** Vancouver, British Columbia, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [Expert Opportunity - Head of Engineering ($80/hr, up to $1,600/week)](https://www.linkedin.com/jobs/view/4455132713/) — Begun
+### [Director of Operations](https://www.linkedin.com/jobs/view/4496765171/) — Infinitek Limited
+- 📍 **Location:** Bouctouche, New Brunswick, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Director of Clinic Operations](https://www.linkedin.com/jobs/view/4496607622/) — Elby Professional Recruitment
+- 📍 **Location:** Milton, Ontario, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Vice President of Business Project Management](https://www.linkedin.com/jobs/view/4494871164/) — Snider Financial Group.
 - 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [VP, People Business Partners & Talent Development](https://www.linkedin.com/jobs/view/4394724700/) — Clio
+### [Senior Vice President Operations](https://www.linkedin.com/jobs/view/4496602672/) — Capilaux Aero
+- 📍 **Location:** Ontario, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Director](https://www.linkedin.com/jobs/view/4496609641/) — Insight Global
 - 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Expert Opportunity - VP of Finance ($100/hr, up to $2,000/week)](https://www.linkedin.com/jobs/view/4455138560/) — Begun
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Senior Media Director](https://www.linkedin.com/jobs/view/4451276390/) — Salt XC
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Expert Opportunity - VP of Strategy ($100/hr, up to $2,000/week)](https://www.linkedin.com/jobs/view/4455148372/) — Begun
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Project Director](https://www.linkedin.com/jobs/view/4496725637/) — Cameco Corporation
+- 📍 **Location:** Saskatoon, Saskatchewan, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Americas HR Director (English version)](https://www.linkedin.com/jobs/view/4496746872/) — Averna Powered by Spherea
+- 📍 **Location:** Montreal, Quebec, Canada
 - 🕒 **Posted:** 2026-12-01
