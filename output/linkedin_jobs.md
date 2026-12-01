@@ -1,35 +1,56 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-01 05:33 UTC*
+*Last updated: 2026-12-01 06:17 UTC*
 
-**7 new role(s)** since last run · 34 total in last 1h
+**12 new role(s)** since last run · 43 total in last 1h
 
-### [Director, Pricing Operations](https://www.linkedin.com/jobs/view/4496588242/) — Sectigo
-- 📍 **Location:** Ottawa, Ontario, Canada
+### [Director, Real Estate Finance](https://www.linkedin.com/jobs/view/4496542728/) — CIBC
+- 📍 **Location:** Edmonton, Alberta, Canada
+- 💰 **Salary:** $2 to $300
 - 🕒 **Posted:** 2026-12-01
 
-### [Associate Director, Administration & Operations](https://www.linkedin.com/jobs/view/4494819221/) — EKU Master of Public Administration Program
-- 📍 **Location:** Richmond, British Columbia, Canada
-- 💰 **Salary:** $58,000 - $65,000
+### [Managing Consultant or Director, Electricity / Consultant(e) exécutif(ve) ou Directeur(trice), Électricité](https://www.linkedin.com/jobs/view/4494808438/) — Dunsky Energy + Climate Advisors
+- 📍 **Location:** Vancouver, British Columbia, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [VP of Payments](https://www.linkedin.com/jobs/view/4496581266/) — Paper Street Media
-- 📍 **Location:** Montreal, Quebec, Canada
+### [Private Tax, Director](https://www.linkedin.com/jobs/view/4496558073/) — PwC Canada
+- 📍 **Location:** Calgary, Alberta, Canada
+- 💰 **Salary:** $152,000 - $202,000
 - 🕒 **Posted:** 2026-12-01
 
-### [Associate Director, Systems and Technology](https://www.linkedin.com/jobs/view/4494814447/) — EKU Master of Public Administration Program
-- 📍 **Location:** Richmond, British Columbia, Canada
-- 💰 **Salary:** $60,000 - $70,000
+### [Assistant Director of Finance and Accounting](https://www.linkedin.com/jobs/view/4496585860/) — Marriott International
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 💰 **Salary:** $68,000-$86,000 Annually
 - 🕒 **Posted:** 2026-12-01
 
-### [Head of Marketing Operations](https://www.linkedin.com/jobs/view/4496239425/) — Cohere
-- 📍 **Location:** Ottawa, Ontario, Canada
-- 🕒 **Posted:** 2026-11-30
-
-### [Head of Marketing Operations](https://www.linkedin.com/jobs/view/4496233630/) — Cohere
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-11-30
-
-### [Director, Collections Strategy & Performance](https://www.linkedin.com/jobs/view/4496547208/) — BMO
+### [Head of Marketing Operations](https://www.linkedin.com/jobs/view/4496237516/) — Cohere
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $120,000.00 - $215,000.00
+- 🕒 **Posted:** 2026-11-30
+
+### [VP, Client Partnerships](https://www.linkedin.com/jobs/view/4496539740/) — Raymond James Ltd.
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 💰 **Salary:** $160,000 - 190,000 annually
+- 🕒 **Posted:** 2026-11-30
+
+### [Director of Market Risk Oversight & Counterparty Credit Risk](https://www.linkedin.com/jobs/view/4495207969/) — ATB Financial
+- 📍 **Location:** Calgary, Alberta, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Senior Director, Business Enablement, Trust Co.](https://www.linkedin.com/jobs/view/4488003360/) — BMO
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Associate Director, Commercial Banking (Corporate Finance Group)](https://www.linkedin.com/jobs/view/4496542299/) — BMO
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Managing Consultant or Director, Electricity](https://www.linkedin.com/jobs/view/4494574536/) — Dunsky Energy + Climate Advisors
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Director Lease Administration](https://www.linkedin.com/jobs/view/4496516869/) — HighView Partners
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-30
+
+### [Director Internal Assurance - Client Focus Centre (CFC)](https://www.linkedin.com/jobs/view/4496539648/) — ATB Financial
+- 📍 **Location:** Calgary, Alberta, Canada
 - 🕒 **Posted:** 2026-11-30
