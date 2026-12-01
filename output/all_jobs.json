@@ -1,6 +1,104 @@
 {
-  "updated_at": "2026-12-01 12:16 UTC",
+  "updated_at": "2026-12-01 13:02 UTC",
   "jobs": [
+    {
+      "company": "Capilaux Aero",
+      "title": "Senior Vice President Operations",
+      "location": "Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4496602672/",
+      "date_posted": "2026-12-01",
+      "salary": "",
+      "ats": "LinkedIn",
+      "description": "We're Hiring | Senior Vice President – Operations\n\nWe're partnering with a leading aviation organization to find an experienced senior executive to lead two established maintenance facilities in Canada.\nThis is a fantastic opportunity to take ownership of multi-site operations, drive business growth and shape the future of a well-established MRO network.\n\nThe Role:\n\nProvide strategic and operational leadership across two facilities.\nDrive financial performance, productivity and operational excellence.\nLead and develop high-performing management teams.\nEnsure the highest standards of safety, quality and regulatory compliance.\nStrengthen customer relationships and identify opportunities for business growth.\nDeliver long-term operational strategy and continuous improvement.\n\nWhat We're Looking For:\n\n12+ years of senior leadership experience within aviation MRO.\nProven experience managing multi-site operations.\nStrong commercial and financial management experience.\nA background in aircraft maintenance, repair and overhaul.\nExperience managing customer and regulatory relationships.\n\nLocation:\nCanada\nInterested in taking on a senior leadership role with the opportunity to make a real impact across a growing MRO operation?\n\nGet in touch for a confidential conversation.\n\nShow more\n\nShow less\n\nSeniority level\n\nExecutive\n\nEmployment type\n\nFull-time\n\nIndustries\n\nAirlines and Aviation",
+      "first_seen": "2026-12-01T13:02:32Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Ontario",
+      "geo_label": "Ontario",
+      "geo_city": "",
+      "geo_province": "ON",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 299999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "only province ON stated",
+      "geo_version": 1
+    },
+    {
+      "company": "The Royal",
+      "title": "Director, Health Information & Data Analytics",
+      "location": "Ottawa, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4494855718/",
+      "date_posted": "2026-12-01",
+      "salary": "$80.18/hr - CA$92.95/hr",
+      "ats": "LinkedIn",
+      "description": "About The Royal\n\nAs one of Canada’s foremost mental health care and academic health science centres, The Royal has a clear purpose: to get more people living with mental illness into recovery faster. This is at the core of everything we do and it is driven by the passion, focus and dedication of our employees. Every day, the work that we do transforms the lives of people with mental illness through specialized mental healthcare, advocacy, research and education.\n\nMake an Impact Through Data and Innovation\n\nJoin The Royal as our Interim Director, Health Information & Data Analytics and play a key leadership role in advancing the future of healthcare through data, technology, and innovation. In this impactful interim opportunity, you will lead the hospital's Data Analytics, Health Records, Privacy, and Health Information Governance functions, driving data-informed decision-making, operational excellence, and exceptional patient care.\n\nAs a key member of the leadership team, you will champion enterprise-wide data governance, advanced analytics, and information management strategies while providing leadership for the optimization of Epic systems and other digital initiatives. Working collaboratively across clinical, operational, and corporate teams, you will ensure information assets, technology investments, and analytics capabilities support the hospital's strategic priorities and future growth.\n\nThe Director oversees the organization's privacy, confidentiality, and health information governance programs, ensuring compliance with applicable legislation, regulatory requirements, and industry best practices. The role oversees privacy education, breach management, audits, investigations, and responses to regulatory and legal inquiries, while fostering a culture of accountability, trust, and responsible stewardship of personal health information across the organization.\n\nThe ideal candidate will possess a bachelor's degree in Health Informatics, Health Information Management, Data Analytics, Business Administration or a related field. They will bring a minimum of ten (10) years of progressive leadership experience in healthcare data analytics, health information management, or hospital operations, including at least five (5) years leading an analytics team. They will demonstrate strong leadership, project management, and stakeholder engagement skills, with the ability to lead multidisciplinary teams, manage complex system implementations, and drive organizational change. Strong analytical, problem-solving, and communication abilities are essential, along with a proven ability to leverage data, technology, and innovation to support operational excellence and informed decision-making.\n\nBenefits\n\nAt The Royal, we are committed to supporting your health, well-being, and financial security at every stage of your career through a comprehensive total rewards package which includes:\n\nHOOPP, one of Canada's leading defined benefit pension plans, helping you build long-term financial security with a predictable lifetime retirement income and valuable employer contributions.\nCompetitive health and dental benefits through Medavie Blue Cross (MBC).\nLife insurance and Accidental Death & Dismemberment Insurance through Manulife.\nEmployee and Family Assistance Program (EFAP) through Telus Health, offering confidential counselling, wellness resources, and support services for you and your eligible family members.\n\nShow more\n\nShow less\n\nSeniority level\n\nDirector\n\nEmployment type\n\nTemporary\n\nIndustries\n\nHospitals and Health Care",
+      "first_seen": "2026-12-01T13:02:32Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Ontario",
+      "geo_label": "Ontario",
+      "geo_city": "Ottawa",
+      "geo_province": "ON",
+      "geo_lat": 45.4215,
+      "geo_lon": -75.6972,
+      "geo_distance_km": 349.5,
+      "geo_rank": 203495,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Autodesk",
+      "title": "Senior Director, Product Management, AEC Data",
+      "location": "Greater Toronto Area, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4481914159/",
+      "date_posted": "2026-12-01",
+      "salary": "",
+      "ats": "LinkedIn",
+      "first_seen": "2026-12-01T13:02:32Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "GTA",
+      "geo_label": "GTA",
+      "geo_city": "Greater Toronto Area",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 100061,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "centre of Greater Toronto Area",
+      "geo_version": 1
+    },
+    {
+      "company": "BGIS",
+      "title": "Managing Director, Projects",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4488318637/",
+      "date_posted": "2026-12-01",
+      "salary": "",
+      "ats": "LinkedIn",
+      "first_seen": "2026-12-01T13:02:32Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
     {
       "company": "Begun",
       "title": "Expert Opportunity - Director of Financial Planning and Analysis ($100/hr, up to $2,000/week)",
@@ -1432,7 +1530,7 @@
       "company_url": "https://ca.indeed.com/cmp/Lyft-b696b6c5",
       "date_posted": "2026-12-01",
       "description": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.\n\n\n\nEvery ride on Lyft runs on infrastructure. Every match between a rider and a driver, every price, every payment, every map and every arrival estimate depends on platforms that have to be fast, reliable and efficient at a global scale. This role leads the organization that builds and runs those platforms.\n\n\n*Why this role matters*\n\n\n\nThis is one of the most impactful engineering leadership roles at Lyft. You will be accountable for one of Lyft's largest operating investments: the cost of hosting, running and scaling the entire company on a public cloud, including our growing AI infrastructure spend. This role spans the full infrastructure stack, carries one of Lyft's largest operating budgets, and directly determines how well Lyft's product works and what it costs to run.\n\n\n\nReporting to Lyft's Chief Technology Officer, you will lead an organization of approximately 200 engineers, engineering managers and senior technical leaders to efficiently execute on the right goals to drive impact while maintaining a sense of community.\n\n\n**Responsibilities:**\n---------------------\n\n\n\nYou will lead the organization that builds and runs the platforms every Lyft engineer depends on. You'll guide a team of engineering managers and senior technical leaders, and you'll be accountable for the reliability, scalability and cost\\-efficiency of the systems that keep riders and drivers moving.\n\n\n*What you'll own*\n\n\n* **Core hosting infrastructure**. The hosting and compute foundation Lyft runs on in the public cloud, including our Kubernetes clusters and container platform, networking, storage, and the core services every product team depends on.\n* **Data infrastructure.** The databases, data stores and foundational data services that keep rider, driver and marketplace data available, durable and fast.\n* **Developer platform and experience.** The internal platforms, tools, libraries, software development kits (SDKs), and build and release systems that determine how quickly and safely every Lyft engineer can ship.\n* **Mobile and client infrastructure.** The shared build, release, testing and client platforms behind Lyft's Android, iOS and web applications.\n* **AI and machine learning infrastructure.** The compute, serving and platform capabilities that let Lyft's teams train, deploy and run machine learning and AI workloads, including the capacity, reliability and cost discipline that AI product development requires.\n* **Observability and reliability.** Stats, logging, metrics and tracing across Lyft. You'll also define and champion engineering\\-wide standards for reliability and operational excellence, and build the mechanisms that make them stick: service level objectives (SLOs), error budgets, incident review and production readiness.\n* **Infrastructure economics.** A significant operating budget across hosting, cloud and AI spend, including capacity planning, efficiency, unit economics, and the tradeoffs between cost, reliability and speed. You'll drive sustained efficiency without compromising reliability, and make the cost of scale visible and understandable to the teams that create it, in close partnership with Finance and executive leadership.\n\n\n*How you'll lead*\n\n\n* **Set strategy and plan.** Turn company priorities into a multi\\-year infrastructure strategy and roadmap, and own org\\-level planning, including headcount and budget, to put resources against the highest\\-leverage problems.\n* **Drive major platform evolutions.** Lead cross\\-functional initiatives and platform changes, and make sure architectural decisions scale with Lyft's growth.\n* **Balancing speed and safety with continuous improvement.** Shape a culture where Lyft ships quickly without compromising production stability. Make the hard calls when the two are in tension, and instill continuous improvement in architecture, process and operational practices across your teams and beyond.\n* **Represent infrastructure to executive leadership.** Communicate risks, tradeoffs and investment needs in business terms.\n* **Build and develop the organization.** Hire, grow and retain strong engineering managers and senior technical leaders, building a deep bench and an inclusive, accountable organization with clear ownership and a high bar for performance\n\n**Experience:**\n---------------\n\n\n* **15\\+ years of progressive experience, including at least 5 years leading teams.**\n* **Strong technical background.** You contribute to planning and design discussions and earn the respect of senior engineers on consequential architecture decisions.\n* **Large\\-scale public cloud infrastructure.** You have a track record of leading high\\-availability infrastructure for mission\\-critical products, from foundational networking and storage up through distributed systems like Kubernetes\n* **Deep experience in several of the following:** data infrastructure (databases, data stores, foundational data services); developer platforms and experience; mobile and client infrastructure for Android, iOS and web; and/or infrastructure for machine learning and AI workloads.\n* **Understanding of Infrastructure economics at scale.** You've owned a large cloud, hosting or infrastructure budget, delivered efficiency and cost outcomes without sacrificing reliability, and can speak fluently in business terms to the tradeoffs.\n* **Leadership at scale.** You've led managers of managers and senior technical leaders in a large organization at comparable scale, and guided teams through planning, prioritization, execution and major platform migrations.\n* **How you work.** You focus on impact, execution and internal/external customers. You build teams and products that scale, collaborate well, instill a strong sense of ownership, and plan ahead.\n\n**Benefits:**\n-------------\n\n\n* Extended health and dental coverage options, al",
-      "salary": "",
+      "salary": "$252,000 - $315,00",
       "salary_source": "",
       "salary_currency": "",
       "job_type": "",
@@ -1457,7 +1555,8 @@
       "geo_version": 1,
       "duplicate_urls": [
         "https://builtintoronto.com/job/senior-director-infrastructure-engineering/12628781",
-        "https://www.glassdoor.ca/job-listing/j?jl=1010340558973"
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340558973",
+        "https://www.linkedin.com/jobs/view/4496737336/"
       ]
     },
     {
@@ -3637,7 +3736,8 @@
       "duplicate_urls": [
         "https://builtintoronto.com/job/senior-developer-data-governance-data-quality-vice-president/12608746",
         "https://ca.indeed.com/viewjob?jk=d421bf5131642a40",
-        "https://www.glassdoor.ca/job-listing/j?jl=1010340155537"
+        "https://www.glassdoor.ca/job-listing/j?jl=1010340155537",
+        "https://www.linkedin.com/jobs/view/4496608452/"
       ],
       "job_type": "fulltime",
       "work_arrangement": "On-site",
@@ -45357,7 +45457,8 @@
       "archetype": "D",
       "first_seen": "2026-11-20T23:31:13Z",
       "duplicate_urls": [
-        "https://builtintoronto.com/job/regional-sales-director-platform-canada/11793723"
+        "https://builtintoronto.com/job/regional-sales-director-platform-canada/11793723",
+        "https://www.linkedin.com/jobs/view/4487409712/"
       ],
       "work_mode": "On-site",
       "work_mode_evidence": "description",
@@ -45372,7 +45473,8 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "salary": "$170,000 - $255,000"
     },
     {
       "company": "Top Aces",
@@ -58213,15 +58315,15 @@
       "req_id": "",
       "date_posted": "2026-11-06",
       "date_seen": "2026-11-19T00:37:25Z",
-      "description": "",
+      "description": "The Role\n\nIn this role, you will support the local generation and adaptation of data, evidence and key HEOR deliverables for Moderna products supporting pricing and reimbursement, vaccine recommendations, tender and contracting and institutional customer engagement in Canada.\n\nThis role leads local HEOR evidence generation and adaptation activities in Canada and provides strategic oversight of external research partners supporting economic modelling, evidence synthesis, value assessment, vaccine recommendation, and pricing activities. The Associate Director HEOR will drive the execution of evidence generation and communication plans and develop tailored evidence partnerships to address stakeholder needs. They will work on launch vaccines and pipeline products in close collaboration with Market Access and Pricing, Marketing, Clinical Development and Medical colleagues. This position reports to the Executive Director, Global HEOR with dotted line to the local Market Access Director.\n\nHere’s What You’ll Do\n\nLead the development and execution of local HEOR strategies, evidence generation activities, and key deliverables (e.g., Value Dossier) to demonstrate the value of Moderna’s products incl. vaccines to support reimbursement, market access, vaccine recommendations, tender and contracting and successful institutional customer engagement\nCommunicate HEOR evidence effectively as part of NITAG/HTA submissions, vaccine recommendation processes and pricing negotiations\nRepresent HEOR on Medical, Market Access and Pricing, and Commercial cross-functional teams as a subject matter expert on payer product value proposition and HEOR scientific evidence, and align HEOR initiatives with the business needs\nRepresent HEOR in early scientific engagement, benefit assessment and vaccine recommendation processes\nDrive local and contribute to global HEOR program and study design execution\nIdentify and communicate local HEOR evidence requirements and gaps\nPartner with cross-functional and global teams to develop the communication materials for HEOR data, including value dossiers and other payer relevant communication content\nDevelop and deliver data and data visualization as part of the omnichannel engagement of institutional customers\nManage external research vendors and consultants to deliver results\nLead localization and de novo development of HEOR studies and economic models\nSupport Real-World Evidence (RWE) and economic modelling strategies that support successful benefit assessments, vaccine recommendation, pricing and patient access at country level\nProvide local HEOR input into strategic planning processes and decision gates\nDevelop HEOR content and tools to support payer and stakeholder engagement\nLead and execute HEOR publication plans\n\nHere’s What You’ll Need (Minimum Qualifications)\n\nPh.D., Sc.D. or Dr.P.H. or completion of all PhD., SC.D., or Dr.PH requirements with degree expected to be conferred by 2029; advanced degree in life sciences OR a Clinical degree (e.g., in medicine, pharmacy, nursing) and a master’s degree in a related discipline (as noted above)\nDemonstrated HEOR experience supporting vaccines in the Canadian setting, including evidence generation, real-world evidence, health economics analyses, reimbursement, or public health decision-making\n5+ years of progressive excellence in HEOR within the pharmaceutical, biotechnology, vaccines or healthcare industry\nAs part of Moderna’s commitment to build a sustainable workforce, a minimum of 2 years of work authorization is required for this role\n\nHere’s What You’ll Bring to the Table (Preferred Qualifications)\n\n7+ years of experience within the biopharmaceutical, vaccines, or healthcare industry\nStrong understanding of the Canadian healthcare system, reimbursement pathways, public health decision-making, and NITAG/HTA processes, including NACI\nExperience generating payer- and public health-relevant evidence, including real-world evidence and economic models\nExperience developing value dossiers, tender submissions, and materials supporting vaccine recommendations and reimbursement decisions\nStrong knowledge of HEOR methodologies, evidence-based medicine, patient-reported outcomes, and data analytics\nProven ability to work cross-functionally and influence internal and external stakeholders without direct authority\nStrong written and verbal communication skills, including the ability to communicate complex data and insights effectively through visualization and storytelling\nExperience managing external vendors, consultants, and research partners\nAbility to manage multiple priorities in a fast-paced, evolving environment with strong attention to detail and execution\nA desire to make an impact as part of a high-growth, transformational company that is Bold, Relentless, Curious, and Collaborative\n\nThis posting is for an existing vacancy.\n\nModerna uses artificial intelligence to screen, assess, or select applicants for this role.\n\nOur Working Model\n\nAs we build our company, we have always believed an in-person culture is critical to our success. Moderna champions the significant benefits of in-office collaboration by embracing a 70/30 work model. This 70% in-office structure helps to foster a culture rich in innovation, teamwork, and direct mentorship. Join us in shaping a world where every interaction is an opportunity to learn, contribute, and make a meaningful impact.\n\nModerna is a smoke-free, alcohol-free, and drug-free work environment.\n\nPay & Benefits\n\nAt Moderna, we believe that when you feel your best, you can do your best work. That’s why our global benefits and well-being resources are designed to support you—at work, at home, and everywhere in between.\n\nCompetitive healthcare, plus voluntary benefit programs to support your unique needs\nA holistic approach to well-being with access to fitness, mindfulness, and mental health support\nFamily building benefits, including fertility, adoption, and surrogacy support\nGenerous paid time off, including vacation, bank holidays, volunteer days, sabbatical, global recharge days, and a discretionary year-end shutdown\nSavings and investments to help you plan for the future\nLocation-specific perks and extras\n\nThe benefits offered may vary depending on the nature of your employment with Moderna and the country where you work.\n\nThe salary range for this role is $196,650.00 - $217,350.00. This range reflects the minimum and maximum base pay we expect to pay for this position based on our current compensation structure. The actual base pay offered to each employee is determined with due diligence, taking into account factors such as relevant experience, skills, qualifications, education, performance, and business requirements.\n\nWe regularly review pay ranges and individual compensation to ensure competitiveness with the external market and to maintain internal equity in alignment with our company’s compensation and pay-transparency principles.\n\nThe successful candidate may be eligible for an annual discretionary bonus, other incentive compensation, or an equity award, subject to applicable plan eligibility criteria and individual performance.\n\nPlease note that this information is provided for transparency and compliance purposes. It does not constitute a contractual commitment or guarantee of a specific rate of pay.\n\nModerna welcomes and encourages applications from people with disabilities. Accommodations are available upon request throughout the recruitment, assessment, and selection process. Applicants requiring an accommodation are encouraged to contact: WeCare@modernatx.com.\n\nAbout Moderna\n\nSince our founding in 2010, we have aspired to build the leading mRNA technology platform, the infrastructure to reimagine how medicines are created and delivered, and a world-class team. We believe in giving our people a platform to change medicine and an opportunity to change the world. \n\nBy living our mission, values, and mindsets every day, our people are the driving force behind our scientific progress and our culture. Together, we are creating a culture of belonging and building an organization that cares deeply for our patients, our employees, the environment, and our communities.\n\nWe are proud to have been recognized as a Science Magazine Top Biopharma Employer, a Fast Company Best Workplace for Innovators, and a Great Place to Work in the U.S.\n\nIf you want to make a difference and join a team that is changing the future of medicine, we invite you to visit modernatx.com/careers to learn more about our current opportunities.\n\nModerna is a place where everyone can grow. If you meet the Basic Qualifications for the role and you would be excited to contribute to our mission every day, please apply!\n\nModerna is committed to equal opportunity in employment and non-discrimination for all employees and qualified applicants without regard to a person's race, color, sex, gender identity or expression, age, religion, national origin, ancestry or citizenship, ethnicity, disability, military or protected veteran status, genetic information, sexual orientation, marital or familial status, or any other personal characteristic protected under applicable law. We consider qualified applicants regardless of criminal histories, consistent with legal requirements.\n\nWe’re focused on attracting, retaining, developing, and advancing our employees. By cultivating a workplace that values diverse experiences, backgrounds, and ideas, we create an environment where every employee can contribute their best.\n\nModerna is committed to offering reasonable accommodation or adjustments to qualified job applicants with disabilities. Any applicant requiring an accommodation or adjustment in connection with the hiring process and/or to perform the essential functions of the position for which the applicant has applied should contact the Accommodations and Adjustments team at leavesandaccommodations@modernatx.com.\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nBiotechnology Research",
       "is_remote": null,
       "department": "",
       "ats": "Builtin",
       "source": "company_portal",
       "archetype": "D",
       "first_seen": "2026-11-19T00:38:04Z",
-      "work_mode": "",
-      "work_mode_evidence": "",
+      "work_mode": "On-site",
+      "work_mode_evidence": "description",
       "geo_category": "Toronto",
       "geo_label": "Toronto",
       "geo_city": "Toronto",
@@ -58233,7 +58335,11 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "salary": "$196,650.00 - $217,350.00",
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4486903960/"
+      ]
     },
     {
       "company": "Mosaic",
@@ -85160,6 +85266,7 @@
       "geo_version": 1,
       "salary": "$272,300 to $505,700",
       "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4394724700/",
         "https://www.linkedin.com/jobs/view/4394737499/",
         "https://www.linkedin.com/jobs/view/4394738506/",
         "https://www.linkedin.com/jobs/view/4394741448/"
@@ -89058,7 +89165,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4496721887/"
+      ]
     },
     {
       "company": "the WIRELESS kiosk @Costco / le kiosque SANS-FIL @Costco",
@@ -102442,7 +102552,7 @@
       "req_id": "",
       "date_posted": "2026-11-10",
       "date_seen": "2026-11-17T02:24:36Z",
-      "description": "",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.\n\nFortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.\n\nAs the Regional Manager, Sales for Canada, you’ll lead a high-performing team of Account Executives to grow adoption of GitLab’s AI-powered DevSecOps platform across industries and customer segments, helping Canadian organizations plan, build, secure, and ship software faster across the entire software development lifecycle. You’ll be responsible for managing software sales, bookings, and revenue, while building strong relationships with new and existing customers who rely on GitLab to increase developer productivity, improve operational efficiency, and reduce security and compliance risk. You’ll hire and develop top talent, set clear territory and market strategies, and ensure your team’s sales plans align with GitLab’s overall growth goals. In your first year, you’ll focus on building a strong team culture, deepening our presence with leading Canadian organizations, and consistently meeting or exceeding performance objectives in a fast-paced, open source software and SaaS environment.\n\nMust be located in Canada\n\nWhat You’ll Do\n\nLead, coach, and motivate a team of Account Executives covering Canada to deliver software sales, bookings, and revenue results\nDrive territory and market planning by analyzing market dynamics, customer needs, and competitive trends to identify and execute on growth opportunities across segments and industries\nDevelop and own accurate sales forecasts, territory management plans, and growth strategies that align to GitLab’s overall revenue goals\nEstablish, track, and report on key performance metrics for the team, and take action to address gaps and improve outcomes\nCollaborate closely with Renewals, Marketing, Sales Operations, and other cross-functional partners to manage pipeline health, renewal performance, and deal execution\nRecruit, hire, and onboard top sales talent while investing time weekly to build and maintain a strong pipeline of potential future hires\nCreate a high-performing, inclusive, and positive team culture through regular coaching, clear expectations, and ongoing development\nEducate and enable your team on GitLab’s product, pricing, AI-powered DevSecOps positioning, and the industry, privacy, and regulatory factors that matter to Canadian customers\n\nWhat You’ll Bring\n\n7-10 years of progressive experience in field sales, sales operations, and sales management in an open source software, DevOps, or similar software-as-a-service environment\nDemonstrated success leading and developing account-focused sales teams in a commercial or enterprise segment, including hiring, coaching, and performance management\nExperience selling to large commercial and enterprise organizations, with a willingness to “roll up your sleeves” and participate directly in selling activities when needed\nProven track record of meeting or exceeding performance objectives (revenue targets, pipeline targets, etc.)\nExperience building and executing go-to-market strategies across multiple segments or industries, including regulated ones\nAbility to exercise effective judgment, sensitivity, and creativity as needs change, and to thrive in a fast-paced environment with a challenging workload\nStrong relationship-building, negotiation, and presentation skills, including executive-level written and verbal communication and the ability to mentor others\nAlignment with GitLab’s values and a genuine passion for open source, with openness to candidates who bring transferable leadership experience from adjacent software markets\nAbility to travel if needed and comply with the company’s travel policy\n\nRemote-Global\n\nHow GitLab Supports Full-Time Employees\n\nBenefits to support your health, finances, and well-being\nFlexible Paid Time Off\nTeam Member Resource Groups\nEquity Compensation & Employee Stock Purchase Plan\nGrowth and Development Fund\nParental Leave\n\nPlease note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from underrepresented groups are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application.\n\nCountry Hiring Guidelines:\nGitLab hires new team members in countries around the world. All of our roles are remote, however some roles may carry specific location-based eligibility requirements. Our Talent Acquisition team can help answer any questions about location after starting the recruiting process.\n\nPrivacy Policy:\nPlease review our Recruitment Privacy Policy. Your privacy is important to us.\n\nGitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity, or gender expression), national origin, age, citizenship, marital status, mental or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartime or campaign badge veterans, and Armed Forces service medal veterans), or any other basis protected by law. GitLab will not tolerate discrimination or harassment based on any of these characteristics. See also GitLab’s EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know during the recruiting process.\n\nShow more\n\nShow less\n\nSeniority level\n\nDirector\n\nEmployment type\n\nFull-time\n\nIndustries\n\nIT Services and IT Consulting and Software Development",
       "is_remote": null,
       "department": "",
       "ats": "Builtin",
@@ -102462,7 +102572,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4489185771/"
+      ]
     },
     {
       "company": "Legora",
@@ -105816,27 +105929,30 @@
       "req_id": "",
       "date_posted": "2026-11-07",
       "date_seen": "2026-11-17T02:24:40Z",
-      "description": "",
+      "description": "VP of Engineering\n\nReports to:\nChief Technology Officer\n\nLocation:\nGreater Toronto Area (must be based in the GTA)\n\nPosition Overview\n\nAs Vantage's engineering organization grows, we're adding a second VP of Engineering\nto help lead it. Reporting to our CTO, you'll lead a group of engineering teams through their managers and own how those teams plan, build, and ship. You'll work alongside our other VP of Engineering and our Senior Director of Engineering to run engineering as one leadership group.\n\nYou'll own delivery, quality, and reliability for your area, build and develop the managers who lead it, and work with Product and Design leadership to turn company goals into a roadmap your teams can execute. You'll also help set engineering-wide standards for how we hire, plan, and release software.\n\nThis role suits a leader who has run a multi-team organization through managers, stays close enough to the architecture to make sound technical calls, and communicates clearly with executives and engineers alike. You've managed engineering managers and can explain technical concepts in plain terms to colleagues across the business and to external clients.\n\nKey Responsibilities\n\nOrganization & People Leadership\n\nLead your engineering teams through their managers, with clear goals, regular feedback, and growth paths for managers and engineers.\nBuild a strong management bench by hiring, coaching, and, when needed, performance-managing engineering managers.\nPlan headcount for your area and run a hiring process that brings in strong engineers at every level.\n\nDelivery & Technical Direction\n\nOwn delivery for your area, from planning and estimates through risk management and release, so commitments to Product and the business are met.\nSet technical direction for your teams in line with company-wide architecture, and step into design decisions where the stakes are high.\nOwn the reliability, security, and performance of the systems your teams run.\nImprove developer velocity by shortening feedback loops, streamlining CI/CD and releases, and reducing engineering toil.\n\nEngineering Leadership & Collaboration\n\nWork with the other VP of Engineering and the Senior Director to set org-wide engineering standards, planning cycles, and team structure as we grow.\nPartner with Product, Design, and client-facing teams to turn product strategy into roadmaps and customer outcomes.\nRepresent engineering with external clients, explaining technical concepts, architecture, and roadmap in terms their teams can act on.\nManage your area's budget and report on delivery, quality, and team health to the CTO and executive team.\n\nQualifications & Experience\n\nWe are looking for people who want to build great stuff and have a strong grasp of the fundamentals. The list below is not a hard list of requirements, we will happily train you on any areas you haven't worked with before.\n\n10+ years in engineering leadership and senior leadership roles, including managing managers of managers.\nExperience leading a multi-team engineering organization through managers, including hiring, developing, and performance-managing engineering managers.\nA track record of delivering customer-facing SaaS products predictably as the product and team scale.\nA strong technical background in modern SaaS engineering (CI/CD, cloud infrastructure, agile delivery), with the judgement to contribute to architecture and system design decisions.\nExperience managing expectations with executive and C-suite leaders, and working closely with Product, Design, and client-facing teams.\nAbility to translate technical concepts for non-technical stakeholders across the business and for external clients, and to work cross-functionally.\nExperience owning an engineering budget and headcount plan.\nExperience scaling an engineering organization through fast growth.\nPreferred: experience with ad tech, marketing technology, or other high-volume data platforms, including third-party ad platform APIs.\n\nAbout Vantage\n\nVantage is the first unified platform purpose-built for retail media orchestration, empowering enterprise retailers to seamlessly activate onsite, offsite, and in-store advertising. With a global presence in North America and Asia-Pacific, Vantage enables retailers to launch and grow their media networks through scalable technology and automated workflows, and is trusted by leading retailers like The Home Depot to power their retail media programs.\n\nFor a closer look at what we do, our culture, and our benefits, check out our about us and careers pages.\n\nRemote-First, Based in Toronto\n\nVantage is proudly headquartered in Toronto, but we’re a remote-first team spread across North America (and beyond). Our flexible work philosophy means team members can thrive from wherever they do their best work—whether that’s from a home office, a local café, or while adding stamps to their passport. With a remote-friendly setup, home office support, and annual company retreats, we stay connected, collaborative, and energized—no matter the time zone.\n\nVantage’s Commitment to Diversity, Equity, and Inclusion\n\nVantage Analytics is fueled by the diversity of our talented employees. We are an equal opportunity employer and embrace ALL individuals and what makes them unique. We believe our employees should be happy and healthy, with peace of mind and a sense of fulfillment. We encourage all individuals to apply for positions that fit their passions.\n\nWe promote equality and strive to provide all current and prospective employees with support and opportunities. Reasonable accommodations are available to job applicants on request and throughout the application process.\n\nHow Vantage Uses AI In The Recruitment Process\n\nAt Vantage, we use AI-enabled tools to support our hiring process. This may include using AI to help organize, screen, and assess applications. We are committed to using these tools responsibly, and ensuring every candidate is treated fairly throughout the process.\n\nAll hiring decisions at Vantage are made by our team. Who we invite to work at Vantage is a decision we only trust ourselves to make.\n\nWhat's Next?\n\nWe thank all applicants in advance for their interest in this position, however, only those selected for an interview will be contacted.\n\nAs part of the final stages of our hiring process, all candidates will be required to successfully complete a criminal background check.\n\nCompensation Range: CA$200K\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nTechnology, Information and Media",
       "is_remote": null,
       "department": "",
       "ats": "Builtin",
       "source": "company_portal",
       "archetype": "D",
       "first_seen": "2026-11-17T02:24:48Z",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "Toronto",
-      "geo_label": "Toronto",
+      "work_mode": "Remote",
+      "work_mode_evidence": "description",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (ON)",
       "geo_city": "Toronto",
       "geo_province": "ON",
       "geo_lat": 43.6532,
       "geo_lon": -79.3832,
       "geo_distance_km": 6.1,
-      "geo_rank": 61,
+      "geo_rank": 300061,
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4488125218/"
+      ]
     },
     {
       "company": "Citigroup",
