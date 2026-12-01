@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-01 21:58 UTC",
+  "updated_at": "2026-12-01 22:42 UTC",
   "jobs": [
+    {
+      "company": "The New Brunswick Legal Aid Services Commission / La Commission des Services d'Aide Juridique du N-B",
+      "title": "Director of Public Trustee Financial Services",
+      "location": "Fredericton, New Brunswick, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4496664278/",
+      "date_posted": "2026-12-01",
+      "salary": "",
+      "ats": "LinkedIn",
+      "first_seen": "2026-12-01T22:42:21Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Other Canada",
+      "geo_label": "Other Canada (NB)",
+      "geo_city": "Fredericton",
+      "geo_province": "NB",
+      "geo_lat": 45.9636,
+      "geo_lon": -66.6431,
+      "geo_distance_km": 1035.2,
+      "geo_rank": 410352,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "City of Lloydminster",
+      "title": "Director, Assessments & Taxation (Full-time, Term)",
+      "location": "Lloydminster, Alberta, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4497098187/",
+      "date_posted": "2026-12-01",
+      "salary": "",
+      "ats": "LinkedIn",
+      "first_seen": "2026-12-01T22:42:21Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Other Canada",
+      "geo_label": "Other Canada (AB)",
+      "geo_city": "Lloydminster",
+      "geo_province": "AB",
+      "geo_lat": 53.27999,
+      "geo_lon": -110.00885,
+      "geo_distance_km": 2469.1,
+      "geo_rank": 424691,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Shearwater Aerospace",
+      "title": "Président(e)-directeur(trice) général(e) (PDG) | Chief Executive Officer (CEO)",
+      "location": "Montreal, Quebec, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4497095439/",
+      "date_posted": "2026-12-01",
+      "salary": "",
+      "ats": "LinkedIn",
+      "first_seen": "2026-12-01T22:42:21Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Other Canada",
+      "geo_label": "Other Canada (QC)",
+      "geo_city": "Montreal",
+      "geo_province": "QC",
+      "geo_lat": 45.5019,
+      "geo_lon": -73.5674,
+      "geo_distance_km": 502.6,
+      "geo_rank": 405026,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
     {
       "company": "Campana Systems",
       "title": "Director, Technology, Enterprise Software",
@@ -168,7 +240,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4497079945/"
+      ]
     },
     {
       "company": "RBC",
@@ -30803,7 +30878,7 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "ZipRecruiter",
-      "work_mode": "On-site",
+      "work_mode": "Hybrid",
       "work_mode_evidence": "description",
       "geo_category": "Canada (unspecified)",
       "geo_label": "Canada (unspecified)",
@@ -42152,7 +42227,8 @@
       "geo_detail": "",
       "geo_version": 1,
       "duplicate_urls": [
-        "https://www.glassdoor.ca/job-listing/j?jl=1010334851620"
+        "https://www.glassdoor.ca/job-listing/j?jl=1010334851620",
+        "https://www.linkedin.com/jobs/view/4494727281/"
       ]
     },
     {
@@ -69365,7 +69441,8 @@
       "geo_detail": "",
       "geo_version": 1,
       "duplicate_urls": [
-        "https://www.linkedin.com/jobs/view/4496644406/"
+        "https://www.linkedin.com/jobs/view/4496644406/",
+        "https://www.linkedin.com/jobs/view/4497206104/"
       ]
     },
     {
@@ -109698,7 +109775,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4489419234/"
+      ]
     },
     {
       "company": "Citi",
@@ -130919,6 +130999,7 @@
         "https://www.linkedin.com/jobs/view/4487351881/",
         "https://www.linkedin.com/jobs/view/4487354422/",
         "https://www.linkedin.com/jobs/view/4487355432/",
+        "https://www.linkedin.com/jobs/view/4496630631/",
         "https://www.linkedin.com/jobs/view/4496641156/"
       ],
       "work_mode": "",
@@ -135001,7 +135082,9 @@
         "https://ca.indeed.com/viewjob?jk=b16325dc13c6173f",
         "https://careers.deloitte.ca/job/Director%2C-Global-Network-Services%2C-Deloitte-Global-Technology/135844-en_US/",
         "https://www.glassdoor.ca/job-listing/j?jl=1010317114478",
-        "https://www.glassdoor.ca/job-listing/j?jl=1010321007494"
+        "https://www.glassdoor.ca/job-listing/j?jl=1010321007494",
+        "https://www.linkedin.com/jobs/view/4496758946/",
+        "https://www.linkedin.com/jobs/view/4496770547/"
       ],
       "direct_url": "https://careers.deloitte.ca/job/Toronto%2C-ON-Director%2C-Global-Network-Services%2C-Deloitte-Global-Technology-ON-M5H-0A9/1447798700/?feedId=140200&utm_source=Indeed&utm_campaign=Deloitte_Indeed",
       "is_remote": true,
