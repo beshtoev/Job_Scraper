@@ -1,17 +1,25 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-02 05:35 UTC*
+*Last updated: 2026-12-02 06:18 UTC*
 
-**3 new role(s)** since last run · 6 total in last 1h
+**5 new role(s)** since last run · 7 total in last 1h
 
-### [Director, Compliance Reporting, RCM and Analytics](https://www.linkedin.com/jobs/view/4497264166/) — CIBC
+### [Vice President Global Revenue Marketing](https://www.linkedin.com/jobs/view/4497602064/) — Docebo
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-02
+
+### [Project Director, SSHRC Grants - Internal Only](https://www.linkedin.com/jobs/view/4497299191/) — First Nations Health Authority
+- 📍 **Location:** Metro Vancouver A, British Columbia, Canada
+- 💰 **Salary:** $102,397 - $114,444
+- 🕒 **Posted:** 2026-12-02
+
+### [Head Of Marketing](https://www.linkedin.com/jobs/view/4495145197/) — Jobgether
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-02
+
+### [AVP, Change Enablement, Canada Operations](https://www.linkedin.com/jobs/view/4497297181/) — Manulife
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-02
 
-### [Director, Strategic Insights](https://www.linkedin.com/jobs/view/4488825295/) — RCL - Reitmans Canada Ltd/Ltée
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-12-02
-
-### [Director of Project Controls](https://www.linkedin.com/jobs/view/4497267778/) — Bird Construction
-- 📍 **Location:** Mississauga, Ontario, Canada
-- 💰 **Salary:** $260,000 - $290,000 annually
+### [Director, Global Marketing & Sales Enablement](https://www.linkedin.com/jobs/view/4497280947/) — Husky Technologies
+- 📍 **Location:** Bolton, Ontario, Canada
 - 🕒 **Posted:** 2026-12-02
