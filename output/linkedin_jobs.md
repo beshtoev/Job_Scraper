@@ -1,42 +1,61 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-02 19:01 UTC*
+*Last updated: 2026-12-02 19:39 UTC*
 
-**9 new role(s)** since last run · 28 total in last 1h
+**13 new role(s)** since last run · 16 total in last 1h
 
-### [Director of Finance](https://www.linkedin.com/jobs/view/4496958108/) — Riverdale Living LP
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Director, Data Strategy & Data Products - Hybrid (Flexible)](https://www.linkedin.com/jobs/view/4497815367/) — Pelmorex
+- 📍 **Location:** Oakville, Ontario, Canada
 - 🕒 **Posted:** 2026-12-02
 
-### [Deals Restructuring Director](https://www.linkedin.com/jobs/view/4481729599/) — PwC Canada
+### [Associate Director - Data Strategy & Data-Enabled Solutions - National](https://www.linkedin.com/jobs/view/4488630616/) — EY
 - 📍 **Location:** Calgary, Alberta, Canada
-- 💰 **Salary:** $152,000 - $202,000,
 - 🕒 **Posted:** 2026-12-02
 
-### [Director, Strategic Advisory - Category Management](https://www.linkedin.com/jobs/view/4482032147/) — BBA Consultants
+### [Associate Director - Data Strategy & Data-Enabled Solutions - National](https://www.linkedin.com/jobs/view/4488625956/) — EY
+- 📍 **Location:** Edmonton, Alberta, Canada
+- 🕒 **Posted:** 2026-12-02
+
+### [Head of Enterprise Project & Change Management](https://www.linkedin.com/jobs/view/4488618070/) — Equifax
 - 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $139k–$182k/yr
 - 🕒 **Posted:** 2026-12-02
 
-### [AI Business Unit Leader - Build our new B2B SaaS Business](https://www.linkedin.com/jobs/view/4487863551/) — Aspire Software
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-12-02
-
-### [Director, Patient Support Program Operations](https://www.linkedin.com/jobs/view/4489612649/) — McKesson
+### [Director, Systems & Platform Integration, FCC](https://www.linkedin.com/jobs/view/4487872046/) — Fidelity Canada
 - 📍 **Location:** Mississauga, Ontario, Canada
-- 💰 **Salary:** $126,900 - $169,200
 - 🕒 **Posted:** 2026-12-02
 
-### [Director of Project Management](https://www.linkedin.com/jobs/view/4426653706/) — Turner & Townsend
-- 📍 **Location:** Calgary, Alberta, Canada
+### [Associate Director - Data Strategy & Data-Enabled Solutions - Vancouver](https://www.linkedin.com/jobs/view/4488637359/) — EY
+- 📍 **Location:** Vancouver, British Columbia, Canada
 - 🕒 **Posted:** 2026-12-02
 
-### [Chief Economist](https://www.linkedin.com/jobs/view/4497684222/) — Deloitte
+### [Associate Director - Data Strategy & Data-Enabled Solutions - National](https://www.linkedin.com/jobs/view/4488639267/) — EY
 - 📍 **Location:** Ottawa, Ontario, Canada
 - 🕒 **Posted:** 2026-12-02
 
-### [Director, Transaction Tax Services](https://www.linkedin.com/jobs/view/4493667654/) — BDO Canada
-- 📍 **Location:** Winnipeg, Manitoba, Canada
+### [Directeur.trice technique principal.e / Principal Technical Director](https://www.linkedin.com/jobs/view/4467779789/) — Electronic Arts (EA)
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 💰 **Salary:** $204,600 - $287,500
 - 🕒 **Posted:** 2026-12-02
 
-### [Director, Transaction Tax Services](https://www.linkedin.com/jobs/view/4493681305/) — BDO Canada
-- 📍 **Location:** Halifax, Nova Scotia, Canada
+### [Directeur.trice technique principal.e / Principal Technical Director](https://www.linkedin.com/jobs/view/4469968439/) — Electronic Arts (EA)
+- 📍 **Location:** Montreal, Quebec, Canada
+- 💰 **Salary:** $204,600 - $287,500
+- 🕒 **Posted:** 2026-12-02
+
+### [Director of Finance  - 12+ Months](https://www.linkedin.com/jobs/view/4495430073/) — The Mason Group - Strategic Search Partners
+- 📍 **Location:** Pickering, Ontario, Canada
+- 💰 **Salary:** $125,000.00/yr - CA$135,000.00/yr
+- 🕒 **Posted:** 2026-12-02
+
+### [Director of Operations](https://www.linkedin.com/jobs/view/4496947822/) — The Humane Society of Kitchener Waterloo & Stratford Perth
+- 📍 **Location:** Kitchener, Ontario, Canada
+- 💰 **Salary:** $90-110,000 annually
+- 🕒 **Posted:** 2026-12-02
+
+### [Director, Project Management Office – Eastern Canada and the Atlantic region](https://www.linkedin.com/jobs/view/4488633345/) — BBA Consultants
+- 📍 **Location:** Montreal, Quebec, Canada
+- 🕒 **Posted:** 2026-12-02
+
+### [Associate Director, Integration Delivery (IMO)](https://www.linkedin.com/jobs/view/4497821350/) — EQ Bank
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-02
