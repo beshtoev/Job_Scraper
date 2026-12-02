@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-01 23:30 UTC",
+  "updated_at": "2026-12-02 00:14 UTC",
   "jobs": [
+    {
+      "company": "Thales",
+      "title": "Director, Business Improvement & Transformation",
+      "location": "Ottawa, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4497236918/",
+      "date_posted": "2026-12-01",
+      "salary": "",
+      "ats": "LinkedIn",
+      "first_seen": "2026-12-02T00:14:09Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Ontario",
+      "geo_label": "Ontario",
+      "geo_city": "Ottawa",
+      "geo_province": "ON",
+      "geo_lat": 45.4215,
+      "geo_lon": -75.6972,
+      "geo_distance_km": 349.5,
+      "geo_rank": 203495,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Panoply Media",
+      "title": "Director, Digital Media Operations & Performance",
+      "location": "Montreal, Quebec, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4497056824/",
+      "date_posted": "2026-12-01",
+      "salary": "",
+      "ats": "LinkedIn",
+      "first_seen": "2026-12-02T00:14:09Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Other Canada",
+      "geo_label": "Other Canada (QC)",
+      "geo_city": "Montreal",
+      "geo_province": "QC",
+      "geo_lat": 45.5019,
+      "geo_lon": -73.5674,
+      "geo_distance_km": 502.6,
+      "geo_rank": 405026,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Mondelēz International",
+      "title": "Director, Commercial Strategy & Planning",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4497230722/",
+      "date_posted": "2026-12-01",
+      "salary": "",
+      "ats": "LinkedIn",
+      "first_seen": "2026-12-02T00:14:09Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
     {
       "company": "AstraZeneca",
       "title": "Director, Digital, AI & Customer Transformation",
@@ -98,7 +170,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4497231699/"
+      ]
     },
     {
       "company": "Broadridge",
@@ -293,8 +368,8 @@
       "salary": "",
       "ats": "LinkedIn",
       "first_seen": "2026-12-01T23:28:29Z",
-      "work_mode": "",
-      "work_mode_evidence": "",
+      "work_mode": "Hybrid",
+      "work_mode_evidence": "description",
       "geo_category": "Other Canada",
       "geo_label": "Other Canada (QC)",
       "geo_city": "Montreal",
@@ -306,7 +381,8 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "description": "Overview\n\nAtkinsRéalis is seeking a highly experienced Program Director to lead the execution of the One ERP integration roadmap and the broader Financial Systems roadmap. This role is accountable for ensuring all new entities are successfully onboarded to the One ERP platform (Oracle EBS), while simultaneously advancing the evolution and optimization of the global ERP ecosystem.\n\nThis leader will operate at the center of Finance, IT, and Operations to drive alignment, governance, and disciplined delivery across a complex portfolio of integration, enhancement, and transformation initiatives.\n\nYour role\n\nOne ERP Integration Program Leadership\n\nOwn the global integration roadmap for onboarding all entities to Oracle EBS.\nLead end-to-end program delivery across finance, IT, business operations, data, and change workstreams.\nEnforce adherence to the global ERP template, minimizing customization and ensuring scalable, repeatable integration.\n\nFinancial Systems Roadmap Execution\n\nPartner with the VP, Financial Systems CoE to execute the multi-year ERP and financial systems roadmap.\nOversee key initiatives such as Oracle Fusion Procurement implementation, EBS enhancements and custom objects, and ERP ecosystem integration across EPM, reporting, data, and third-party applications.\nEnsure all initiatives align with enterprise priorities and deliver measurable business value.\n\nGovernance & Stakeholder Alignment\n\nEstablish and lead governance frameworks, including decision forums and prioritization processes.\nAct as the primary interface between Finance leadership, IT, and business stakeholders.\nEnsure alignment with IT architecture, delivery models, and long-term technology strategy.\n\nDelivery Excellence & Risk Management\n\nDrive program management best practices across all initiatives, including planning, execution, tracking, risk management, and issue resolution.\nManage interdependencies across integrations, enhancements, and operational activities.\nProactively identify risks, resolve bottlenecks, and ensure successful outcomes.\n\nContinuous Improvement & Standardization\n\nDrive simplification, standardization, and optimization across the ERP ecosystem.\nEnsure post-integration stabilization and transition to steady-state support models.\nEmbed a culture of continuous improvement and value realization.\n\nAbout You\n\n12–15+ years of experience in ERP transformation or enterprise program delivery.\nBilingualism (French and English)*\nProven track record leading global ERP integrations; Oracle EBS and/or Oracle Fusion experience preferred.\nExperience in engineering, construction, or project-based organizations preferred.\nStrong collaboration with both Finance and IT leadership is a critical requirement.\nExcellent executive-level communication, stakeholder management, and governance capabilities.\nCommitment to standardization, governance, value realization, and continuous improvement.\nStrategic thinking with strong execution discipline.\nClear communication, structured problem solving, and ability to influence senior stakeholders.\nAbility to operate effectively in a global, matrixed environment.\nStrong partnership mindset across Finance, IT, Business, and Operations.\nMember of the Canadian or Global Leadership Team: This position requires knowledge of a language other than French, namely English, as it involves collaboration with members of the Canadian or global leadership team located outside Québec.\n\nRewards & benefits\n\nExplore the rewards and benefits that help you thrive – at every stage of your life and your career at AtkinsRéalis in Canada.\n\nEnjoy competitive compensation, employee recognition, and a brilliant range of flexible benefits you can tailor to your health, wellbeing, financial and lifestyle needs.\n\nMake the most of diverse opportunities for training and professional development to grow your skills and expertise.\n\nAnd take advantage of our hybrid working culture and generous time-off policies to balance a fulfilling career with your personal life.\n\nBe rewarded. Find out more.\n\nAbout AtkinsRéalis\n\nWe're AtkinsRéalis, a world-class engineering services and nuclear organization. We connect people, data and technology to transform the world's'infrastructure and energy systems. Together, with our industry partners and clients, and our global team of consultants, designers, engineers and project managers, we can change the world. We're committed to leading our clients across our various end markets to engineer a better future for our planet and its people.\n\nFind out more.\n\nAdditional information\n\nAtkinsRéalis cares about your privacy. AtkinsRéalis and other subsidiary or affiliated companies of AtkinsRéalis (referred to throughout as \"AtkinsRéalis\") are committed to protecting your privacy. Please consult our Privacy Notice on our Careers site to know more about how we collect, use, and transfer your Personal Data.\n\nBy submitting your personal information to AtkinsRéalis, you confirm that you have read and accept our Privacy Notice.\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nEngineering Services"
     },
     {
       "company": "The New Brunswick Legal Aid Services Commission / La Commission des Services d'Aide Juridique du N-B",
@@ -1121,7 +1197,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4496650141/"
+      ]
     },
     {
       "company": "Kindred Credit Union",
@@ -1154,7 +1233,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4495103778/"
+      ]
     },
     {
       "company": "Tri-Mach Group Inc.",
@@ -1792,7 +1874,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4497084927/"
+      ]
     },
     {
       "company": "RBC",
@@ -31196,7 +31281,7 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "ZipRecruiter",
-      "work_mode": "On-site",
+      "work_mode": "Hybrid",
       "work_mode_evidence": "description",
       "geo_category": "Canada (unspecified)",
       "geo_label": "Canada (unspecified)",

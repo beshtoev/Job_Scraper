@@ -1,100 +1,74 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-01 23:28 UTC*
+*Last updated: 2026-12-02 00:14 UTC*
 
-**23 new role(s)** since last run · 45 total in last 1h
+**17 new role(s)** since last run · 51 total in last 1h
 
-### [Director of Finance](https://www.linkedin.com/jobs/view/4496679158/) — Saliance Global Holdings Co. Ltd
-- 📍 **Location:** Richmond, British Columbia, Canada
-- 🕒 **Posted:** 2026-12-01
-
-### [Senior Director, Global Finance EPM Center of Excellence](https://www.linkedin.com/jobs/view/4494892786/) — WSP in Canada
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-12-01
-
-### [Senior Director, Accounting Operations](https://www.linkedin.com/jobs/view/4480475122/) — Ontario Medical Association
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $131,725-$140,000
-- 🕒 **Posted:** 2026-12-01
-
-### [Director, Procure-to-Pay](https://www.linkedin.com/jobs/view/4497240173/) — Loblaw Companies Limited
-- 📍 **Location:** Brampton, Ontario, Canada
-- 💰 **Salary:** $120,000.00 - $154,000.00
-- 🕒 **Posted:** 2026-12-01
-
-### [Senior Director, Global Finance EPM Center of Excellence](https://www.linkedin.com/jobs/view/4496661832/) — WSP in Canada
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-12-01
-
-### [Director, Business Operations](https://www.linkedin.com/jobs/view/4496663082/) — Conquest
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-01
-
-### [Director of Pricing & Monetization](https://www.linkedin.com/jobs/view/4476359477/) — Blue J
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-01
-
-### [Director, Portfolio Analytics & Insights](https://www.linkedin.com/jobs/view/4497084946/) — RBC
+### [Director, Salesforce Delivery and Architecture, Deloitte Global Technology](https://www.linkedin.com/jobs/view/4496773236/) — Deloitte
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [Director, Growth Strategy & Operations](https://www.linkedin.com/jobs/view/4497209065/) — Raising The Village
+### [Director, Data Management Capabilities and AI Readiness - Deloitte Global Technology](https://www.linkedin.com/jobs/view/4496778039/) — Deloitte
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [Director, Fleet PMO](https://www.linkedin.com/jobs/view/4494899585/) — BC Ferries
-- 📍 **Location:** British Columbia, Canada
-- 💰 **Salary:** $159,800—$199,700 per annum
+### [Director, Enterprise Platforms](https://www.linkedin.com/jobs/view/4495103778/) — Kindred Credit Union
+- 📍 **Location:** Kitchener, Ontario, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [Director, Transformation - Commercial & Vendor Strategy](https://www.linkedin.com/jobs/view/4496642050/) — Scotiabank
+### [Director, Business Improvement & Transformation](https://www.linkedin.com/jobs/view/4497236918/) — Thales
+- 📍 **Location:** Ottawa, Ontario, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Director, Salesforce Delivery and Architecture, Deloitte Global Technology](https://www.linkedin.com/jobs/view/4496765681/) — Deloitte
+- 📍 **Location:** Ottawa, Ontario, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Director, Marketing Measurement & Analytics](https://www.linkedin.com/jobs/view/4497084927/) — RBC
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [Leader fonctionnel Oracle EPM Planning](https://www.linkedin.com/jobs/view/4496644100/) — Deloitte
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-12-01
-
-### [Leader principal ou leader principale, Oracle EPM Planning](https://www.linkedin.com/jobs/view/4496626801/) — Deloitte
-- 📍 **Location:** Vancouver, British Columbia, Canada
-- 🕒 **Posted:** 2026-12-01
-
-### [Leader principal ou leader principale, Oracle EPM Planning](https://www.linkedin.com/jobs/view/4496642141/) — Deloitte
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-12-01
-
-### [Assistant Vice President, Strategy](https://www.linkedin.com/jobs/view/4496675180/) — First National Financial LP
-- 📍 **Location:** East York, Ontario, Canada
-- 🕒 **Posted:** 2026-12-01
-
-### [Chief of Staff](https://www.linkedin.com/jobs/view/4494877515/) — Equinix
+### [Data Strategy & Data Enabled Solutions - Associate Director - Toronto](https://www.linkedin.com/jobs/view/4487423850/) — EY
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [Head of SME & Growth, Canada](https://www.linkedin.com/jobs/view/4494899558/) — Airwallex
+### [Director, Data Management Capabilities and AI Readiness - Deloitte Global Technology](https://www.linkedin.com/jobs/view/4496776172/) — Deloitte
+- 📍 **Location:** Halifax, Nova Scotia, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Director, Data Architecture & Information Management](https://www.linkedin.com/jobs/view/4442118411/) — Momentum Financial Services Group
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-01
 
-### [Director- M&A Human Capital Due Diligence & Value Creation](https://www.linkedin.com/jobs/view/4496756995/) — Deloitte
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-01
-
-### [CA-Sales & Operations Director](https://www.linkedin.com/jobs/view/4491182189/) — LEON CYCLE
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-01
-
-### [Director, Programs & Initiatives](https://www.linkedin.com/jobs/view/4496682091/) — 123Dentist
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-01
-
-### [Senior Director, Chapter Lead, Insurance Analytics](https://www.linkedin.com/jobs/view/4497015406/) — CIBC
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-01
-
-### [Program Director - Financial Systems](https://www.linkedin.com/jobs/view/4497095398/) — AtkinsRéalis
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-12-01
-
-### [Director, Servicing Operations and Shared Services - Canada](https://www.linkedin.com/jobs/view/4496617858/) — Stellantis Financial Services US
+### [Director, Risk Management - Canada](https://www.linkedin.com/jobs/view/4496210843/) — Stellantis Financial Services US
 - 📍 **Location:** Toronto, Ontario, Canada
 - 💰 **Salary:** $160,000 - $210,000 per year
+- 🕒 **Posted:** 2026-12-01
+
+### [Director of Information Technology](https://www.linkedin.com/jobs/view/4496637699/) — Credit Canada
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $105,000.00/yr - CA$125,000.00/yr
+- 🕒 **Posted:** 2026-12-01
+
+### [Director, Digital Media Operations & Performance](https://www.linkedin.com/jobs/view/4497056824/) — Panoply Media
+- 📍 **Location:** Montreal, Quebec, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Director, DtC Commercial Sales](https://www.linkedin.com/jobs/view/4482571344/) — Samsung Electronics
+- 📍 **Location:** Mississauga, Ontario, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Director, Commercial Strategy & Planning](https://www.linkedin.com/jobs/view/4497230722/) — Mondelēz International
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Product Director, Dynamic Suite (T & I) (Telework/Hybrid)](https://www.linkedin.com/jobs/view/4497231699/) — Radio-Canada
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Global Head of Digital Strategy & Transformation | Legal | up to $250k](https://www.linkedin.com/jobs/view/4496759718/) — Ingenio Global
+- 📍 **Location:** Greater Toronto Area, Canada
+- 🕒 **Posted:** 2026-12-01
+
+### [Director, Customer Experience](https://www.linkedin.com/jobs/view/4496650141/) — BGIS
+- 📍 **Location:** Markham, Ontario, Canada
 - 🕒 **Posted:** 2026-12-01
