@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-02 09:35 UTC",
+  "updated_at": "2026-12-02 10:19 UTC",
   "jobs": [
+    {
+      "company": "goeasy Ltd.",
+      "title": "Director, Operational Experience & Process Design",
+      "location": "Greater Toronto Area, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4487879828/",
+      "date_posted": "2026-12-02",
+      "salary": "",
+      "ats": "LinkedIn",
+      "first_seen": "2026-12-02T10:19:34Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "GTA",
+      "geo_label": "GTA",
+      "geo_city": "Greater Toronto Area",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 100061,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "centre of Greater Toronto Area",
+      "geo_version": 1
+    },
     {
       "company": "Thumbtack",
       "title": "Director, Sales Strategy & Operations",
@@ -98320,7 +98344,8 @@
       "duplicate_urls": [
         "https://www.linkedin.com/jobs/view/4492338854/",
         "https://www.linkedin.com/jobs/view/4494286200/",
-        "https://www.linkedin.com/jobs/view/4494835087/"
+        "https://www.linkedin.com/jobs/view/4494835087/",
+        "https://www.linkedin.com/jobs/view/4495155992/"
       ]
     },
     {
@@ -108801,7 +108826,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4489669522/"
+      ]
     },
     {
       "company": "Block",
@@ -115438,6 +115466,7 @@
       "work_arrangement": "Remote in-state eligible",
       "duplicate_urls": [
         "https://careers-kinaxis.icims.com/jobs/35455/head-of-operations-research-%26-advanced-mathematical-modelling/job",
+        "https://www.linkedin.com/jobs/view/4473575452/",
         "https://www.linkedin.com/jobs/view/4473586084/"
       ]
     },

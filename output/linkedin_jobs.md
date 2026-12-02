@@ -1,22 +1,20 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-02 09:35 UTC*
+*Last updated: 2026-12-02 10:19 UTC*
 
-**4 new role(s)** since last run · 4 total in last 1h
+**4 new role(s)** since last run · 8 total in last 1h
 
-### [Director, Sales Strategy & Operations](https://www.linkedin.com/jobs/view/4487861058/) — Thumbtack
-- 📍 **Location:** Victoria, British Columbia, Canada
-- 💰 **Salary:** $183,600 - $237,600
+### [Director, Operational Experience & Process Design](https://www.linkedin.com/jobs/view/4487879828/) — goeasy Ltd.
+- 📍 **Location:** Greater Toronto Area, Canada
 - 🕒 **Posted:** 2026-12-02
 
-### [Head of Operations Research & Advanced Mathematical Modelling](https://www.linkedin.com/jobs/view/4473586084/) — Kinaxis
-- 📍 **Location:** Ottawa, Ontario, Canada
+### [Product Operations Director - Systems, Processes & Tools](https://www.linkedin.com/jobs/view/4489669522/) — Applied Systems Canada
+- 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-02
 
-### [Director, Sales Strategy & Operations](https://www.linkedin.com/jobs/view/4487842859/) — Thumbtack
+### [Head of Operations Research & Advanced Mathematical Modelling](https://www.linkedin.com/jobs/view/4473575452/) — Kinaxis
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $183,600 - $237,600
 - 🕒 **Posted:** 2026-12-02
 
-### [Managing Director, Digital Finance](https://www.linkedin.com/jobs/view/4488641227/) — TMX Group
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Director of Engineering](https://www.linkedin.com/jobs/view/4495155992/) — TAIRC
+- 📍 **Location:** Regional Municipality of York, Ontario, Canada
 - 🕒 **Posted:** 2026-12-02
