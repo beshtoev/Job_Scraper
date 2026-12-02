@@ -1,6 +1,16 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-02 07:40 UTC*
+*Last updated: 2026-12-02 07:53 UTC*
 
-**0 new role(s)** since last run · 1 total in last 1h
+**3 new role(s)** since last run · 4 total in last 1h
 
-No new roles since the last run.
+### [Chief Revenue and Operating Officer (Remote, Vancouver)](https://www.linkedin.com/jobs/view/4497293542/) — Blacksmith Agency
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-02
+
+### [Chief Revenue Officer, Path to COO (Remote, Toronto)](https://www.linkedin.com/jobs/view/4497610044/) — Blacksmith Agency
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-02
+
+### [Chief Operating Officer (Remote, Quebec City)](https://www.linkedin.com/jobs/view/4497294509/) — Blacksmith Agency
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-02
