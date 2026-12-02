@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-02 22:29 UTC",
+  "updated_at": "2026-12-02 22:31 UTC",
   "jobs": [
+    {
+      "company": "AFC Industries",
+      "title": "Director of Sales",
+      "location": "Aurora, ON, CA",
+      "url": "https://ca.indeed.com/viewjob?jk=23fd32999724ab87",
+      "direct_url": "https://recruiting.adp.com/srccsh/public/RTI.home?r=5001240866006&c=2198631&d=ExternalCareerSite&rb=INDEED&idUnique=5001240866006",
+      "company_url": "https://ca.indeed.com/cmp/Afc-Industries-3",
+      "date_posted": "2026-12-02",
+      "description": "**AFC Industries** is a dynamic organization dedicated to providing supply chain management solutions for fasteners and assembly components to original equipment manufacturers, assembly plants, and other users of these products.\n\n\n\nWe support a diverse industry base of manufacturers across a broad range of industries. Our experienced team has a proven track record of helping manufacturers and assemblers reduce cost, improve quality, and increase efficiency.\n\n\n\n\n\n**We are A Company Culture Devoted to Innovation \\& Improvement**\n\n\n\nAFC provides localized expertise to customers in particular industries and geographies. We don't have a traditional hierarchical management structure where everyone simply \"reports up.\" Instead, our company is made up of on\\-the\\-ground experts operating in an entrepreneurial fashion with the backing and support of an enterprise\\-grade organization.\n\n\n\nSharing cultural values breeds consistency and quality throughout our organization. Collectively, we are committed to a simple management approach, which influences our company culture and our management style.\n\n\n\n\n\n**Activities and responsibilities of the Director of Sales:**\n\n\n\nThe Director of Sales, reporting to the President.\n\n\n\n\n\nActivities and responsibilities of the Director of Sales include:\n\n\n* Develop and execute the region's sales strategy by identifying market opportunities, target verticals, acquisition targets, and business development initiatives to meet or exceed growth objectives.\n* Ensure CRM compliance, pipeline accuracy, forecasting discipline, and consistent execution of sales processes, account management practices, and business development activities throughout the region.\n* Build, develop, and manage a high\\-performing sales organization through effective recruiting, coaching, performance management, and day\\-to\\-day leadership.\n* Manage and maintain an accurate business development pipeline and sales forecast.\n* Maintain executive\\-level relationships with strategic customers and key supplier partners.\n* Establish pricing strategies and discount controls\n* Monitor gross margin performance and implement corrective actions\n* Collaborate with Operations, Purchasing, Inventory Management, Finance, and Executive Leadership to support company objectives and customer requirements.\n* Develop and manage the regional sales budget, including travel, training, and business development expenditures.\n* Meet or exceed annual budgeted sales revenue and margin dollar performance\n* Ensure Strategic Business Reviews are completed for all strategic accounts in the region.\n* Analyze sales trends and external market influences to aid in decision making.\n* Visit customers to protect existing business.\n* Other duties as assigned.\n\n\n**Professional Experience Requirements:**\n\n\n\n\n\n**Education**:\n\n\n* Bachelor's degree or equivalent work experience.\n\n\n**Work Experience:**\n\n\n* Minimum of 10 years of sales experience with at least 5 in leadership and team development.\n* Strategic planning and execution capabilities\n* Financial and business acumen\n* Negotiation and conflict resolution skills\n* Strong analytical and forecasting abilities\n* Ability to influence and lead organizational change\n* Executive\\-level presentation and communication skills\n* Experience with fasteners and fasteners VMI programs preferred\n* Experience using Microsoft Office suite of products at an intermediate level\n\n\n**Professional Skills:**\n\n\n* Ability to effectively interact at all levels of customer, supplier, and company organizations\n* Strong communication, problem solving, and organizational skills\n\n\nTarget Base Salary \\- 100\\-140k CAD",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "",
+      "is_remote": true,
+      "work_arrangement": "Remote in-state eligible",
+      "emails": "",
+      "ats": "Indeed",
+      "first_seen": "2026-12-02T22:31:20Z",
+      "work_mode": "Remote",
+      "work_mode_evidence": "title/location",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (ON)",
+      "geo_city": "Aurora",
+      "geo_province": "ON",
+      "geo_lat": 44.0065,
+      "geo_lon": -79.4504,
+      "geo_distance_km": 33.5,
+      "geo_rank": 300335,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
     {
       "company": "RBC Insurance",
       "title": "Director, AI Data Engineering",
@@ -176,7 +209,13 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "direct_url": "https://durham.csod.com/ux/ats/careersite/4/home/requisition/426?c=durham&lang=en-US&source=IndeedATSSync&jbid=-19",
+      "job_type": "temporary",
+      "work_arrangement": "On-site",
+      "duplicate_urls": [
+        "https://ca.indeed.com/viewjob?jk=83e802682aada4ae"
+      ]
     },
     {
       "company": "Calgary Food Bank",
@@ -395,7 +434,13 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "direct_url": "https://careers.manulife.com/global/en/job/JR26111416/Director-Customer-Growth-and-Campaigns",
+      "job_type": "fulltime",
+      "work_arrangement": "On-site",
+      "duplicate_urls": [
+        "https://ca.indeed.com/viewjob?jk=5431fc20e8fbe267"
+      ]
     },
     {
       "company": "IMCO",
@@ -1347,11 +1392,14 @@
       "geo_detail": "",
       "geo_version": 1,
       "duplicate_urls": [
+        "https://ca.indeed.com/viewjob?jk=6b802a210cc66fb0",
         "https://www.glassdoor.ca/job-listing/j?jl=1010343103397",
         "https://www.glassdoor.ca/job-listing/j?jl=1010343103398",
         "https://www.linkedin.com/jobs/view/4496970542/",
         "https://www.linkedin.com/jobs/view/4496970543/"
-      ]
+      ],
+      "job_type": "fulltime",
+      "work_arrangement": "On-site"
     },
     {
       "company": "AFC Industries",
@@ -65410,6 +65458,7 @@
       "work_arrangement": "On-site",
       "duplicate_urls": [
         "https://ca.indeed.com/viewjob?jk=32540ebb7c91461c",
+        "https://ca.indeed.com/viewjob?jk=7ffd1c718c11dc2d",
         "https://www.glassdoor.ca/job-listing/j?jl=1010343063742"
       ]
     },
