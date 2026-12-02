@@ -1,17 +1,13 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-02 20:17 UTC*
+*Last updated: 2026-12-02 20:40 UTC*
 
-**3 new role(s)** since last run · 11 total in last 1h
+**2 new role(s)** since last run · 9 total in last 1h
 
-### [Director Of Finance](https://www.linkedin.com/jobs/view/4496958473/) — Victoria Symphony
-- 📍 **Location:** Victoria, British Columbia, Canada
+### [Director, Do North Endurance Hub](https://www.linkedin.com/jobs/view/4496962480/) — Do North Events
+- 📍 **Location:** Edmonton, Alberta, Canada
+- 💰 **Salary:** $95,000–$108,000 annually
 - 🕒 **Posted:** 2026-12-02
 
-### [Director, Project Management Office – Eastern Canada and the Atlantic region](https://www.linkedin.com/jobs/view/4488634260/) — BBA Consultants
-- 📍 **Location:** Mont-St-Hilaire, Quebec, Canada
-- 🕒 **Posted:** 2026-12-02
-
-### [Chief Administrative Officer](https://www.linkedin.com/jobs/view/4497817550/) — Indigenous Perspectives Society
-- 📍 **Location:** Chilliwack, British Columbia, Canada
-- 💰 **Salary:** $140,000 – $165,000 per year
+### [Executive Director](https://www.linkedin.com/jobs/view/4496949962/) — COMPASS Refugee Centre
+- 📍 **Location:** Kitchener, Ontario, Canada
 - 🕒 **Posted:** 2026-12-02
