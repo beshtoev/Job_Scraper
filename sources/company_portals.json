@@ -54,8 +54,8 @@
     "awstrack.me"
   ],
   "counts": {
-    "companies": 410,
-    "pollable": 281,
+    "companies": 412,
+    "pollable": 283,
     "unresolved": 129
   },
   "companies": [
@@ -5432,6 +5432,32 @@
       "searches": [],
       "enabled": true,
       "resolution_status": "resolved"
+    },
+    {
+      "archetype": "D",
+      "ats": "workday",
+      "slug": "",
+      "source": "murat 2026-12-02",
+      "include": [],
+      "exclude": [],
+      "searches": [],
+      "enabled": true,
+      "resolution_status": "resolved",
+      "company": "Cencora",
+      "careers_url": "https://myhrabc.wd5.myworkdayjobs.com/Global"
+    },
+    {
+      "archetype": "D",
+      "ats": "workday",
+      "slug": "",
+      "source": "murat 2026-12-02",
+      "include": [],
+      "exclude": [],
+      "searches": [],
+      "enabled": true,
+      "resolution_status": "resolved",
+      "company": "Cencora",
+      "careers_url": "https://myhrabc.wd5.myworkdayjobs.com/Global?locationCountry=a30a87ed25634629aa6c3958aa2b91ea"
     }
   ]
 }
