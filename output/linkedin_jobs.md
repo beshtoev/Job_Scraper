@@ -1,16 +1,22 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-02 07:53 UTC*
+*Last updated: 2026-12-02 09:35 UTC*
 
-**3 new role(s)** since last run · 4 total in last 1h
+**4 new role(s)** since last run · 4 total in last 1h
 
-### [Chief Revenue and Operating Officer (Remote, Vancouver)](https://www.linkedin.com/jobs/view/4497293542/) — Blacksmith Agency
-- 📍 **Location:** Canada
+### [Director, Sales Strategy & Operations](https://www.linkedin.com/jobs/view/4487861058/) — Thumbtack
+- 📍 **Location:** Victoria, British Columbia, Canada
+- 💰 **Salary:** $183,600 - $237,600
 - 🕒 **Posted:** 2026-12-02
 
-### [Chief Revenue Officer, Path to COO (Remote, Toronto)](https://www.linkedin.com/jobs/view/4497610044/) — Blacksmith Agency
-- 📍 **Location:** Canada
+### [Head of Operations Research & Advanced Mathematical Modelling](https://www.linkedin.com/jobs/view/4473586084/) — Kinaxis
+- 📍 **Location:** Ottawa, Ontario, Canada
 - 🕒 **Posted:** 2026-12-02
 
-### [Chief Operating Officer (Remote, Quebec City)](https://www.linkedin.com/jobs/view/4497294509/) — Blacksmith Agency
-- 📍 **Location:** Canada
+### [Director, Sales Strategy & Operations](https://www.linkedin.com/jobs/view/4487842859/) — Thumbtack
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $183,600 - $237,600
+- 🕒 **Posted:** 2026-12-02
+
+### [Managing Director, Digital Finance](https://www.linkedin.com/jobs/view/4488641227/) — TMX Group
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-02
