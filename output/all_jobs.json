@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-02 01:46 UTC",
+  "updated_at": "2026-12-02 01:48 UTC",
   "jobs": [
+    {
+      "company": "Scotiabank",
+      "title": "Director, Compensation, IT and Corporate Functions",
+      "location": "Toronto, ON, CA",
+      "url": "https://ca.indeed.com/viewjob?jk=2bcabdd85c284f95",
+      "direct_url": "https://jobs.scotiabank.com/job/Toronto-Director%2C-Compensation%2C-IT-and-Corporate-Functions-ON-M5H-1H1/608566517/",
+      "company_url": "https://ca.indeed.com/cmp/Scotiabank",
+      "date_posted": "2026-12-01",
+      "description": "Requisition ID: 280694\n  \n\n  \n\nJoin a purpose driven winning team, committed to results, in an inclusive and high\\-performing culture.\n\n  \n\nReporting to the VP, Compensation, this role leads and oversees compensation policies and programs for IT, Corporate Functions, and Strategy \\& Operations, ensuring organizational strategies, plans, and initiatives are executed and delivered in compliance with governing regulations, internal policies, and procedures.\n\n\n### **Is this role right for you? In this role, you will:**\n\n\n* Lead and drive a customer\\-focused culture throughout the team to deepen client relationships and leverage broader Bank relationships, systems, and knowledge.\n* Lead a team in the design, implementation, and communication of compensation policies and programs for IT, Corporate/Control Functions, and Strategy \\& Operations, ensuring they are competitive with the market and drive performance and behaviours in support of business strategies and objectives.\n* Oversee the Bank’s incentive governance framework, ensuring incentive plans are designed, approved, administered, and monitored in compliance with applicable regulations, internal policies, and risk appetite.\n* Act as an advisor to senior leaders, Human Resources Business Partners, and other key internal stakeholders on compensation matters.\n* Lead various compensation processes and programs, including the Global Director RSU Program, Canada cash incentive forecast, compensation\\-related audit controls, year\\-end compensation deliverables, and other special compensation initiatives.\n* Own and manage multiple Canada compensation policies, including:\n\n\n\t+ Overtime Policy\n\t+ Hours of Work Policy\n\t+ On\\-Call/Call\\-In Pay Policy\n\t+ Shift Allowance Policy\n\t+ Statutory and General Holidays Policy\n\t+ Temporary Assignment and Acting Allowance Policy\n* Understand how the Bank’s risk appetite and risk culture should be considered in day\\-to\\-day activities and decisions.\n* Create an environment in which the team pursues effective and efficient operations of their respective areas in accordance with the Bank’s ScotiaBond values and behaviours, Code of Conduct, and Global Sales Principles. Ensure the adequacy, adherence to, and effectiveness of day\\-to\\-day business controls to meet obligations related to operational, compliance, AML/ATF/sanctions, and conduct risk.\n* Build a high\\-performance environment and implement a people strategy that attracts, retains, develops, and motivates the team by fostering an inclusive work environment and using a coaching mindset and behaviours; communicating vision, values, and business strategy; and managing succession and development planning for the team.\n\n### **Do you have the skills that will enable you to succeed? We’d love to work with you if you have:**\n\n\n* University degree.\n* Related professional designation considered an asset (CHRP, CCP, GRP).\n* 10\\+ years of progressive compensation experience in compensation policy, design, and governance.\n* Experience interacting regularly with HR Business Partners, executives, Legal, Finance, and other key stakeholders.\n\n### **What's in it for you?**\n\n\n* An inclusive and collaborative work environment that values curiosity and ownership, encourages pragmatic creativity (true innovation), and celebrates success!\n* An inclusive working environment that encourages creativity, curiosity, and celebrates success!\n* A rewarding career path with diverse opportunities for professional development.\n* Internal training to support your growth and enhance your skills.\n* A competitive rewards package that includes a base salary, performance bonus, company matching programs on pension and profit sharing, paid vacation, personal and sick days, medical, vision, and dental benefits starting from day one, and much more!\n  \nLocation(s): Canada : Ontario : Toronto\n  \n\n  \n\nScotiabank is a leading bank in the Americas. Guided by our purpose: \"for every future\", we help our customers, their families and their communities achieve success through a broad range of advice, products and services, including personal and commercial banking, wealth management and private banking, corporate and investment banking, and capital markets.\n  \n\n  \n\nAt Scotiabank, we value the unique skills and experiences each individual brings to the Bank, and are committed to creating and maintaining an inclusive and accessible environment for everyone. If you require accommodation (including, but not limited to, an accessible interview site, alternate format documents, ASL Interpreter, or Assistive Technology) during the recruitment and selection process, please let our Recruitment team know. Candidates must apply directly online to be considered for this role. We thank all applicants for their interest in a career at Scotiabank; however, only those candidates who are selected for an interview will be contacted.",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed",
+      "first_seen": "2026-12-02T01:48:45Z",
+      "work_mode": "On-site",
+      "work_mode_evidence": "description",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
     {
       "company": "Procom",
       "title": "Assistant Vice President (AVP) Data, AI & Automation",
@@ -40,20 +73,26 @@
       "salary_currency": "CAD",
       "ats": "Glassdoor",
       "first_seen": "2026-12-02T01:46:46Z",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "GTA",
-      "geo_label": "GTA",
+      "work_mode": "Remote",
+      "work_mode_evidence": "title/location",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (ON)",
       "geo_city": "Mississauga",
       "geo_province": "ON",
       "geo_lat": 43.589,
       "geo_lon": -79.6441,
       "geo_distance_km": 23.9,
-      "geo_rank": 100239,
+      "geo_rank": 300239,
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "direct_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?id=8a7885a8a1f5f45301a22f971cc2777a&source=Indeed+Free",
+      "is_remote": true,
+      "work_arrangement": "Remote in-state eligible",
+      "duplicate_urls": [
+        "https://ca.indeed.com/viewjob?jk=7b87aa6cd494f44d"
+      ]
     },
     {
       "company": "Tl'azt'en Nation",
@@ -1018,8 +1057,12 @@
       "geo_version": 1,
       "description": "Job Description\n\nAre You Ready to Make It Happen at Mondelēz International?\n\nJoin our Mission to Lead the Future of Snacking. Make It With Pride.\n\nHow you will contribute:\n\nLead the category planning function in the market\nLiaise with category marketing, customer marketing and sales channels managers to develop the best execution, finding the most effective balance between category and customers strategies\nDesign the market sales strategy and the market activity plan to deliver budget\nBe responsible for short, mid- and long-term category sales forecast across channels and customers including monitoring performance and identifying solutions for continued growth\nEnsure new product contribution is maximized through end-to-end process and monitoring\nLead and coordinate the integrated business planning (IBP ) process in conjunction with marketing and sales\nCoach and develop direct reports to develop capability in category development\n\nWhat you will bring:\n\nA desire to drive your future and accelerate your career and the following experience and knowledge:\n\nProven experience of category planning, key accounts and market insights analysis and delivering growth through category leadership\nFuture-focused mindset, curious about industry trends, digital solutions and innovation for consumers and the ability to translate opportunities into business strategies.\nAbility and agility to develop and deliver a strategic plan, measuring and monitoring results and making recommendations in service of achieving growth targets\nExperience in integrated business planning (IBP) and a good understanding of how to maximize revenue growth\nDemonstrated experience leading and developing diverse teams\nAble to influence stakeholders and interact effectively with senior leadership based on a deep understanding of priorities with the courage and resilience to hold an alternative point of view\n\nWhat you need to know about this position:\n\nMondelez International is a global snacking leader with iconic brands such as Oreo, Ritz, Chips Ahoy!, and Triscuit. In Canada, our Sales Growth function is the strategic engine that turns category and brand strategy into integrated commercial plans that win at the shelf.\n\nWe are looking for a Director of Commercial Strategy & Planning to lead the Biscuit + Bars portfolio — one of our highest-growth and most strategically important category groups.\n\nPurpose:\n\nAs the single point of accountability for the integrated commercial plan across all Biscuit + Bars categories (Cookies, Savoury, and Bars), you will own the end-to-end commercial planning cycle from strategy through customer-level execution. You will build one integrated plan per category, ensure disciplined trade investment, develop compelling category selling stories, and drive category-led execution across all major retail customers.\n\nWhat extra ingredients you will bring:\n\n7–10+ years of progressive experience in commercial planning, category management, trade marketing, or sales strategy within CPG / FMCG\nProven track record of building and owning integrated commercial plans that drive category growth at major retail customers\nStrong P&L acumen — ability to connect trade investment decisions to financial outcomes\nExperience leading and developing high-performing teams\nDemonstrated ability to translate strategy into actionable, customer-ready plans\nExcellent cross-functional collaboration skills — able to influence without authority across Sales, Marketing, Finance, and RGM\nStrong analytical skills with the ability to synthesize data from multiple sources into clear commercial narratives\nExperience with Joint Business Planning (JBP) processes and customer-facing selling story development\nBilingual (English/French) is an asset\n\nEducation / Certifications:\n\nMinimum of a completed Bachelor's degree in Business, Administration, or related field.\n\nJob specific requirements:\n\nLead the development of annual and multi-year commercial plans for the Cookies, Savoury, and Bars portfolio — converging brand plans, innovation pipeline, pricing guardrails, and category insights into one integrated commercial plan\nTranslate the integrated plan into customer-specific Joint Business Plans (JBPs), promotional calendars, and trade investment strategies\nBuild category selling stories that connect consumer demand to retailer opportunity and equip customer-facing teams with ready-to-use commercial assets\nOwn the weekly performance narrative for Biscuit + Bars — monitor P&L performance vs. plan, identify under-performance early, and recommend corrective actions\nPresent category commercial performance at monthly business reviews and leadership forums\nProvide product, pricing, promotion, and placement (4P) strategy inputs for the annual Merchandising Operating Plan\nReceive Revenue Growth Management (RGM) guardrails as inputs and apply them when building the integrated commercial plan; flag when category-level plans conflict with established guardrails\nLead, develop, and coach a team of Sales Planning professionals — create the conditions for the team to operate strategically and develop into future commercial leaders\nPartner cross-functionally with Marketing, Finance, Category Management, Channel Strategy, and Commercial Activation to ensure plan alignment and flawless execution\n\nWork schedule:\n\nHybrid from our Toronto Head Office\n\nWhat's in it for you\n:\n\nA leadership role at the centre of Mondelez Canada's commercial strategy\nThe opportunity to shape how an iconic portfolio shows up at Canada's largest retailers\nA team of dedicated planning professionals to lead and develop\nA collaborative, high-performance culture with strong investment in capability development\n\nSalary and Benefits: The expected base salary depends on several factors such as experience, skills, education, and budget. In addition to base salary, this position is eligible to participate in a highly competitive bonus program with the possibility for overachievement (based on performance and company results), and a long term incentive program. Mondelez also offers several generous employee benefits (some subsidized or fully paid for by the company), including car allowance, health insurance, wellness and family support programs, life and disability insurance, retirement savings plans, paid leave programs, education related programs, and enhanced vacation and holiday entitlements. AI may be used as part of the recruitment process and in accordance with local laws. This posting is for a current vacancy.\n\nNo Relocation support available\n\nBusiness Unit Summary\n\nWith several brands that are among consumer favourites, including Cadbury, OREO, Christie and Maynards, we are one of the largest snack companies in Canada. Many of our iconic brands are ranked first, second or third in their categories, and our manufacturers and pastry chefs have an enviable mission to create and manufacture chocolate, cookies, crackers and candy in our iconic factories and locations across Ontario. A company with many ambitious growth targets, we have invested close to $250 million in our Ontario plants in recent years alone; We run marketing campaigns promoting innovative products such as Cadbury Dark Milk tablets and OREO Birthday Cake and Peppermint Bark cookies. Our community of more than 2,683 employees is present across Canada and our head office is in Toronto. Passion and dedication characterize our Company. We encourage all our employees to be themselves at work, to speak out and to encourage diversity in all areas of activity. In addition, we foster a flexible work environment and place great importance on the notions of trust and empathy to promote a true sense of belonging.\n\nMondelez welcomes and encourages applications from people with disabilities. Accommodations are available on request for candidates with disabilities taking part in all aspects of the selection process. Please note that the term \"accommodation\" in this posting means changes that are made in order to meet the needs of a person with disabilities and not lodging.\n\nJob Type\n\nRegular\n\nCategory Planning & Activation\n\nSales\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nFood and Beverage Manufacturing, Food and Beverage Services, and Manufacturing",
       "duplicate_urls": [
+        "https://ca.indeed.com/viewjob?jk=b3feaa7652ad947a",
         "https://www.glassdoor.ca/job-listing/j?jl=1010342093575"
-      ]
+      ],
+      "direct_url": "https://www.mondelezinternational.com/careers/jobs/job?jobid=R-183415&jobtitle=Director%2C%20Commercial%20Strategy%20%26%20Planning",
+      "job_type": "fulltime",
+      "work_arrangement": "On-site"
     },
     {
       "company": "AstraZeneca",
@@ -1244,8 +1287,12 @@
       "geo_detail": "",
       "geo_version": 1,
       "duplicate_urls": [
+        "https://ca.indeed.com/viewjob?jk=c78d01534478e989",
         "https://www.glassdoor.ca/job-listing/j?jl=1010342023850"
-      ]
+      ],
+      "direct_url": "https://careers.loblaw.ca/director-procure-to-pay/job/R2000717590",
+      "job_type": "fulltime",
+      "work_arrangement": "On-site"
     },
     {
       "company": "BC Ferries",
