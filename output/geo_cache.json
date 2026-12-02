@@ -649,6 +649,10 @@
       45.4453082,
       -73.7510888
     ],
+    "dublin, on, canada": [
+      43.5050055,
+      -81.2856341
+    ],
     "dufresne, mb, canada": [
       49.7278452,
       -96.7235132
@@ -912,6 +916,7 @@
       43.4482878,
       -80.1171956
     ],
+    "movable ink - toronto, on, canada": null,
     "n6a 4k1, on, canada": null,
     "nanaimo, bc, canada": [
       49.163877,
@@ -966,6 +971,10 @@
     "on; vancouver, bc, canada": [
       49.2810379,
       -123.132738
+    ],
+    "on;, qc, canada": [
+      45.3602416,
+      -73.749364
     ],
     "onion lake, sk, canada": [
       53.7173204,
@@ -1249,10 +1258,6 @@
     "woolwich, on, canada": [
       43.5665497,
       -80.4995154
-    ],
-    "dublin, on, canada": [
-      43.5050055,
-      -81.2856341
     ]
   },
   "research": {}
