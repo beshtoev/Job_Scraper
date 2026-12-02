@@ -1,12 +1,17 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-02 04:34 UTC*
+*Last updated: 2026-12-02 05:10 UTC*
 
-**2 new role(s)** since last run · 3 total in last 1h
+**3 new role(s)** since last run · 4 total in last 1h
 
-### [Financial Director, Cadence Design Joint Venture](https://www.linkedin.com/jobs/view/4497275442/) — AtkinsRéalis
-- 📍 **Location:** Montreal, Quebec, Canada
+### [Director, Platform Sales  (Apply for Future Openings)](https://www.linkedin.com/jobs/view/4497281366/) — League
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $175K-$200K
 - 🕒 **Posted:** 2026-12-02
 
-### [Director, Compliance Reporting, RCM and Analytics](https://www.linkedin.com/jobs/view/4497264166/) — CIBC
+### [Director, Commercial Solutions](https://www.linkedin.com/jobs/view/4495128817/) — Equinix
 - 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-02
+
+### [Area Vice President, Southwest Ontario](https://www.linkedin.com/jobs/view/4490152250/) — Securitas Canada
+- 📍 **Location:** Mississauga, Ontario, Canada
 - 🕒 **Posted:** 2026-12-02
