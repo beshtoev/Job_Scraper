@@ -1,47 +1,67 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-02 15:43 UTC*
+*Last updated: 2026-12-02 16:21 UTC*
 
-**10 new role(s)** since last run · 15 total in last 1h
+**15 new role(s)** since last run · 27 total in last 1h
 
-### [Business Process Director](https://www.linkedin.com/jobs/view/4487496484/) — OpenText
-- 📍 **Location:** Mississauga, Ontario, Canada
-- 🕒 **Posted:** 2026-12-02
-
-### [Director of Finance And Accounting](https://www.linkedin.com/jobs/view/4497667241/) — BJRC Recruiting
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-02
-
-### [Sr Director Product Management](https://www.linkedin.com/jobs/view/4478621692/) — Dayforce
+### [SOX Director - ITGC](https://www.linkedin.com/jobs/view/4496935078/) — Payward
 - 📍 **Location:** Canada
-- 💰 **Salary:** $192,000.00/yr - CA$300,000.00/yr
+- 💰 **Salary:** $116,600.00/yr - $259,700.00/yr
 - 🕒 **Posted:** 2026-12-02
 
-### [Director, Fraud Attack Response & Insights - Americas](https://www.linkedin.com/jobs/view/4487859225/) — Mastercard
+### [Director of Operations](https://www.linkedin.com/jobs/view/4496934138/) — 211 Nova Scotia
+- 📍 **Location:** Dartmouth, Nova Scotia, Canada
+- 🕒 **Posted:** 2026-12-02
+
+### [Director - Business Engagement Leader](https://www.linkedin.com/jobs/view/4497681248/) — CoolIT Systems
+- 📍 **Location:** Calgary, Alberta, Canada
+- 🕒 **Posted:** 2026-12-02
+
+### [Center Director](https://www.linkedin.com/jobs/view/4479774948/) — LASIK MD
+- 📍 **Location:** Edmonton, Alberta, Canada
+- 🕒 **Posted:** 2026-12-02
+
+### [Executive Director - Retirement Operations](https://www.linkedin.com/jobs/view/4487870226/) — COGIR Real Estate
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $150,000 - $234,000
+- 💰 **Salary:** $115,000 - $125,000
 - 🕒 **Posted:** 2026-12-02
 
-### [Director, Financial Planning & Analysis (FP&A)](https://www.linkedin.com/jobs/view/4444665237/) — OpenTable
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Director - Enterprise Architect - Strategy and AI](https://www.linkedin.com/jobs/view/4497677337/) — CoolIT Systems
+- 📍 **Location:** Calgary, Alberta, Canada
 - 🕒 **Posted:** 2026-12-02
 
-### [Swim Saskatchewan - Executive Director](https://www.linkedin.com/jobs/view/4496932154/) — Sask Sport
-- 📍 **Location:** Regina, Saskatchewan, Canada
-- 💰 **Salary:** $69,500 – $80,500,
+### [Responsable senior de projets numériques et IA / Senior Digital & AI Project Leader](https://www.linkedin.com/jobs/view/4488224376/) — Airbus Aircraft
+- 📍 **Location:** Mirabel, Quebec, Canada
 - 🕒 **Posted:** 2026-12-02
 
-### [Senior Director of Implementation](https://www.linkedin.com/jobs/view/4489930580/) — 1Password
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-02
-
-### [Director of Operations - Industrial Control Systems](https://www.linkedin.com/jobs/view/4497664629/) — Contrôles Laurentide / Laurentide Controls
-- 📍 **Location:** Kirkland, Quebec, Canada
-- 🕒 **Posted:** 2026-12-02
-
-### [Associate Director - Data Strategy & Data-Enabled Solutions - National](https://www.linkedin.com/jobs/view/4488633504/) — EY
-- 📍 **Location:** Halifax, Nova Scotia, Canada
-- 🕒 **Posted:** 2026-12-02
-
-### [Associate Director - Data Strategy & Data-Enabled Solutions - National](https://www.linkedin.com/jobs/view/4488648100/) — EY
+### [Chief Economist](https://www.linkedin.com/jobs/view/4497679427/) — Deloitte
 - 📍 **Location:** Victoria, British Columbia, Canada
+- 🕒 **Posted:** 2026-12-02
+
+### [Chief Economist](https://www.linkedin.com/jobs/view/4497668632/) — Deloitte
+- 📍 **Location:** Edmonton, Alberta, Canada
+- 🕒 **Posted:** 2026-12-02
+
+### [Director, Patient Support Program Operations](https://www.linkedin.com/jobs/view/4489612649/) — McKesson
+- 📍 **Location:** Mississauga, Ontario, Canada
+- 💰 **Salary:** $126,900 - $169,200
+- 🕒 **Posted:** 2026-12-02
+
+### [Director of Project Management](https://www.linkedin.com/jobs/view/4426653706/) — Turner & Townsend
+- 📍 **Location:** Calgary, Alberta, Canada
+- 🕒 **Posted:** 2026-12-02
+
+### [Chief Economist](https://www.linkedin.com/jobs/view/4497684223/) — Deloitte
+- 📍 **Location:** Calgary, Alberta, Canada
+- 🕒 **Posted:** 2026-12-02
+
+### [Chief Economist](https://www.linkedin.com/jobs/view/4497684222/) — Deloitte
+- 📍 **Location:** Ottawa, Ontario, Canada
+- 🕒 **Posted:** 2026-12-02
+
+### [Chief Economist](https://www.linkedin.com/jobs/view/4497667616/) — Deloitte
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 🕒 **Posted:** 2026-12-02
+
+### [Director, Product Management Equipment](https://www.linkedin.com/jobs/view/4497673474/) — CoolIT Systems
+- 📍 **Location:** Calgary, Alberta, Canada
 - 🕒 **Posted:** 2026-12-02
