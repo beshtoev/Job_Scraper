@@ -1,49 +1,59 @@
 # Company Portals — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-02 03:59 UTC*
+*Last updated: 2026-12-02 07:03 UTC*
 
-**11 new role(s)** since last run · 1275 total in current portal openings
+**12 new role(s)** since last run · 1285 total in current portal openings
 
-### [Chief of Staff to the CTO (Technical Integrator)](https://jobs.lever.co/jobgether/2c347311-ce7e-4c91-bd7d-6e53a8cd998f) — Jobgether
+### [Director, Business Operations](https://jobs.lever.co/jobgether/55c41f9e-c3f3-4857-bd3d-87f2abf35dce) — Jobgether
 - 📍 **Location:** Canada
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-02
 
-### [Research Director, Automotive and Mobility Development](https://builtintoronto.com/job/research-director-automotive-and-mobility-development/12729853) — Ipsos
+### [Director, CanopyStyle](https://jobs.lever.co/jobgether/9d2328f8-ec36-4527-ac15-4a6580cd77b6) — Jobgether
+- 📍 **Location:** Canada
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-02
+
+### [Director, Project Investments](https://jobs.lever.co/jobgether/142723ef-b0f4-49a8-9ab0-8c9eaeeeccd5) — Jobgether
+- 📍 **Location:** Canada
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-02
+
+### [Director, Solution Architecture](https://jobs.lever.co/jobgether/19b3c53a-0a83-4402-849c-d5db0b68698d) — Jobgether
+- 📍 **Location:** Canada
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-02
+
+### [Head Of Marketing](https://jobs.lever.co/jobgether/d34f91d5-2e93-4ac8-b5aa-2d7a5bfd0333) — Jobgether
+- 📍 **Location:** Canada
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-02
+
+### [AVP, Change Enablement, Canada Operations](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Toronto-Ontario/AVP--Change-Enablement--Canada-Operations_JR26111214) — Manulife
+- 📍 **Location:** Toronto, Ontario; Waterloo, Ontario
+- 🕒 **Posted:** 2026-12-01
+
+### [Enterprise Engineering Services Sales, Director](https://jobs-ca.pwc.com/ca/en/job/735468WD) — PwC Canada
+- 📍 **Location:** Toronto, Ontario, Canada
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-06-30
+
+### [Head of Product](https://jobs.ashbyhq.com/siena/34b5d0af-65d8-4db5-900a-ac6e64ce19d9) — Siena
+- 📍 **Location:** North America - East Coast; Remote - Europe
+- **Work mode:** Remote in-state eligible
+- 🕒 **Posted:** 2026-12-01
+
+### [Director, Enterprise Operations & Team Development](https://builtintoronto.com/job/director-enterprise-operations-team-development/12734102) — People Corporation
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-02
 
-### [Director, Sales and Marketing - Canada](https://builtintoronto.com/job/director-sales-and-marketing-canada/12729504) — First Investors Financial Services
+### [Executive Director, Chief Compliance Officer - Canada](https://builtintoronto.com/job/executive-director-chief-compliance-officer-canada/11791335) — Morgan Stanley
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-02
 
-### [Account Director](https://builtintoronto.com/job/account-director/11682001) — Acosta Group
+### [Director, Business Operations](https://builtintoronto.com/job/director-business-operations/12733077) — Conquest Planning Inc.
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-02
 
-### [Director, Commercial Solutions](https://builtintoronto.com/job/director-commercial-solutions/12728125) — Equinix
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-02
-
-### [Engineering Director, Media Production Infrastructure (T & I) (Telework/Hybrid)](https://builtintoronto.com/job/engineering-director-media-production-infrastructure-t-i-telework-hybrid/12726862) — CBC/Radio-Canada
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-02
-
-### [Product Director, Dynamic Suite (T & I) (Telework/Hybrid)](https://builtintoronto.com/job/product-director-dynamic-suite-t-i-telework-hybrid/12726860) — CBC/Radio-Canada
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-02
-
-### [Director, Competitive Intelligence](https://builtintoronto.com/job/director-competitive-intelligence/12726667) — Salesforce
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-02
-
-### [Director, Global Field Sales Operations](https://builtintoronto.com/job/director-global-field-sales-operations/12728466) — 1Password
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-02
-
-### [Vice President, Client Services – Hedge Funds](https://builtintoronto.com/job/vice-president-client-services-hedge-funds/12730687) — The Citco Group Limited
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-02
-
-### [Vice President Global Revenue Marketing](https://builtintoronto.com/job/vice-president-global-revenue-marketing/12729547) — Docebo
+### [VP, Social Commerce](https://builtintoronto.com/job/vp-social-commerce/12434910) — Viral Nation
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-02
