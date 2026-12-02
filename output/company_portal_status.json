@@ -1,13 +1,13 @@
 {
-  "run_at": "2026-12-02T17:13:46Z",
+  "run_at": "2026-12-02T20:26:51Z",
   "inventory_count": 409,
   "selected_count": 409,
-  "raw_jobs": 23140,
-  "unique_jobs": 22842,
+  "raw_jobs": 22676,
+  "unique_jobs": 22380,
   "status_counts": {
-    "succeeded": 262,
+    "succeeded": 265,
     "unresolved": 123,
-    "failed": 25
+    "failed": 22
   },
   "web_discovery": {
     "status": "scheduled_separately",
@@ -23,15 +23,15 @@
       "company": "123Dentist",
       "ats": "adp",
       "status": "succeeded",
-      "job_count": 276,
-      "duration_seconds": 15.71,
+      "job_count": 278,
+      "duration_seconds": 17.89,
       "reason": ""
     },
     {
       "company": "1Password",
       "ats": "ashby",
       "status": "succeeded",
-      "job_count": 81,
+      "job_count": 78,
       "duration_seconds": 0.4,
       "reason": ""
     },
@@ -40,7 +40,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 38,
-      "duration_seconds": 0.32,
+      "duration_seconds": 0.29,
       "reason": ""
     },
     {
@@ -55,7 +55,7 @@
       "ats": "bamboohr",
       "status": "succeeded",
       "job_count": 3,
-      "duration_seconds": 0.47,
+      "duration_seconds": 0.44,
       "reason": ""
     },
     {
@@ -63,7 +63,7 @@
       "ats": "lever",
       "status": "succeeded",
       "job_count": 14,
-      "duration_seconds": 1.61,
+      "duration_seconds": 2.38,
       "reason": ""
     },
     {
@@ -71,7 +71,7 @@
       "ats": "personio",
       "status": "succeeded",
       "job_count": 1,
-      "duration_seconds": 0.61,
+      "duration_seconds": 0.48,
       "reason": ""
     },
     {
@@ -79,23 +79,23 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 42,
-      "duration_seconds": 0.26,
+      "duration_seconds": 0.23,
       "reason": ""
     },
     {
       "company": "Affirm",
       "ats": "greenhouse",
       "status": "succeeded",
-      "job_count": 215,
-      "duration_seconds": 0.77,
+      "job_count": 217,
+      "duration_seconds": 0.65,
       "reason": ""
     },
     {
       "company": "Agnico Eagle",
       "ats": "taleo",
       "status": "succeeded",
-      "job_count": 75,
-      "duration_seconds": 2.51,
+      "job_count": 76,
+      "duration_seconds": 4.04,
       "reason": ""
     },
     {
@@ -103,7 +103,7 @@
       "ats": "phenom",
       "status": "succeeded",
       "job_count": 76,
-      "duration_seconds": 0.55,
+      "duration_seconds": 0.64,
       "reason": ""
     },
     {
@@ -111,16 +111,16 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 87,
-      "duration_seconds": 27.64,
+      "duration_seconds": 29.28,
       "reason": ""
     },
     {
       "company": "Airliquidehr",
       "ats": "workday",
-      "status": "failed",
-      "job_count": 0,
-      "duration_seconds": 14.31,
-      "reason": "SourceFailure: HTTPError: HTTP Error 429: Too Many Requests"
+      "status": "succeeded",
+      "job_count": 115,
+      "duration_seconds": 21.51,
+      "reason": ""
     },
     {
       "company": "Alaris Equity Partners",
@@ -134,7 +134,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 27,
-      "duration_seconds": 0.28,
+      "duration_seconds": 0.32,
       "reason": ""
     },
     {
@@ -149,7 +149,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 42,
-      "duration_seconds": 0.31,
+      "duration_seconds": 0.32,
       "reason": ""
     },
     {
@@ -163,8 +163,8 @@
       "company": "Anthropic",
       "ats": "greenhouse",
       "status": "succeeded",
-      "job_count": 636,
-      "duration_seconds": 1.53,
+      "job_count": 640,
+      "duration_seconds": 1.88,
       "reason": ""
     },
     {
@@ -186,7 +186,7 @@
       "ats": "bamboohr",
       "status": "succeeded",
       "job_count": 24,
-      "duration_seconds": 2.48,
+      "duration_seconds": 2.4,
       "reason": ""
     },
     {
@@ -194,7 +194,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 15,
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.26,
       "reason": ""
     },
     {
@@ -209,15 +209,15 @@
       "ats": "lever",
       "status": "succeeded",
       "job_count": 13,
-      "duration_seconds": 4.09,
+      "duration_seconds": 3.62,
       "reason": ""
     },
     {
       "company": "Arc'teryx",
       "ats": "lever",
       "status": "succeeded",
-      "job_count": 204,
-      "duration_seconds": 19.58,
+      "job_count": 205,
+      "duration_seconds": 23.95,
       "reason": ""
     },
     {
@@ -225,7 +225,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 7,
-      "duration_seconds": 0.45,
+      "duration_seconds": 0.47,
       "reason": ""
     },
     {
@@ -233,7 +233,7 @@
       "ats": "bamboohr",
       "status": "succeeded",
       "job_count": 180,
-      "duration_seconds": 1.72,
+      "duration_seconds": 2.56,
       "reason": ""
     },
     {
@@ -241,7 +241,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 26,
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.24,
       "reason": ""
     },
     {
@@ -270,7 +270,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 25,
-      "duration_seconds": 11.6,
+      "duration_seconds": 11.0,
       "reason": ""
     },
     {
@@ -278,7 +278,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 6,
-      "duration_seconds": 1.98,
+      "duration_seconds": 2.35,
       "reason": ""
     },
     {
@@ -293,7 +293,7 @@
       "ats": "gem",
       "status": "succeeded",
       "job_count": 3,
-      "duration_seconds": 0.31,
+      "duration_seconds": 0.27,
       "reason": ""
     },
     {
@@ -301,7 +301,7 @@
       "ats": "rippling",
       "status": "succeeded",
       "job_count": 5,
-      "duration_seconds": 2.95,
+      "duration_seconds": 3.06,
       "reason": ""
     },
     {
@@ -309,7 +309,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 49,
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.36,
       "reason": ""
     },
     {
@@ -330,24 +330,24 @@
       "company": "BDC",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 47,
-      "duration_seconds": 12.48,
+      "job_count": 48,
+      "duration_seconds": 9.89,
       "reason": ""
     },
     {
       "company": "Benchmark Pyramid",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 59,
-      "duration_seconds": 6.58,
+      "job_count": 60,
+      "duration_seconds": 9.28,
       "reason": ""
     },
     {
       "company": "Benchmark Pyramid",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 147,
-      "duration_seconds": 18.79,
+      "job_count": 149,
+      "duration_seconds": 21.48,
       "reason": ""
     },
     {
@@ -355,7 +355,7 @@
       "ats": "lever",
       "status": "succeeded",
       "job_count": 0,
-      "duration_seconds": 0.46,
+      "duration_seconds": 0.48,
       "reason": ""
     },
     {
@@ -370,7 +370,7 @@
       "ats": "bamboohr",
       "status": "succeeded",
       "job_count": 25,
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.44,
       "reason": ""
     },
     {
@@ -378,7 +378,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 159,
-      "duration_seconds": 91.54,
+      "duration_seconds": 46.83,
       "reason": ""
     },
     {
@@ -386,7 +386,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 50,
-      "duration_seconds": 0.31,
+      "duration_seconds": 0.81,
       "reason": ""
     },
     {
@@ -401,7 +401,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 21,
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.55,
       "reason": ""
     },
     {
@@ -409,15 +409,15 @@
       "ats": "gem",
       "status": "succeeded",
       "job_count": 16,
-      "duration_seconds": 0.28,
+      "duration_seconds": 0.36,
       "reason": ""
     },
     {
       "company": "BMO",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 79,
-      "duration_seconds": 58.82,
+      "job_count": 81,
+      "duration_seconds": 29.48,
       "reason": ""
     },
     {
@@ -446,7 +446,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 3,
-      "duration_seconds": 0.16,
+      "duration_seconds": 0.28,
       "reason": ""
     },
     {
@@ -454,15 +454,15 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 7,
-      "duration_seconds": 0.19,
+      "duration_seconds": 0.21,
       "reason": ""
     },
     {
       "company": "Bounteous",
       "ats": "lever",
       "status": "succeeded",
-      "job_count": 38,
-      "duration_seconds": 1.08,
+      "job_count": 39,
+      "duration_seconds": 8.84,
       "reason": ""
     },
     {
@@ -470,7 +470,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 9,
-      "duration_seconds": 0.24,
+      "duration_seconds": 0.26,
       "reason": ""
     },
     {
@@ -485,7 +485,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 122,
-      "duration_seconds": 35.67,
+      "duration_seconds": 35.14,
       "reason": ""
     },
     {
@@ -493,15 +493,15 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 22,
-      "duration_seconds": 0.17,
+      "duration_seconds": 0.26,
       "reason": ""
     },
     {
       "company": "Canada Life",
       "ats": "successfactors",
       "status": "succeeded",
-      "job_count": 84,
-      "duration_seconds": 18.24,
+      "job_count": 88,
+      "duration_seconds": 20.89,
       "reason": ""
     },
     {
@@ -509,7 +509,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 33,
-      "duration_seconds": 0.32,
+      "duration_seconds": 0.6,
       "reason": ""
     },
     {
@@ -517,7 +517,7 @@
       "ats": "adp",
       "status": "succeeded",
       "job_count": 10,
-      "duration_seconds": 0.61,
+      "duration_seconds": 0.73,
       "reason": ""
     },
     {
@@ -525,7 +525,7 @@
       "ats": "pushoperations",
       "status": "succeeded",
       "job_count": 5,
-      "duration_seconds": 0.35,
+      "duration_seconds": 0.4,
       "reason": ""
     },
     {
@@ -533,15 +533,15 @@
       "ats": "successfactors",
       "status": "succeeded",
       "job_count": 68,
-      "duration_seconds": 11.63,
+      "duration_seconds": 12.5,
       "reason": ""
     },
     {
       "company": "Mondelez International",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 42,
-      "duration_seconds": 23.53,
+      "job_count": 44,
+      "duration_seconds": 9.27,
       "reason": ""
     },
     {
@@ -557,7 +557,7 @@
       "ats": "lighthouse",
       "status": "succeeded",
       "job_count": 2,
-      "duration_seconds": 1.89,
+      "duration_seconds": 1.83,
       "reason": ""
     },
     {
@@ -565,7 +565,7 @@
       "ats": "webflow",
       "status": "succeeded",
       "job_count": 37,
-      "duration_seconds": 0.33,
+      "duration_seconds": 0.29,
       "reason": ""
     },
     {
@@ -573,7 +573,7 @@
       "ats": "avature",
       "status": "succeeded",
       "job_count": 20,
-      "duration_seconds": 70.12,
+      "duration_seconds": 61.89,
       "reason": ""
     },
     {
@@ -581,7 +581,7 @@
       "ats": "lever",
       "status": "succeeded",
       "job_count": 15,
-      "duration_seconds": 4.4,
+      "duration_seconds": 0.81,
       "reason": ""
     },
     {
@@ -589,7 +589,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 6,
-      "duration_seconds": 0.35,
+      "duration_seconds": 0.23,
       "reason": ""
     },
     {
@@ -597,15 +597,15 @@
       "ats": "jazzhr",
       "status": "succeeded",
       "job_count": 6,
-      "duration_seconds": 0.45,
+      "duration_seconds": 0.65,
       "reason": ""
     },
     {
       "company": "CoinsPaid",
       "ats": "lever",
       "status": "succeeded",
-      "job_count": 31,
-      "duration_seconds": 1.18,
+      "job_count": 32,
+      "duration_seconds": 1.26,
       "reason": ""
     },
     {
@@ -613,7 +613,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 22,
-      "duration_seconds": 0.38,
+      "duration_seconds": 0.22,
       "reason": ""
     },
     {
@@ -621,15 +621,15 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 16,
-      "duration_seconds": 4.78,
+      "duration_seconds": 3.85,
       "reason": ""
     },
     {
       "company": "Capco",
       "ats": "greenhouse",
       "status": "succeeded",
-      "job_count": 709,
-      "duration_seconds": 1.44,
+      "job_count": 708,
+      "duration_seconds": 2.17,
       "reason": ""
     },
     {
@@ -637,7 +637,7 @@
       "ats": "bamboohr",
       "status": "succeeded",
       "job_count": 6,
-      "duration_seconds": 0.32,
+      "duration_seconds": 0.62,
       "reason": ""
     },
     {
@@ -645,7 +645,7 @@
       "ats": "",
       "status": "succeeded",
       "job_count": 1,
-      "duration_seconds": 2.69,
+      "duration_seconds": 0.81,
       "reason": ""
     },
     {
@@ -653,7 +653,7 @@
       "ats": "lever",
       "status": "succeeded",
       "job_count": 26,
-      "duration_seconds": 1.05,
+      "duration_seconds": 1.08,
       "reason": ""
     },
     {
@@ -661,7 +661,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 49,
-      "duration_seconds": 0.46,
+      "duration_seconds": 0.84,
       "reason": ""
     },
     {
@@ -676,7 +676,7 @@
       "ats": "rippling",
       "status": "succeeded",
       "job_count": 11,
-      "duration_seconds": 6.51,
+      "duration_seconds": 6.07,
       "reason": ""
     },
     {
@@ -698,7 +698,7 @@
       "ats": "njoyn",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 2.49,
+      "duration_seconds": 2.17,
       "reason": "SourceFailure: no supported adapter for njoyn; no JobPosting JSON-LD found"
     },
     {
@@ -706,23 +706,23 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 75,
-      "duration_seconds": 32.72,
+      "duration_seconds": 14.32,
       "reason": ""
     },
     {
       "company": "CIBC",
       "ats": "workday",
-      "status": "failed",
-      "job_count": 0,
-      "duration_seconds": 17.06,
-      "reason": "SourceFailure: HTTPError: HTTP Error 429: Too Many Requests"
+      "status": "succeeded",
+      "job_count": 98,
+      "duration_seconds": 34.87,
+      "reason": ""
     },
     {
       "company": "CITI",
       "ats": "workday",
       "status": "succeeded",
       "job_count": 155,
-      "duration_seconds": 55.93,
+      "duration_seconds": 60.12,
       "reason": ""
     },
     {
@@ -730,7 +730,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 4,
-      "duration_seconds": 0.24,
+      "duration_seconds": 0.34,
       "reason": ""
     },
     {
@@ -743,10 +743,10 @@
     {
       "company": "Clio",
       "ats": "workday",
-      "status": "failed",
-      "job_count": 0,
-      "duration_seconds": 7.79,
-      "reason": "SourceFailure: HTTPError: HTTP Error 429: Too Many Requests"
+      "status": "succeeded",
+      "job_count": 150,
+      "duration_seconds": 75.01,
+      "reason": ""
     },
     {
       "company": "Cloudlinux",
@@ -760,7 +760,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 31,
-      "duration_seconds": 0.24,
+      "duration_seconds": 0.31,
       "reason": ""
     },
     {
@@ -774,8 +774,8 @@
       "company": "Colliers",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 65,
-      "duration_seconds": 62.05,
+      "job_count": 64,
+      "duration_seconds": 28.25,
       "reason": ""
     },
     {
@@ -783,7 +783,7 @@
       "ats": "gem",
       "status": "succeeded",
       "job_count": 4,
-      "duration_seconds": 0.28,
+      "duration_seconds": 0.31,
       "reason": ""
     },
     {
@@ -804,8 +804,8 @@
       "company": "Cppib",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 28,
-      "duration_seconds": 3.85,
+      "job_count": 31,
+      "duration_seconds": 4.68,
       "reason": ""
     },
     {
@@ -813,7 +813,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 8,
-      "duration_seconds": 0.18,
+      "duration_seconds": 0.27,
       "reason": ""
     },
     {
@@ -821,7 +821,7 @@
       "ats": "lever",
       "status": "succeeded",
       "job_count": 454,
-      "duration_seconds": 4.87,
+      "duration_seconds": 8.53,
       "reason": ""
     },
     {
@@ -836,15 +836,15 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 27,
-      "duration_seconds": 0.42,
+      "duration_seconds": 0.69,
       "reason": ""
     },
     {
       "company": "Databricks",
       "ats": "greenhouse",
       "status": "succeeded",
-      "job_count": 882,
-      "duration_seconds": 1.65,
+      "job_count": 881,
+      "duration_seconds": 1.39,
       "reason": ""
     },
     {
@@ -866,7 +866,7 @@
       "ats": "personio",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 4.9,
+      "duration_seconds": 6.37,
       "reason": "SourceFailure: HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -880,8 +880,8 @@
       "company": "Deloitte",
       "ats": "j2w",
       "status": "succeeded",
-      "job_count": 447,
-      "duration_seconds": 29.96,
+      "job_count": 445,
+      "duration_seconds": 39.55,
       "reason": ""
     },
     {
@@ -917,7 +917,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 12,
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.72,
       "reason": ""
     },
     {
@@ -932,7 +932,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 151,
-      "duration_seconds": 64.96,
+      "duration_seconds": 56.86,
       "reason": ""
     },
     {
@@ -940,7 +940,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 31,
-      "duration_seconds": 0.21,
+      "duration_seconds": 0.29,
       "reason": ""
     },
     {
@@ -948,15 +948,15 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 43,
-      "duration_seconds": 0.24,
+      "duration_seconds": 0.46,
       "reason": ""
     },
     {
       "company": "Dropbox",
       "ats": "greenhouse",
       "status": "succeeded",
-      "job_count": 57,
-      "duration_seconds": 0.41,
+      "job_count": 59,
+      "duration_seconds": 0.46,
       "reason": ""
     },
     {
@@ -971,7 +971,7 @@
       "ats": "bamboohr",
       "status": "succeeded",
       "job_count": 2,
-      "duration_seconds": 0.59,
+      "duration_seconds": 0.67,
       "reason": ""
     },
     {
@@ -986,7 +986,7 @@
       "ats": "lever",
       "status": "succeeded",
       "job_count": 39,
-      "duration_seconds": 5.67,
+      "duration_seconds": 3.94,
       "reason": ""
     },
     {
@@ -1000,8 +1000,8 @@
       "company": "Enghouse Systems",
       "ats": "bamboohr",
       "status": "succeeded",
-      "job_count": 5,
-      "duration_seconds": 0.36,
+      "job_count": 4,
+      "duration_seconds": 0.45,
       "reason": ""
     },
     {
@@ -1009,15 +1009,15 @@
       "ats": "recruitee",
       "status": "succeeded",
       "job_count": 8,
-      "duration_seconds": 0.39,
+      "duration_seconds": 0.8,
       "reason": ""
     },
     {
       "company": "EQ Bank",
       "ats": "lever",
       "status": "succeeded",
-      "job_count": 67,
-      "duration_seconds": 1.09,
+      "job_count": 70,
+      "duration_seconds": 1.33,
       "reason": ""
     },
     {
@@ -1025,7 +1025,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 69,
-      "duration_seconds": 32.4,
+      "duration_seconds": 31.76,
       "reason": ""
     },
     {
@@ -1040,7 +1040,7 @@
       "ats": "bamboohr",
       "status": "succeeded",
       "job_count": 47,
-      "duration_seconds": 0.27,
+      "duration_seconds": 0.38,
       "reason": ""
     },
     {
@@ -1048,7 +1048,7 @@
       "ats": "ashby",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 5.05,
+      "duration_seconds": 5.12,
       "reason": "SourceFailure: HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -1063,7 +1063,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 12,
-      "duration_seconds": 0.24,
+      "duration_seconds": 0.31,
       "reason": ""
     },
     {
@@ -1071,15 +1071,15 @@
       "ats": "lever",
       "status": "succeeded",
       "job_count": 70,
-      "duration_seconds": 1.07,
+      "duration_seconds": 7.8,
       "reason": ""
     },
     {
       "company": "Faire",
       "ats": "greenhouse",
       "status": "succeeded",
-      "job_count": 74,
-      "duration_seconds": 0.33,
+      "job_count": 72,
+      "duration_seconds": 0.53,
       "reason": ""
     },
     {
@@ -1094,7 +1094,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 100,
-      "duration_seconds": 0.56,
+      "duration_seconds": 0.45,
       "reason": ""
     },
     {
@@ -1102,7 +1102,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 166,
-      "duration_seconds": 92.0,
+      "duration_seconds": 50.08,
       "reason": ""
     },
     {
@@ -1125,15 +1125,15 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 11,
-      "duration_seconds": 0.23,
+      "duration_seconds": 0.28,
       "reason": ""
     },
     {
       "company": "Float Financial",
       "ats": "ashby",
       "status": "succeeded",
-      "job_count": 18,
-      "duration_seconds": 0.17,
+      "job_count": 17,
+      "duration_seconds": 0.27,
       "reason": ""
     },
     {
@@ -1141,7 +1141,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 129,
-      "duration_seconds": 0.43,
+      "duration_seconds": 0.66,
       "reason": ""
     },
     {
@@ -1156,7 +1156,7 @@
       "ats": "gem",
       "status": "succeeded",
       "job_count": 2,
-      "duration_seconds": 0.33,
+      "duration_seconds": 0.37,
       "reason": ""
     },
     {
@@ -1164,7 +1164,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 5,
-      "duration_seconds": 3.88,
+      "duration_seconds": 1.82,
       "reason": ""
     },
     {
@@ -1172,7 +1172,7 @@
       "ats": "lever",
       "status": "succeeded",
       "job_count": 14,
-      "duration_seconds": 1.12,
+      "duration_seconds": 0.84,
       "reason": ""
     },
     {
@@ -1180,7 +1180,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 2,
-      "duration_seconds": 0.14,
+      "duration_seconds": 0.68,
       "reason": ""
     },
     {
@@ -1201,8 +1201,8 @@
       "company": "Gartner",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 105,
-      "duration_seconds": 39.11,
+      "job_count": 106,
+      "duration_seconds": 37.56,
       "reason": ""
     },
     {
@@ -1224,7 +1224,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 55,
-      "duration_seconds": 0.38,
+      "duration_seconds": 0.94,
       "reason": ""
     },
     {
@@ -1232,7 +1232,7 @@
       "ats": "smartrecruiters",
       "status": "succeeded",
       "job_count": 1,
-      "duration_seconds": 0.52,
+      "duration_seconds": 0.25,
       "reason": ""
     },
     {
@@ -1254,15 +1254,15 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 1,
-      "duration_seconds": 0.11,
+      "duration_seconds": 0.21,
       "reason": ""
     },
     {
       "company": "Grafanalabs",
       "ats": "greenhouse",
       "status": "succeeded",
-      "job_count": 133,
-      "duration_seconds": 0.52,
+      "job_count": 134,
+      "duration_seconds": 0.66,
       "reason": ""
     },
     {
@@ -1291,7 +1291,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 143,
-      "duration_seconds": 54.5,
+      "duration_seconds": 19.36,
       "reason": ""
     },
     {
@@ -1327,16 +1327,16 @@
       "company": "Homebase",
       "ats": "ashby",
       "status": "succeeded",
-      "job_count": 14,
-      "duration_seconds": 0.19,
+      "job_count": 13,
+      "duration_seconds": 0.31,
       "reason": ""
     },
     {
       "company": "HOOPP",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 30,
-      "duration_seconds": 2.41,
+      "job_count": 28,
+      "duration_seconds": 2.96,
       "reason": ""
     },
     {
@@ -1344,7 +1344,7 @@
       "ats": "smartrecruiters",
       "status": "succeeded",
       "job_count": 8,
-      "duration_seconds": 0.32,
+      "duration_seconds": 0.24,
       "reason": ""
     },
     {
@@ -1352,7 +1352,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 33,
-      "duration_seconds": 0.24,
+      "duration_seconds": 0.53,
       "reason": ""
     },
     {
@@ -1360,7 +1360,7 @@
       "ats": "recruitee",
       "status": "succeeded",
       "job_count": 184,
-      "duration_seconds": 1.19,
+      "duration_seconds": 1.4,
       "reason": ""
     },
     {
@@ -1368,7 +1368,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 9,
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.32,
       "reason": ""
     },
     {
@@ -1376,7 +1376,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 105,
-      "duration_seconds": 0.52,
+      "duration_seconds": 0.67,
       "reason": ""
     },
     {
@@ -1384,7 +1384,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 6,
-      "duration_seconds": 0.28,
+      "duration_seconds": 0.42,
       "reason": ""
     },
     {
@@ -1392,7 +1392,7 @@
       "ats": "ibm",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 5.79,
+      "duration_seconds": 6.96,
       "reason": "SourceFailure: HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -1400,7 +1400,7 @@
       "ats": "",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 0.59,
+      "duration_seconds": 0.55,
       "reason": "SourceFailure: no supported adapter for unknown HTML; no JobPosting JSON-LD found"
     },
     {
@@ -1408,7 +1408,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 92,
-      "duration_seconds": 0.35,
+      "duration_seconds": 0.58,
       "reason": ""
     },
     {
@@ -1416,7 +1416,7 @@
       "ats": "personio",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 5.05,
+      "duration_seconds": 5.1,
       "reason": "SourceFailure: HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -1430,8 +1430,8 @@
       "company": "Interpublic",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 90,
-      "duration_seconds": 28.34,
+      "job_count": 95,
+      "duration_seconds": 32.29,
       "reason": ""
     },
     {
@@ -1439,7 +1439,7 @@
       "ats": "bamboohr",
       "status": "succeeded",
       "job_count": 1,
-      "duration_seconds": 0.23,
+      "duration_seconds": 0.42,
       "reason": ""
     },
     {
@@ -1469,7 +1469,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 17,
-      "duration_seconds": 0.18,
+      "duration_seconds": 0.26,
       "reason": ""
     },
     {
@@ -1477,15 +1477,15 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 34,
-      "duration_seconds": 0.24,
+      "duration_seconds": 0.46,
       "reason": ""
     },
     {
       "company": "Jobgether",
       "ats": "lever",
       "status": "succeeded",
-      "job_count": 4820,
-      "duration_seconds": 12.62,
+      "job_count": 3954,
+      "duration_seconds": 7.62,
       "reason": ""
     },
     {
@@ -1493,7 +1493,7 @@
       "ats": "workday",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 10.97,
+      "duration_seconds": 11.15,
       "reason": "SourceFailure: HTTPError: HTTP Error 422: Unprocessable Entity"
     },
     {
@@ -1508,7 +1508,7 @@
       "ats": "icims",
       "status": "succeeded",
       "job_count": 95,
-      "duration_seconds": 0.82,
+      "duration_seconds": 1.29,
       "reason": ""
     },
     {
@@ -1516,7 +1516,7 @@
       "ats": "bamboohr",
       "status": "succeeded",
       "job_count": 0,
-      "duration_seconds": 0.33,
+      "duration_seconds": 0.77,
       "reason": ""
     },
     {
@@ -1524,7 +1524,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 16,
-      "duration_seconds": 0.2,
+      "duration_seconds": 0.49,
       "reason": ""
     },
     {
@@ -1532,7 +1532,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 7,
-      "duration_seconds": 0.16,
+      "duration_seconds": 0.22,
       "reason": ""
     },
     {
@@ -1546,8 +1546,8 @@
       "company": "Knix",
       "ats": "lever",
       "status": "succeeded",
-      "job_count": 11,
-      "duration_seconds": 0.98,
+      "job_count": 13,
+      "duration_seconds": 1.24,
       "reason": ""
     },
     {
@@ -1555,7 +1555,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 8,
-      "duration_seconds": 0.16,
+      "duration_seconds": 0.18,
       "reason": ""
     },
     {
@@ -1569,8 +1569,8 @@
       "company": "Later",
       "ats": "greenhouse",
       "status": "succeeded",
-      "job_count": 36,
-      "duration_seconds": 0.34,
+      "job_count": 35,
+      "duration_seconds": 0.62,
       "reason": ""
     },
     {
@@ -1592,7 +1592,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 10,
-      "duration_seconds": 0.26,
+      "duration_seconds": 0.45,
       "reason": ""
     },
     {
@@ -1600,7 +1600,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 9,
-      "duration_seconds": 0.18,
+      "duration_seconds": 0.23,
       "reason": ""
     },
     {
@@ -1608,7 +1608,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 10,
-      "duration_seconds": 0.18,
+      "duration_seconds": 0.4,
       "reason": ""
     },
     {
@@ -1616,7 +1616,7 @@
       "ats": "",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 5.74,
+      "duration_seconds": 5.46,
       "reason": "SourceFailure: HTTPError: HTTP Error 400: Bad Request"
     },
     {
@@ -1624,7 +1624,7 @@
       "ats": "radancy",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 65.16,
+      "duration_seconds": 66.11,
       "reason": "SourceFailure: TimeoutError: The read operation timed out"
     },
     {
@@ -1632,7 +1632,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 11,
-      "duration_seconds": 0.15,
+      "duration_seconds": 0.6,
       "reason": ""
     },
     {
@@ -1640,7 +1640,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 82,
-      "duration_seconds": 13.77,
+      "duration_seconds": 11.55,
       "reason": ""
     },
     {
@@ -1654,8 +1654,8 @@
       "company": "Mackenzie Investments",
       "ats": "icims",
       "status": "succeeded",
-      "job_count": 27,
-      "duration_seconds": 0.81,
+      "job_count": 28,
+      "duration_seconds": 0.8,
       "reason": ""
     },
     {
@@ -1663,7 +1663,7 @@
       "ats": "lever",
       "status": "succeeded",
       "job_count": 31,
-      "duration_seconds": 1.18,
+      "duration_seconds": 1.4,
       "reason": ""
     },
     {
@@ -1671,7 +1671,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 119,
-      "duration_seconds": 83.59,
+      "duration_seconds": 60.11,
       "reason": ""
     },
     {
@@ -1679,7 +1679,7 @@
       "ats": "ashby",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 4.99,
+      "duration_seconds": 5.05,
       "reason": "SourceFailure: HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -1694,23 +1694,23 @@
       "ats": "bamboohr",
       "status": "succeeded",
       "job_count": 2,
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.3,
       "reason": ""
     },
     {
       "company": "Mastercard",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 92,
-      "duration_seconds": 25.31,
+      "job_count": 88,
+      "duration_seconds": 26.4,
       "reason": ""
     },
     {
       "company": "Mckesson",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 126,
-      "duration_seconds": 73.83,
+      "job_count": 127,
+      "duration_seconds": 45.93,
       "reason": ""
     },
     {
@@ -1718,7 +1718,7 @@
       "ats": "smartrecruiters",
       "status": "succeeded",
       "job_count": 1,
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.28,
       "reason": ""
     },
     {
@@ -1726,7 +1726,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 115,
-      "duration_seconds": 51.44,
+      "duration_seconds": 38.22,
       "reason": ""
     },
     {
@@ -1734,14 +1734,14 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 40,
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.21,
       "reason": ""
     },
     {
       "company": "Mejuri",
       "ats": "greenhouse",
       "status": "succeeded",
-      "job_count": 178,
+      "job_count": 179,
       "duration_seconds": 0.62,
       "reason": ""
     },
@@ -1764,7 +1764,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 75,
-      "duration_seconds": 10.19,
+      "duration_seconds": 10.79,
       "reason": ""
     },
     {
@@ -1772,7 +1772,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 13,
-      "duration_seconds": 0.2,
+      "duration_seconds": 0.28,
       "reason": ""
     },
     {
@@ -1787,23 +1787,23 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 19,
-      "duration_seconds": 0.57,
+      "duration_seconds": 0.26,
       "reason": ""
     },
     {
       "company": "Mozilla",
       "ats": "greenhouse",
       "status": "succeeded",
-      "job_count": 159,
-      "duration_seconds": 0.79,
+      "job_count": 156,
+      "duration_seconds": 0.55,
       "reason": ""
     },
     {
       "company": "Mufgub",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 128,
-      "duration_seconds": 103.12,
+      "job_count": 127,
+      "duration_seconds": 78.44,
       "reason": ""
     },
     {
@@ -1811,7 +1811,7 @@
       "ats": "bamboohr",
       "status": "succeeded",
       "job_count": 6,
-      "duration_seconds": 0.52,
+      "duration_seconds": 0.66,
       "reason": ""
     },
     {
@@ -1819,15 +1819,15 @@
       "ats": "talentbrew",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 2.09,
+      "duration_seconds": 1.26,
       "reason": "SourceFailure: no supported adapter for talentbrew; no JobPosting JSON-LD found"
     },
     {
       "company": "Myview",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 70,
-      "duration_seconds": 12.97,
+      "job_count": 72,
+      "duration_seconds": 7.69,
       "reason": ""
     },
     {
@@ -1841,8 +1841,8 @@
       "company": "Nasdaq",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 168,
-      "duration_seconds": 38.79,
+      "job_count": 170,
+      "duration_seconds": 52.98,
       "reason": ""
     },
     {
@@ -1850,7 +1850,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 2,
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.23,
       "reason": ""
     },
     {
@@ -1858,7 +1858,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 57,
-      "duration_seconds": 0.55,
+      "duration_seconds": 2.63,
       "reason": ""
     },
     {
@@ -1866,7 +1866,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 30,
-      "duration_seconds": 0.37,
+      "duration_seconds": 0.36,
       "reason": ""
     },
     {
@@ -1881,7 +1881,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 2,
-      "duration_seconds": 0.19,
+      "duration_seconds": 0.18,
       "reason": ""
     },
     {
@@ -1889,7 +1889,7 @@
       "ats": "bamboohr",
       "status": "succeeded",
       "job_count": 7,
-      "duration_seconds": 0.38,
+      "duration_seconds": 0.36,
       "reason": ""
     },
     {
@@ -1911,7 +1911,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 8,
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.23,
       "reason": ""
     },
     {
@@ -1919,7 +1919,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 8,
-      "duration_seconds": 0.33,
+      "duration_seconds": 0.24,
       "reason": ""
     },
     {
@@ -1927,7 +1927,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 68,
-      "duration_seconds": 0.49,
+      "duration_seconds": 0.35,
       "reason": ""
     },
     {
@@ -1942,7 +1942,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 3,
-      "duration_seconds": 0.2,
+      "duration_seconds": 0.12,
       "reason": ""
     },
     {
@@ -1964,7 +1964,7 @@
       "ats": "",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 5.75,
+      "duration_seconds": 5.63,
       "reason": "SourceFailure: HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -1978,8 +1978,8 @@
       "company": "OpenAI",
       "ats": "ashby",
       "status": "succeeded",
-      "job_count": 865,
-      "duration_seconds": 1.85,
+      "job_count": 866,
+      "duration_seconds": 3.72,
       "reason": ""
     },
     {
@@ -2001,7 +2001,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 3,
-      "duration_seconds": 2.23,
+      "duration_seconds": 1.88,
       "reason": ""
     },
     {
@@ -2016,7 +2016,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 9,
-      "duration_seconds": 0.19,
+      "duration_seconds": 0.24,
       "reason": ""
     },
     {
@@ -2037,8 +2037,8 @@
       "company": "Pfizer",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 96,
-      "duration_seconds": 36.34,
+      "job_count": 97,
+      "duration_seconds": 32.27,
       "reason": ""
     },
     {
@@ -2046,7 +2046,7 @@
       "ats": "",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 5.62,
+      "duration_seconds": 5.66,
       "reason": "SourceFailure: HTTPError: HTTP Error 500: 500"
     },
     {
@@ -2054,7 +2054,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 45,
-      "duration_seconds": 0.22,
+      "duration_seconds": 0.39,
       "reason": ""
     },
     {
@@ -2069,7 +2069,7 @@
       "ats": "",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 0.55,
+      "duration_seconds": 0.7,
       "reason": "SourceFailure: no supported adapter for unknown HTML; no JobPosting JSON-LD found"
     },
     {
@@ -2084,7 +2084,7 @@
       "ats": "lever",
       "status": "succeeded",
       "job_count": 85,
-      "duration_seconds": 1.47,
+      "duration_seconds": 1.16,
       "reason": ""
     },
     {
@@ -2092,7 +2092,7 @@
       "ats": "lever",
       "status": "succeeded",
       "job_count": 47,
-      "duration_seconds": 1.06,
+      "duration_seconds": 0.91,
       "reason": ""
     },
     {
@@ -2100,7 +2100,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 30,
-      "duration_seconds": 12.37,
+      "duration_seconds": 6.99,
       "reason": ""
     },
     {
@@ -2108,7 +2108,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 5,
-      "duration_seconds": 0.17,
+      "duration_seconds": 0.16,
       "reason": ""
     },
     {
@@ -2116,7 +2116,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 26,
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.38,
       "reason": ""
     },
     {
@@ -2131,7 +2131,7 @@
       "ats": "jibe",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 1.42,
+      "duration_seconds": 2.84,
       "reason": "SourceFailure: no supported adapter for jibe; no JobPosting JSON-LD found"
     },
     {
@@ -2153,7 +2153,7 @@
       "ats": "",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 6.35,
+      "duration_seconds": 6.27,
       "reason": "SourceFailure: HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -2168,7 +2168,7 @@
       "ats": "",
       "status": "succeeded",
       "job_count": 1,
-      "duration_seconds": 0.51,
+      "duration_seconds": 0.5,
       "reason": ""
     },
     {
@@ -2176,15 +2176,15 @@
       "ats": "",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 0.4,
+      "duration_seconds": 0.42,
       "reason": "SourceFailure: no supported adapter for unknown HTML; no JobPosting JSON-LD found"
     },
     {
       "company": "RBC",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 86,
-      "duration_seconds": 50.33,
+      "job_count": 80,
+      "duration_seconds": 29.38,
       "reason": ""
     },
     {
@@ -2192,7 +2192,7 @@
       "ats": "ashby",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 5.15,
+      "duration_seconds": 5.03,
       "reason": "SourceFailure: HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -2207,7 +2207,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 4,
-      "duration_seconds": 0.15,
+      "duration_seconds": 0.13,
       "reason": ""
     },
     {
@@ -2215,7 +2215,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 15,
-      "duration_seconds": 0.16,
+      "duration_seconds": 0.25,
       "reason": ""
     },
     {
@@ -2237,7 +2237,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 3,
-      "duration_seconds": 0.13,
+      "duration_seconds": 0.09,
       "reason": ""
     },
     {
@@ -2245,7 +2245,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 25,
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.4,
       "reason": ""
     },
     {
@@ -2260,7 +2260,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 20,
-      "duration_seconds": 0.22,
+      "duration_seconds": 0.21,
       "reason": ""
     },
     {
@@ -2303,7 +2303,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 16,
-      "duration_seconds": 0.26,
+      "duration_seconds": 0.23,
       "reason": ""
     },
     {
@@ -2332,7 +2332,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 27,
-      "duration_seconds": 0.27,
+      "duration_seconds": 0.33,
       "reason": ""
     },
     {
@@ -2340,7 +2340,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 201,
-      "duration_seconds": 0.48,
+      "duration_seconds": 0.56,
       "reason": ""
     },
     {
@@ -2348,7 +2348,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 93,
-      "duration_seconds": 27.45,
+      "duration_seconds": 27.91,
       "reason": ""
     },
     {
@@ -2377,7 +2377,7 @@
       "ats": "lever",
       "status": "succeeded",
       "job_count": 0,
-      "duration_seconds": 0.72,
+      "duration_seconds": 1.32,
       "reason": ""
     },
     {
@@ -2406,7 +2406,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 84,
-      "duration_seconds": 60.4,
+      "duration_seconds": 42.39,
       "reason": ""
     },
     {
@@ -2421,7 +2421,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 31,
-      "duration_seconds": 17.4,
+      "duration_seconds": 9.85,
       "reason": ""
     },
     {
@@ -2429,7 +2429,7 @@
       "ats": "lever",
       "status": "succeeded",
       "job_count": 3,
-      "duration_seconds": 0.71,
+      "duration_seconds": 1.05,
       "reason": ""
     },
     {
@@ -2437,7 +2437,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 125,
-      "duration_seconds": 70.9,
+      "duration_seconds": 56.84,
       "reason": ""
     },
     {
@@ -2445,15 +2445,15 @@
       "ats": "smartrecruiters",
       "status": "succeeded",
       "job_count": 2,
-      "duration_seconds": 0.43,
+      "duration_seconds": 0.27,
       "reason": ""
     },
     {
       "company": "Teladoc Health Canada",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 56,
-      "duration_seconds": 6.22,
+      "job_count": 58,
+      "duration_seconds": 6.06,
       "reason": ""
     },
     {
@@ -2461,7 +2461,7 @@
       "ats": "lever",
       "status": "succeeded",
       "job_count": 53,
-      "duration_seconds": 1.15,
+      "duration_seconds": 1.27,
       "reason": ""
     },
     {
@@ -2469,15 +2469,15 @@
       "ats": "j2w",
       "status": "succeeded",
       "job_count": 107,
-      "duration_seconds": 11.9,
+      "duration_seconds": 13.27,
       "reason": ""
     },
     {
       "company": "TELUS Digital",
       "ats": "ashby",
       "status": "succeeded",
-      "job_count": 58,
-      "duration_seconds": 0.35,
+      "job_count": 56,
+      "duration_seconds": 0.86,
       "reason": ""
     },
     {
@@ -2492,7 +2492,7 @@
       "ats": "bamboohr",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 0.4,
+      "duration_seconds": 0.41,
       "reason": "SourceFailure: invalid JSON: Expecting value: line 1 column 1 (char 0)"
     },
     {
@@ -2507,7 +2507,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 59,
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.34,
       "reason": ""
     },
     {
@@ -2515,7 +2515,7 @@
       "ats": "workable",
       "status": "succeeded",
       "job_count": 232,
-      "duration_seconds": 0.83,
+      "duration_seconds": 1.4,
       "reason": ""
     },
     {
@@ -2530,7 +2530,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 91,
-      "duration_seconds": 11.7,
+      "duration_seconds": 12.3,
       "reason": ""
     },
     {
@@ -2538,7 +2538,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 82,
-      "duration_seconds": 0.32,
+      "duration_seconds": 1.07,
       "reason": ""
     },
     {
@@ -2546,7 +2546,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 14,
-      "duration_seconds": 0.16,
+      "duration_seconds": 0.72,
       "reason": ""
     },
     {
@@ -2561,15 +2561,15 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 52,
-      "duration_seconds": 9.14,
+      "duration_seconds": 8.75,
       "reason": ""
     },
     {
       "company": "Transunion",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 191,
-      "duration_seconds": 51.56,
+      "job_count": 187,
+      "duration_seconds": 47.69,
       "reason": ""
     },
     {
@@ -2584,15 +2584,15 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 1,
-      "duration_seconds": 0.14,
+      "duration_seconds": 0.15,
       "reason": ""
     },
     {
       "company": "Tulip Retail",
       "ats": "greenhouse",
       "status": "succeeded",
-      "job_count": 66,
-      "duration_seconds": 0.46,
+      "job_count": 65,
+      "duration_seconds": 0.43,
       "reason": ""
     },
     {
@@ -2621,7 +2621,7 @@
       "ats": "lever",
       "status": "succeeded",
       "job_count": 21,
-      "duration_seconds": 2.84,
+      "duration_seconds": 1.22,
       "reason": ""
     },
     {
@@ -2664,7 +2664,7 @@
       "ats": "bamboohr",
       "status": "succeeded",
       "job_count": 8,
-      "duration_seconds": 1.43,
+      "duration_seconds": 1.2,
       "reason": ""
     },
     {
@@ -2672,7 +2672,7 @@
       "ats": "lever",
       "status": "succeeded",
       "job_count": 12,
-      "duration_seconds": 22.77,
+      "duration_seconds": 3.3,
       "reason": ""
     },
     {
@@ -2680,7 +2680,7 @@
       "ats": "bamboohr",
       "status": "succeeded",
       "job_count": 1,
-      "duration_seconds": 0.23,
+      "duration_seconds": 0.33,
       "reason": ""
     },
     {
@@ -2688,7 +2688,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 158,
-      "duration_seconds": 56.31,
+      "duration_seconds": 48.22,
       "reason": ""
     },
     {
@@ -2696,15 +2696,15 @@
       "ats": "lever",
       "status": "succeeded",
       "job_count": 17,
-      "duration_seconds": 1.09,
+      "duration_seconds": 0.69,
       "reason": ""
     },
     {
       "company": "Waymo",
       "ats": "greenhouse",
       "status": "succeeded",
-      "job_count": 353,
-      "duration_seconds": 0.6,
+      "job_count": 349,
+      "duration_seconds": 0.63,
       "reason": ""
     },
     {
@@ -2719,7 +2719,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 32,
-      "duration_seconds": 0.2,
+      "duration_seconds": 0.23,
       "reason": ""
     },
     {
@@ -2740,8 +2740,8 @@
       "company": "Workday",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 94,
-      "duration_seconds": 47.36,
+      "job_count": 96,
+      "duration_seconds": 46.58,
       "reason": ""
     },
     {
@@ -2749,7 +2749,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 11,
-      "duration_seconds": 0.22,
+      "duration_seconds": 0.32,
       "reason": ""
     },
     {
@@ -2757,7 +2757,7 @@
       "ats": "bamboohr",
       "status": "succeeded",
       "job_count": 4,
-      "duration_seconds": 0.76,
+      "duration_seconds": 0.36,
       "reason": ""
     },
     {
@@ -2765,7 +2765,7 @@
       "ats": "greenhouse",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 6.02,
+      "duration_seconds": 5.02,
       "reason": "SourceFailure: HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -2773,7 +2773,7 @@
       "ats": "lever",
       "status": "succeeded",
       "job_count": 187,
-      "duration_seconds": 10.7,
+      "duration_seconds": 2.02,
       "reason": ""
     },
     {
@@ -2781,7 +2781,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 25,
-      "duration_seconds": 1.32,
+      "duration_seconds": 0.25,
       "reason": ""
     },
     {
@@ -2789,15 +2789,15 @@
       "ats": "gem",
       "status": "succeeded",
       "job_count": 11,
-      "duration_seconds": 0.41,
+      "duration_seconds": 0.36,
       "reason": ""
     },
     {
       "company": "S&P Global",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 123,
-      "duration_seconds": 48.47,
+      "job_count": 122,
+      "duration_seconds": 55.35,
       "reason": ""
     },
     {
@@ -2805,7 +2805,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 9,
-      "duration_seconds": 0.35,
+      "duration_seconds": 0.19,
       "reason": ""
     },
     {
@@ -2813,7 +2813,7 @@
       "ats": "freshteam",
       "status": "succeeded",
       "job_count": 5,
-      "duration_seconds": 0.33,
+      "duration_seconds": 0.26,
       "reason": ""
     },
     {
@@ -2821,7 +2821,7 @@
       "ats": "jazzhr",
       "status": "succeeded",
       "job_count": 15,
-      "duration_seconds": 0.74,
+      "duration_seconds": 1.12,
       "reason": ""
     },
     {
@@ -2829,7 +2829,7 @@
       "ats": "opencats",
       "status": "succeeded",
       "job_count": 0,
-      "duration_seconds": 0.36,
+      "duration_seconds": 0.56,
       "reason": ""
     },
     {
@@ -2837,7 +2837,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 17,
-      "duration_seconds": 0.41,
+      "duration_seconds": 0.52,
       "reason": ""
     },
     {
@@ -2845,7 +2845,7 @@
       "ats": "rippling",
       "status": "succeeded",
       "job_count": 12,
-      "duration_seconds": 8.36,
+      "duration_seconds": 7.21,
       "reason": ""
     },
     {
@@ -2853,7 +2853,7 @@
       "ats": "workday",
       "status": "failed",
       "job_count": 0,
-      "duration_seconds": 11.58,
+      "duration_seconds": 11.44,
       "reason": "SourceFailure: HTTPError: HTTP Error 403: Forbidden"
     },
     {
@@ -2861,7 +2861,7 @@
       "ats": "ultipro",
       "status": "succeeded",
       "job_count": 25,
-      "duration_seconds": 5.5,
+      "duration_seconds": 5.14,
       "reason": ""
     },
     {
@@ -2869,7 +2869,7 @@
       "ats": "ultipro",
       "status": "succeeded",
       "job_count": 82,
-      "duration_seconds": 3.34,
+      "duration_seconds": 3.21,
       "reason": ""
     },
     {
@@ -2877,7 +2877,7 @@
       "ats": "ultipro",
       "status": "succeeded",
       "job_count": 4,
-      "duration_seconds": 3.48,
+      "duration_seconds": 3.61,
       "reason": ""
     },
     {
@@ -2885,7 +2885,7 @@
       "ats": "ultipro",
       "status": "succeeded",
       "job_count": 62,
-      "duration_seconds": 16.44,
+      "duration_seconds": 31.26,
       "reason": ""
     },
     {
@@ -2893,7 +2893,7 @@
       "ats": "epam",
       "status": "succeeded",
       "job_count": 50,
-      "duration_seconds": 0.69,
+      "duration_seconds": 0.61,
       "reason": ""
     },
     {
@@ -2901,23 +2901,23 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 16,
-      "duration_seconds": 0.3,
+      "duration_seconds": 0.27,
       "reason": ""
     },
     {
       "company": "Veeva Systems",
       "ats": "lever",
       "status": "succeeded",
-      "job_count": 881,
-      "duration_seconds": 2.12,
+      "job_count": 884,
+      "duration_seconds": 6.08,
       "reason": ""
     },
     {
       "company": "PwC Canada",
       "ats": "phenom",
       "status": "succeeded",
-      "job_count": 177,
-      "duration_seconds": 1.75,
+      "job_count": 184,
+      "duration_seconds": 1.6,
       "reason": ""
     },
     {
@@ -2925,15 +2925,15 @@
       "ats": "teamtailor",
       "status": "succeeded",
       "job_count": 5,
-      "duration_seconds": 0.38,
+      "duration_seconds": 0.28,
       "reason": ""
     },
     {
       "company": "Intercept",
       "ats": "bamboohr",
       "status": "succeeded",
-      "job_count": 8,
-      "duration_seconds": 0.78,
+      "job_count": 9,
+      "duration_seconds": 0.66,
       "reason": ""
     },
     {
@@ -2941,15 +2941,15 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 13,
-      "duration_seconds": 0.31,
+      "duration_seconds": 0.2,
       "reason": ""
     },
     {
       "company": "NAC Constructors (North America Construction)",
       "ats": "lever",
       "status": "succeeded",
-      "job_count": 11,
-      "duration_seconds": 0.94,
+      "job_count": 10,
+      "duration_seconds": 6.14,
       "reason": ""
     },
     {
@@ -2957,15 +2957,15 @@
       "ats": "bamboohr",
       "status": "succeeded",
       "job_count": 6,
-      "duration_seconds": 1.25,
+      "duration_seconds": 1.22,
       "reason": ""
     },
     {
       "company": "Rockwell Automation",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 24,
-      "duration_seconds": 10.07,
+      "job_count": 23,
+      "duration_seconds": 9.28,
       "reason": ""
     },
     {
@@ -2973,7 +2973,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 108,
-      "duration_seconds": 0.42,
+      "duration_seconds": 0.84,
       "reason": ""
     },
     {
@@ -2981,7 +2981,7 @@
       "ats": "xnorth",
       "status": "succeeded",
       "job_count": 12,
-      "duration_seconds": 5.73,
+      "duration_seconds": 4.97,
       "reason": ""
     },
     {
@@ -2989,7 +2989,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 14,
-      "duration_seconds": 0.38,
+      "duration_seconds": 0.22,
       "reason": ""
     },
     {
@@ -2997,23 +2997,23 @@
       "ats": "zoho",
       "status": "succeeded",
       "job_count": 26,
-      "duration_seconds": 1.81,
+      "duration_seconds": 1.84,
       "reason": ""
     },
     {
       "company": "Thomson Reuters",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 17,
-      "duration_seconds": 20.08,
+      "job_count": 16,
+      "duration_seconds": 15.88,
       "reason": ""
     },
     {
       "company": "Thomson Reuters",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 94,
-      "duration_seconds": 95.39,
+      "job_count": 95,
+      "duration_seconds": 67.77,
       "reason": ""
     },
     {
@@ -3021,23 +3021,23 @@
       "ats": "dayforce",
       "status": "succeeded",
       "job_count": 141,
-      "duration_seconds": 3.49,
+      "duration_seconds": 3.13,
       "reason": ""
     },
     {
       "company": "Superior Plus",
       "ats": "dayforce",
       "status": "succeeded",
-      "job_count": 58,
-      "duration_seconds": 1.39,
+      "job_count": 59,
+      "duration_seconds": 1.11,
       "reason": ""
     },
     {
       "company": "Coinbase",
       "ats": "greenhouse",
       "status": "succeeded",
-      "job_count": 260,
-      "duration_seconds": 0.97,
+      "job_count": 258,
+      "duration_seconds": 0.93,
       "reason": ""
     },
     {
@@ -3045,7 +3045,7 @@
       "ats": "rippling",
       "status": "succeeded",
       "job_count": 26,
-      "duration_seconds": 18.36,
+      "duration_seconds": 16.15,
       "reason": ""
     },
     {
@@ -3053,15 +3053,15 @@
       "ats": "pinpoint",
       "status": "succeeded",
       "job_count": 4,
-      "duration_seconds": 0.83,
+      "duration_seconds": 0.77,
       "reason": ""
     },
     {
       "company": "Viral Nation",
       "ats": "greenhouse",
       "status": "succeeded",
-      "job_count": 67,
-      "duration_seconds": 0.92,
+      "job_count": 68,
+      "duration_seconds": 0.54,
       "reason": ""
     },
     {
@@ -3069,7 +3069,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 30,
-      "duration_seconds": 0.58,
+      "duration_seconds": 0.44,
       "reason": ""
     },
     {
@@ -3077,15 +3077,15 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 2,
-      "duration_seconds": 0.21,
+      "duration_seconds": 0.16,
       "reason": ""
     },
     {
       "company": "Medline",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 90,
-      "duration_seconds": 21.17,
+      "job_count": 94,
+      "duration_seconds": 20.02,
       "reason": ""
     },
     {
@@ -3093,7 +3093,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 40,
-      "duration_seconds": 6.32,
+      "duration_seconds": 5.18,
       "reason": ""
     },
     {
@@ -3101,7 +3101,7 @@
       "ats": "greenhouse",
       "status": "succeeded",
       "job_count": 67,
-      "duration_seconds": 0.59,
+      "duration_seconds": 0.76,
       "reason": ""
     },
     {
@@ -3109,7 +3109,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 87,
-      "duration_seconds": 21.26,
+      "duration_seconds": 17.62,
       "reason": ""
     },
     {
@@ -3117,7 +3117,7 @@
       "ats": "workday",
       "status": "succeeded",
       "job_count": 144,
-      "duration_seconds": 24.89,
+      "duration_seconds": 22.35,
       "reason": ""
     },
     {
@@ -3133,15 +3133,15 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 24,
-      "duration_seconds": 0.22,
+      "duration_seconds": 0.34,
       "reason": ""
     },
     {
       "company": "Interac",
       "ats": "workday",
       "status": "succeeded",
-      "job_count": 48,
-      "duration_seconds": 5.47,
+      "job_count": 51,
+      "duration_seconds": 6.01,
       "reason": ""
     },
     {
@@ -3149,7 +3149,7 @@
       "ats": "ashby",
       "status": "succeeded",
       "job_count": 6,
-      "duration_seconds": 0.32,
+      "duration_seconds": 0.2,
       "reason": ""
     },
     {
@@ -3157,23 +3157,23 @@
       "ats": "aggregator",
       "status": "succeeded",
       "job_count": 70,
-      "duration_seconds": 1.87,
+      "duration_seconds": 2.24,
       "reason": ""
     },
     {
       "company": "builtin_toronto",
       "ats": "aggregator",
       "status": "succeeded",
-      "job_count": 815,
-      "duration_seconds": 34.73,
+      "job_count": 822,
+      "duration_seconds": 37.78,
       "reason": ""
     },
     {
       "company": "summit_search",
       "ats": "aggregator",
       "status": "succeeded",
-      "job_count": 112,
-      "duration_seconds": 1.92,
+      "job_count": 116,
+      "duration_seconds": 1.74,
       "reason": ""
     }
   ]
