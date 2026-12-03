@@ -445,3 +445,35 @@ def test_clearcompany_reads_site_id_from_page(monkeypatch):
     monkeypatch.setattr(portals, "http_json", lambda url, payload=None: seen.append(url) or {"results": [], "totalCount": 0})
     portals.fetch_clearcompany({**_entry("clearcompany"), "slug": "", "careers_url": "https://apply.clearcompany.com/org"})
     assert "/v1/537c5217-e515-0733-e43e-67091a4401b0?" in seen[0]
+
+
+def test_lighthouse_applicant_place_fills_blank_remote_location():
+    import portal_scraper as P
+    assert P._lighthouse_applicant_place({"applicantLocationRequirements": {"@type": "State", "name": "ON"}}) == "Remote, ON, Canada"
+    assert P._lighthouse_applicant_place({"applicantLocationRequirements": {"@type": "State", "name": "FL"}}) == "Remote, FL, United States"
+    assert P._lighthouse_applicant_place({"applicantLocationRequirements": [{"@type": "Country", "name": "Canada"}]}) == "Remote, Canada"
+    assert P._lighthouse_applicant_place({}) == ""
+
+
+def test_lighthouse_uses_applicant_place_only_when_location_blank(monkeypatch):
+    import portal_scraper as P
+    board = '<a href="/acme/11111111-1111-1111-1111-111111111111/aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa">x</a>' \
+            '<a href="/acme/11111111-1111-1111-1111-111111111111/bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb">y</a>'
+    remote = {"@type": "JobPosting", "title": "Director, Finance", "jobLocationType": "TELECOMMUTE",
+              "applicantLocationRequirements": {"@type": "State", "name": "ON"}, "description": "<p>d</p>"}
+    onsite = {"@type": "JobPosting", "title": "Controller", "description": "<p>d</p>",
+              "jobLocation": {"@type": "Place", "address": {"addressLocality": "Toronto", "addressRegion": "ON", "addressCountry": "CA"}},
+              "applicantLocationRequirements": {"@type": "State", "name": "FL"}}
+    pages = {"aaaa": remote, "bbbb": onsite}
+
+    def fake_text(url, *a, **k):
+        for key, node in pages.items():
+            if key in url:
+                return '<script type="application/ld+json">' + json.dumps(node) + '</script>'
+        return board
+
+    monkeypatch.setattr(P, "http_text", fake_text)
+    jobs = P.fetch_lighthouse({"company": "Acme", "ats": "lighthouse",
+                               "careers_url": "https://jobs.lighthousehiring.ai/acme/11111111-1111-1111-1111-111111111111"})
+    assert [j["location"] for j in jobs] == ["Remote, ON, Canada", "Toronto, ON, CA"]
+    assert jobs[0]["is_remote"] is True

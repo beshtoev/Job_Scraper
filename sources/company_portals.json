@@ -54,8 +54,8 @@
     "awstrack.me"
   ],
   "counts": {
-    "companies": 414,
-    "pollable": 285,
+    "companies": 415,
+    "pollable": 286,
     "unresolved": 129
   },
   "companies": [
@@ -5479,6 +5479,19 @@
       "slug": "537c5217-e515-0733-e43e-67091a4401b0",
       "careers_url": "https://apply.clearcompany.com/sfcc?source=JB-1014",
       "source": "murat 2026-12-02",
+      "include": [],
+      "exclude": [],
+      "searches": [],
+      "enabled": true,
+      "resolution_status": "resolved"
+    },
+    {
+      "company": "Aquila",
+      "archetype": "D",
+      "ats": "lighthouse",
+      "slug": "aquila",
+      "careers_url": "https://jobs.lighthousehiring.ai/aquila/2f05e71a-7b74-4a34-931e-675296556ded",
+      "source": "murat 2026-12-03",
       "include": [],
       "exclude": [],
       "searches": [],
