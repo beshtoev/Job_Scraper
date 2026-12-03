@@ -1,25 +1,18 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-03 04:45 UTC*
+*Last updated: 2026-12-03 05:25 UTC*
 
-**5 new role(s)** since last run · 5 total in last 1h
+**3 new role(s)** since last run · 7 total in last 1h
 
-### [Director, Enterprise Architecture Governance](https://www.linkedin.com/jobs/view/4497884588/) — RBC
+### [Vice President Consulting Services - Retail](https://www.linkedin.com/jobs/view/4497897719/) — CGI
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-03
 
-### [Director of Agency](https://www.linkedin.com/jobs/view/4497885565/) — Trader Interactive
-- 📍 **Location:** Canada
+### [Category Director, National OTC & Hard Discount Wellness & Feminine Hygiene (12-Month Contract)](https://www.linkedin.com/jobs/view/4497895720/) — Loblaw Companies Limited
+- 📍 **Location:** Brampton, Ontario, Canada
+- 💰 **Salary:** $120,000.00 - $154,000.00
 - 🕒 **Posted:** 2026-12-03
 
-### [Associate Director - SAP Architect (Manufacturing)](https://www.linkedin.com/jobs/view/4497107302/) — Nagarro
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [VP Sales & Marketing](https://www.linkedin.com/jobs/view/4497897054/) — Jonas Software
-- 📍 **Location:** Markham, Ontario, Canada
-- 💰 **Salary:** $110,000 to $130,000
-- 🕒 **Posted:** 2026-12-03
-
-### [Associate/Associate Director, Mid-Market Leverage Finance- EN](https://www.linkedin.com/jobs/view/4497898069/) — RBC
-- 📍 **Location:** Montreal, Quebec, Canada
+### [Executive Director](https://www.linkedin.com/jobs/view/4497887952/) — First United Church Community Ministry Society
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 💰 **Salary:** $142,372 - $150,018
 - 🕒 **Posted:** 2026-12-03
