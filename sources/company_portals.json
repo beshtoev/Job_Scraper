@@ -54,8 +54,8 @@
     "awstrack.me"
   ],
   "counts": {
-    "companies": 413,
-    "pollable": 284,
+    "companies": 414,
+    "pollable": 285,
     "unresolved": 129
   },
   "companies": [
@@ -5465,6 +5465,19 @@
       "ats": "greenhouse",
       "slug": "nicolawealth",
       "careers_url": "https://nicolawealth.com/jobs",
+      "source": "murat 2026-12-02",
+      "include": [],
+      "exclude": [],
+      "searches": [],
+      "enabled": true,
+      "resolution_status": "resolved"
+    },
+    {
+      "company": "Stellantis Financial Services Canada",
+      "archetype": "D",
+      "ats": "clearcompany",
+      "slug": "537c5217-e515-0733-e43e-67091a4401b0",
+      "careers_url": "https://apply.clearcompany.com/sfcc?source=JB-1014",
       "source": "murat 2026-12-02",
       "include": [],
       "exclude": [],

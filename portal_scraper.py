@@ -1287,6 +1287,53 @@ def fetch_phenom(entry: dict) -> list[dict]:
     return out
 
 
+CLEARCOMPANY_PAGE_SIZE = 50
+CLEARCOMPANY_MAX_PAGES = 20  # 1,000 jobs; ClearCompany boards are small
+
+
+def fetch_clearcompany(entry: dict) -> list[dict]:
+    """ClearCompany career sites (apply.clearcompany.com/<org>).
+
+    The hosted page loads career-site.js with a data-site-id; that script reads
+    https://careers-api.clearcompany.com/v1/<site id>?pageIndex=&pageSize=&source=,
+    which returns results with positionTitle, location, applyLink and the full
+    description. slug holds the site id; when blank it is read from careers_url.
+    Added 2026-12-02 for Stellantis Financial Services Canada.
+    """
+    site = (entry.get("slug") or "").strip()
+    url = entry.get("careers_url", "")
+    if not site:
+        m = re.search(r'data-site-id="([0-9a-f-]{20,})"', http_text(url), re.I)
+        if not m:
+            raise SourceFailure("no data-site-id on the ClearCompany career page")
+        site = m.group(1)
+    source = urllib.parse.parse_qs(urllib.parse.urlsplit(url).query).get("source", [""])[0]
+    out, seen = [], set()
+    for page in range(CLEARCOMPANY_MAX_PAGES):
+        query = {"pageIndex": page, "pageSize": CLEARCOMPANY_PAGE_SIZE}
+        if source:
+            query["source"] = source
+        data = http_json(f"https://careers-api.clearcompany.com/v1/{site}?" + urllib.parse.urlencode(query))
+        rows = data.get("results") if isinstance(data, dict) else None
+        if not isinstance(rows, list):
+            raise SourceFailure("missing results array")
+        for item in rows:
+            job_id = str(item.get("id") or "")
+            if not job_id or job_id in seen:
+                continue
+            seen.add(job_id)
+            loc = str(item.get("location") or "")
+            out.append(posting(entry, title=item.get("positionTitle"), url=item.get("applyLink") or url,
+                               location=loc, req_id=job_id,
+                               description=strip_html(item.get("description") or ""),
+                               remote=True if "remote" in loc.lower() else None,
+                               department=item.get("departmentName", "")))
+        total = data.get("totalCount")
+        if not rows or (isinstance(total, int) and len(seen) >= total):
+            break
+    return out
+
+
 TEAMTAILOR_MAX_PAGES = 20
 
 
@@ -1468,6 +1515,7 @@ FETCHERS = {
     "zoho": fetch_zoho,
     "dayforce": fetch_dayforce,
     "pinpoint": fetch_pinpoint,
+    "clearcompany": fetch_clearcompany,
     "j2w": fetch_successfactors,
 }
 
