@@ -1,48 +1,69 @@
 # Company Portals — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-03 06:08 UTC*
+*Last updated: 2026-12-03 10:04 UTC*
 
-**12 new role(s)** since last run · 1340 total in current portal openings
+**15 new role(s)** since last run · 1347 total in current portal openings
 
-### [Director of Project Controls](https://bird.wd3.myworkdayjobs.com/en-US/BirdConstructionCareers/job/Mississauga-ON/Director-of-Project-Controls_JR-9972) — Bird Construction
-- 📍 **Location:** Mississauga, ON
-- 🕒 **Posted:** 2026-12-02
+### [VP Sales & Marketing](https://jobs.lever.co/jobgether/645e4021-7609-41c9-9519-ddd76ca3dd1b) — Jobgether
+- 📍 **Location:** Canada
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-03
 
-### [Executive Director, Global Regulatory Change Management and Program Delivery](https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Executive-Director--Global-Regulatory-Change-Management-and-Program-Delivery_2624538) — CIBC
-- 📍 **Location:** Toronto, ON
-- 🕒 **Posted:** 2026-11-26
+### [VP, Head of Medical and Scientific Strategy](https://jobs.lever.co/jobgether/96552053-d443-4a18-a3ca-07958df00250) — Jobgether
+- 📍 **Location:** Canada
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-03
 
-### [Sr. Director, Application Engineering](https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Sr-Director--Block-Chain-Application-Engineering_2617096) — CIBC
-- 📍 **Location:** Toronto, ON
-- 🕒 **Posted:** 2026-11-23
+### [Senior Leader (Managing Director or Partner), Technology, Data and AI Advisory – Energy & Infrastructure (Power, Utilities & Renewables)](https://ats.rippling.com/leoberwick/jobs/d6f200c3-47bc-47bc-bb30-3ccb8f983e38) — Leo Berwick
+- 📍 **Location:** Remote (Canada)
+- **Work mode:** Remote in-state eligible
+- 🕒 **Posted:** 2026-10-06
 
-### [Director, Growth Marketing](https://nicolawealth.com/jobs?8784655002&gh_jid=8784655002) — Nicola Wealth
-- 📍 **Location:** Toronto, ON and Vancouver, BC
-- 🕒 **Posted:** 2026-09-15
+### [Regional Sales Director - Government Solutions](https://jobs.workable.com/view/7gPD4hFJNLPgvMfyNeredc/remote-regional-sales-director---government-solutions-in-toronto-at-archistar) — Archistar
+- 📍 **Location:** Toronto, Ontario, Canada
+- **Work mode:** Remote in-state eligible
+- 🕒 **Posted:** 2026-09-03
 
-### [Director, Total Rewards](https://nicolawealth.com/jobs?8960583002&gh_jid=8960583002) — Nicola Wealth
-- 📍 **Location:** Vancouver, BC or Toronto, ON
-- 🕒 **Posted:** 2026-11-24
+### [BDR Director, North America](https://jobs.workable.com/view/mJYJRjLwYEvjRXNa4aCBbJ/hybrid-bdr-director%2C-north-america-in-calgary-at-sidetrade) — Sidetrade
+- 📍 **Location:** Calgary, Alberta, Canada
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-09-03
 
-### [Vice President, Enterprise Applications](https://nicolawealth.com/jobs?8960563002&gh_jid=8960563002) — Nicola Wealth
-- 📍 **Location:** Vancouver, BC or Toronto, ON
-- 🕒 **Posted:** 2026-11-30
-
-### [Director, Risk Management - Canada](https://sfsu.clearcompany.com/careers/jobs/fbbeae08-7070-93f4-0d00-ec6c5f8fc3f3/apply?source=JB-1014) — Stellantis Financial Services Canada
-- 📍 **Location:** Toronto Ontario
-
-### [Director, Servicing Operations and Shared Services - Canada](https://sfsu.clearcompany.com/careers/jobs/4c488c3d-efbc-e608-aa23-68340ef85f37/apply?source=JB-1014) — Stellantis Financial Services Canada
-- 📍 **Location:** Toronto Ontario
-
-### [Chief Financial Officer - Canada](https://sfsu.clearcompany.com/careers/jobs/e40dc998-e373-e471-e163-f0df5df8f812/apply?source=JB-1014) — Stellantis Financial Services Canada
-- 📍 **Location:** Toronto Ontario
-
-### [Director, Sales and Marketing - Canada](https://sfsu.clearcompany.com/careers/jobs/b4dc9948-e74b-c7b7-ac2c-d8fb7888ac84/apply?source=JB-1014) — Stellantis Financial Services Canada
-- 📍 **Location:** Toronto Ontario
-
-### [Art Director](https://builtintoronto.com/job/art-director/12761424) — Tank Worldwide
+### [Director of Project Controls](https://builtintoronto.com/job/director-project-controls/12767625) — Bird Construction
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-03
 
-### [Vice President, Client Relationship Management - Global Corporate & Specialty](https://builtintoronto.com/job/vice-president-client-relationship-management-global-corporate-specialty/12763823) — Aviva plc
+### [Director, Commercial Finance](https://builtintoronto.com/job/director-commercial-finance/12767119) — VetStrategy
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-03
+
+### [Director, Office North America Workplace Services](https://builtintoronto.com/job/director-office-north-america-workplace-services/12056705) — BMO
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-03
+
+### [Director, National Accounts](https://builtintoronto.com/job/director-national-accounts/12765022) — BMO
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-03
+
+### [Director, Client Leadership](https://builtintoronto.com/job/director-client-leadership/12764414) — Dentsu Creative
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-03
+
+### [Sr Director/Director, Strategy & Delivery (Oncology)](https://builtintoronto.com/job/sr-director-director-strategy-delivery-oncology/12767381) — Syneos Health
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-03
+
+### [Director of Legal Operations](https://builtintoronto.com/job/director-legal-operations/12275853) — Foundant Technologies
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-03
+
+### [VP, Partner Ecosystem](https://builtintoronto.com/job/vp-partner-ecosystem/12764206) — Instructure
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-03
+
+### [Head of People](https://builtintoronto.com/job/head-people/12764000) — Felix (felixforyou.ca)
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-03
+
+### [Head of Product Design](https://builtintoronto.com/job/head-product-design/12766345) — Blue J
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-03
