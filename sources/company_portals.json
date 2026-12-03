@@ -54,8 +54,8 @@
     "awstrack.me"
   ],
   "counts": {
-    "companies": 415,
-    "pollable": 286,
+    "companies": 416,
+    "pollable": 287,
     "unresolved": 129
   },
   "companies": [
@@ -5491,6 +5491,19 @@
       "ats": "lighthouse",
       "slug": "aquila",
       "careers_url": "https://jobs.lighthousehiring.ai/aquila/2f05e71a-7b74-4a34-931e-675296556ded",
+      "source": "murat 2026-12-03",
+      "include": [],
+      "exclude": [],
+      "searches": [],
+      "enabled": true,
+      "resolution_status": "resolved"
+    },
+    {
+      "company": "Conquest Planning",
+      "archetype": "D",
+      "ats": "bamboohr",
+      "slug": "conquestplanning",
+      "careers_url": "https://conquestplanning.bamboohr.com/careers",
       "source": "murat 2026-12-03",
       "include": [],
       "exclude": [],
