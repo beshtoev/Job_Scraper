@@ -763,6 +763,32 @@ def _jsonld_postings(entry: dict, body: str, fallback_url: str) -> list[dict]:
     return out
 
 
+_CA_PROVINCE_CODES = {"AB", "BC", "MB", "NB", "NL", "NS", "NT", "NU", "ON", "PE", "QC", "SK", "YT"}
+
+
+def _lighthouse_applicant_place(node: dict) -> str:
+    """Remote Lighthouse postings carry no jobLocation, only applicantLocationRequirements
+    ({"@type": "State", "name": "ON"}). Turn that into "Remote, ON, Canada" or
+    "Remote, FL, United States" so the location filter can judge it (a blank label is dropped)."""
+    reqs = node.get("applicantLocationRequirements") or []
+    out = []
+    for req in reqs if isinstance(reqs, list) else [reqs]:
+        name = str(req.get("name") or "").strip() if isinstance(req, dict) else ""
+        if not name:
+            continue
+        if str(req.get("@type", "")) == "Country":
+            place = f"Remote, {name}"
+        elif name.upper() in _CA_PROVINCE_CODES:
+            place = f"Remote, {name.upper()}, Canada"
+        elif re.fullmatch(r"[A-Za-z]{2}", name):
+            place = f"Remote, {name.upper()}, United States"
+        else:
+            place = f"Remote, {name}"
+        if place not in out:
+            out.append(place)
+    return "; ".join(out)
+
+
 def fetch_lighthouse(entry: dict) -> list[dict]:
     """Lighthouse Hiring boards (jobs.lighthousehiring.ai/<company slug>/<company uuid>).
     The board page is server-rendered with one <a href="/<slug>/<company uuid>/<posting uuid>"> per
@@ -781,9 +807,13 @@ def fetch_lighthouse(entry: dict) -> list[dict]:
         jobs = _jsonld_postings(entry, body, url)
         for raw in re.findall(r'(?is)<script[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', body):
             try:
-                pay = (json.loads(html.unescape(raw)).get("baseSalary") or {})
+                node = json.loads(html.unescape(raw))
+                pay = (node.get("baseSalary") or {})
             except (json.JSONDecodeError, AttributeError):
                 continue
+            where = _lighthouse_applicant_place(node)
+            if jobs and where and not jobs[0]["location"]:
+                jobs[0]["location"] = where
             val = pay.get("value") or {} if isinstance(pay, dict) else {}
             if jobs and isinstance(val, dict) and val.get("minValue") and str(val.get("unitText", "")).upper() == "YEAR":
                 hi = val.get("maxValue") or val["minValue"]
