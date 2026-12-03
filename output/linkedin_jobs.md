@@ -1,20 +1,42 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-03 08:30 UTC*
+*Last updated: 2026-12-03 09:36 UTC*
 
-**4 new role(s)** since last run · 8 total in last 1h
+**9 new role(s)** since last run · 10 total in last 1h
 
-### [VP, Head of Medical and Scientific Strategy](https://www.linkedin.com/jobs/view/4497130211/) — Jobgether
-- 📍 **Location:** Canada
+### [Director of Analytics Engineering](https://www.linkedin.com/jobs/view/4471976811/) — Scribd, Inc.
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-03
 
-### [Head of Business Development, AI Search (AEO and GEO) (Remote, Guelph)](https://www.linkedin.com/jobs/view/4498112538/) — Blacksmith Agency
-- 📍 **Location:** Canada
+### [Director of Analytics Engineering](https://www.linkedin.com/jobs/view/4471977784/) — Scribd, Inc.
+- 📍 **Location:** Vancouver, British Columbia, Canada
 - 🕒 **Posted:** 2026-12-03
 
-### [Head of Business Development, AI Search (AEO and GEO) (Remote, Gatineau)](https://www.linkedin.com/jobs/view/4498108872/) — Blacksmith Agency
-- 📍 **Location:** Canada
+### [Head of Operations Research & Advanced Mathematical Modelling](https://www.linkedin.com/jobs/view/4473583223/) — Kinaxis
+- 📍 **Location:** Waterloo, Ontario, Canada
 - 🕒 **Posted:** 2026-12-03
 
-### [Director of Marketing](https://www.linkedin.com/jobs/view/4498126530/) — pc/nametag
-- 📍 **Location:** Urban agglomeration of Montreal, Quebec, Canada
+### [Senior Director, Applied AI/ML Research Science](https://www.linkedin.com/jobs/view/4488247182/) — lululemon
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 💰 **Salary:** $223,500 - $293,350 annually
+- 🕒 **Posted:** 2026-12-03
+
+### [Business Unit Vice President, Respiratory and Immunology](https://www.linkedin.com/jobs/view/4489031907/) — AstraZeneca
+- 📍 **Location:** Mississauga, Ontario, Canada
+- 🕒 **Posted:** 2026-12-03
+
+### [Director, Corporate FP&A](https://www.linkedin.com/jobs/view/4464677605/) — TMX Group
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-03
+
+### [Head of Operations Research & Advanced Mathematical Modelling](https://www.linkedin.com/jobs/view/4473584157/) — Kinaxis
+- 📍 **Location:** Québec, Quebec, Canada
+- 🕒 **Posted:** 2026-12-03
+
+### [Golf Ontario, Chief Executive Officer](https://www.linkedin.com/jobs/view/4498131342/) — BoardRoom magazine
+- 📍 **Location:** Uxbridge, Ontario, Canada
+- 💰 **Salary:** $120,000 to $140,000,
+- 🕒 **Posted:** 2026-12-03
+
+### [Director of Engineering](https://www.linkedin.com/jobs/view/4495464721/) — TAIRC
+- 📍 **Location:** Regional Municipality of York, Ontario, Canada
 - 🕒 **Posted:** 2026-12-03
