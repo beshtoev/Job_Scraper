@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-03 00:49 UTC",
+  "updated_at": "2026-12-03 00:50 UTC",
   "jobs": [
+    {
+      "company": "Felix",
+      "title": "Head of People",
+      "location": "Toronto, ON, CA",
+      "url": "https://ca.indeed.com/viewjob?jk=fe6bad817f9907ef",
+      "direct_url": "https://jobs.ashbyhq.com/Felix/c829d418-903c-4b48-b7c6-bf00ca5cc73e?utm_source=nvgGgdEkK9",
+      "company_url": "https://ca.indeed.com/cmp/Felix-5bdc6a7d",
+      "date_posted": "2026-12-02",
+      "description": "**About Felix**\n---------------\n\n\nFounded in 2019, Felix is a digital healthcare company that puts the patient in control of their own health and well\\-being. We’re passionate about building technology and beautiful customer experiences to make healthcare more accessible (and more enjoyable) for all Canadians.\n\n\nFelix is Canada's first end\\-to\\-end healthcare experience, providing online treatment, prescription delivery and ongoing care. We deliver care across a growing range of daily health categories such as weight loss, birth control, menopause, erectile dysfunction, acne, longevity and more.\n\n**Location**: Toronto, ON (mainly remote with some in\\-person requirements)\n\n**The Role**\n------------\n\n\nWe're looking for a hands\\-on Head of People to lead and evolve the People function across Felix Health and our pharmacy subsidiaries as we enter our next phase of growth.\n\n\nThis is a highly impactful leadership role with an opportunity to shape not only our People strategy, but how we operate, lead and grow as an organization. As Head of People, you'll be a partner to the leadership team, bringing a strong business lens to how we attract, develop and retain exceptional talent, build effective teams and foster a high\\-performing culture.\n\n\nYou'll have end\\-to\\-end ownership of the People function, including talent acquisition, organizational development, performance management, compensation and benefits, employee relations, learning and development, and People operations.\n\n\nWe're looking for someone who understands the complexities of scaling a high\\-growth business, anticipates what's around the corner and challenges us to think differently. Someone who knows when to introduce structure and when to keep things simple, and who is equally comfortable shaping strategy and rolling up their sleeves to execute.\n\n**Key Responsibilities**\n------------------------\n\n### **People Strategy \\& Organizational Effectiveness**\n\n* Own and evolve Felix's People strategy, ensuring it is closely aligned with our business objectives and long\\-term growth ambitions.\n* Support leaders on workforce planning and organizational design.\n* Anticipate the organizational challenges and opportunities that come with scale, proactively building the capabilities, structures and programs needed to support growth.\n* Partner with leaders to navigate organizational change, ensuring teams remain aligned, engaged and effective as the business evolves.\n* Leverage people data and workforce analytics to inform decision\\-making and measure the impact of People initiatives.\n\n### **Leadership Development \\& Performance**\n\n* Act as a trusted advisor and coach to leaders across the organization, providing thoughtful guidance, constructive challenge and practical solutions.\n* Build and evolve our approach to performance management, fostering a culture of clear expectations, continuous feedback, ownership and accountability.\n* Develop leadership capabilities across the organization, equipping leaders to effectively manage, develop and scale their teams.\n* Build thoughtful career development, talent management and succession frameworks that support both individual and organizational growth.\n\n### **Culture \\& Employee Experience**\n\n* Champion Felix's values, fostering an inclusive, collaborative and high\\-performing culture across our corporate and pharmacy teams.\n* Own our employee engagement strategy, translating feedback and insights into meaningful action.\n* Ensure we maintain the entrepreneurial spirit, pace and sense of ownership that make Felix unique as we grow in size and complexity.\n* Champion diversity, equity and inclusion through thoughtful, measurable initiatives embedded within our People practices.\n* Partner with leadership to drive effective communication and alignment across a diverse workforce of remote, in\\-person and frontline team members.\n\n### **Talent Acquisition \\& Total Rewards**\n\n* Own our talent acquisition strategy, ensuring Felix continues to attract and hire exceptional talent across clinical, pharmacy, technical and corporate functions.\n* Partner with business leaders to anticipate hiring needs and build scalable recruitment practices that balance quality, speed and cost.\n* Build compensation bands and manage benefits programs, working with external advisors, ensuring our programs are competitive, equitable and commercially sustainable.\n* Strengthen Felix's employer brand and presence within the healthcare and technology communities.\n\n### **People Operations \\& Employee Relations**\n\n* Oversee the full employee lifecycle, ensuring our People systems, policies and processes are effective, scalable and appropriate for our stage of growth.\n* Own our employee relations strategy, equipping leaders with the frameworks, tools and guidance to effectively manage their teams.\n* Provide sound judgment and hands\\-on support in navigating complex and sensitive employee matters, balancing employee experience, business needs and risk.\n* Ensure compliance with Canadian employment legislation across all provinces in which Felix and its subsidiaries operate.\n* Champion a modern, tech\\-enabled People function, using automation, integrated HR systems and AI to reduce manual work, improve data accuracy and free the team to focus on high\\-value work.\n\n### **People Team Leadership**\n\n* Lead and coach the People team, setting clear priorities and expectations.\n* Balance team leadership with hands\\-on delivery, stepping into the details wherever the business needs it.\n\n**Qualifications**\n------------------\n\n* 10\\+ years of progressive People or HR experience, including significant experience in a senior leadership role with full ownership of the People function.\n* A low\\-ego, high\\-integrity leader who builds trust naturally, leads with curiosity and demonstrates exceptional EQ in everything they do.\n* Demonstrated experience building and scaling a People function within a high\\-growth, fast\\-paced and evolving organization.\n* Strong bu",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": true,
+      "work_arrangement": "Remote in-state eligible",
+      "emails": "accessibility@felixforyou.ca",
+      "ats": "Indeed",
+      "first_seen": "2026-12-03T00:50:53Z",
+      "work_mode": "Remote",
+      "work_mode_evidence": "title/location",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (ON)",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 300061,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
     {
       "company": "Bell",
       "title": "Director, AI and Data Centre Sales",
@@ -1928,8 +1961,10 @@
       "work_arrangement": "On-site",
       "duplicate_urls": [
         "https://builtintoronto.com/job/associate-director-rcm-monitoring-testing/12752965",
+        "https://ca.indeed.com/viewjob?jk=b59e927b0b413d6e",
         "https://jobs.lever.co/eqbank/34a13dc1-1bcf-4633-85c0-6c33581ce4d7"
-      ]
+      ],
+      "job_type": "fulltime"
     },
     {
       "company": "ZEISS Group",
@@ -2663,8 +2698,11 @@
       "geo_version": 1,
       "direct_url": "https://builtintoronto.com/job/director-data-strategy-data-products-hybrid-flexible/12748738",
       "duplicate_urls": [
-        "https://builtintoronto.com/job/director-data-strategy-data-products-hybrid-flexible/12748738"
-      ]
+        "https://builtintoronto.com/job/director-data-strategy-data-products-hybrid-flexible/12748738",
+        "https://ca.indeed.com/viewjob?jk=f1ec8c730dc24b2b"
+      ],
+      "job_type": "fulltime",
+      "work_arrangement": "On-site"
     },
     {
       "company": "EY",
@@ -2825,8 +2863,10 @@
       "work_arrangement": "On-site",
       "duplicate_urls": [
         "https://builtintoronto.com/job/associate-director-integration-delivery-imo/12752988",
+        "https://ca.indeed.com/viewjob?jk=e185aaa87c31a873",
         "https://jobs.lever.co/eqbank/92fdea5b-69a5-4cac-beca-629c732d6f6a"
-      ]
+      ],
+      "job_type": "fulltime"
     },
     {
       "company": "Riverdale Living LP",
