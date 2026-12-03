@@ -1,31 +1,35 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-03 13:00 UTC*
+*Last updated: 2026-12-03 13:47 UTC*
 
-**6 new role(s)** since last run · 9 total in last 1h
+**7 new role(s)** since last run · 9 total in last 1h
 
-### [Director of Product Design](https://www.linkedin.com/jobs/view/4471968972/) — McAfee
-- 📍 **Location:** Ontario, Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [Director of Legal Operations](https://www.linkedin.com/jobs/view/4498155334/) — Foundant
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [Director, Software Engineering](https://www.linkedin.com/jobs/view/4489979764/) — Tubi
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $223,000 - $318,000
-- 🕒 **Posted:** 2026-12-03
-
-### [Associate Project Director](https://www.linkedin.com/jobs/view/4473545348/) — Mace
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [Account Director](https://www.linkedin.com/jobs/view/4477014970/) — Mosaic North America
+### [Director, Deal Desk](https://www.linkedin.com/jobs/view/4489041798/) — Varicent
 - 📍 **Location:** Vancouver, British Columbia, Canada
-- 💰 **Salary:** $90000.00 - $115000.00
 - 🕒 **Posted:** 2026-12-03
 
-### [Director, Solutions Architecture](https://www.linkedin.com/jobs/view/4492528390/) — Coursera
+### [Director, Consumer Marketing Strategy](https://www.linkedin.com/jobs/view/4480794248/) — AutoTrader.ca
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $175,000 - $218,000
+- 🕒 **Posted:** 2026-12-03
+
+### [VP, Global Customer Support](https://www.linkedin.com/jobs/view/4454438632/) — Clio
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 💰 **Salary:** $261,200 to $485,000
+- 🕒 **Posted:** 2026-12-03
+
+### [Director, Patient Programs (Hybrid - Markham, ON)](https://www.linkedin.com/jobs/view/4444378624/) — Sentrex Health Solutions
+- 📍 **Location:** Markham, Ontario, Canada
+- 💰 **Salary:** $140K to $150K annually
+- 🕒 **Posted:** 2026-12-03
+
+### [Director of Venues (Full Time)](https://www.linkedin.com/jobs/view/4472167022/) — Fairmont Hotels & Resorts
+- 📍 **Location:** Edmonton, Alberta, Canada
+- 💰 **Salary:** $59,000 - $88,500
+- 🕒 **Posted:** 2026-12-03
+
+### [Director, Conference Services and Catering](https://www.linkedin.com/jobs/view/4490085804/) — Fairmont Hotels & Resorts
+- 📍 **Location:** Lake Louise, Alberta, Canada
+- 🕒 **Posted:** 2026-12-03
+
+### [Sales Director/Directeur des ventes](https://www.linkedin.com/jobs/view/4481593066/) — Integrated Power Services
+- 📍 **Location:** Terrebonne, Quebec, Canada
 - 🕒 **Posted:** 2026-12-03
