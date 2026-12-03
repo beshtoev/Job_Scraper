@@ -1,60 +1,48 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-03 16:13 UTC*
+*Last updated: 2026-12-03 17:04 UTC*
 
-**12 new role(s)** since last run · 25 total in last 1h
+**10 new role(s)** since last run · 13 total in last 1h
 
-### [Director of Finance and Solution Delivery](https://www.linkedin.com/jobs/view/4497311072/) — Insight Global
-- 📍 **Location:** Vancouver, British Columbia, Canada
-- 💰 **Salary:** $200,000.00/yr - CA$300,000.00/yr
-- 🕒 **Posted:** 2026-12-03
-
-### [Director, Human Resources](https://www.linkedin.com/jobs/view/4495494658/) — LG Electronics Canada
-- 📍 **Location:** North York, Ontario, Canada
-- 💰 **Salary:** $130,000-170,000
-- 🕒 **Posted:** 2026-12-03
-
-### [Director, Legal Affairs](https://www.linkedin.com/jobs/view/4497195426/) — UHN Foundation
+### [Enterprise Architecture, Vice President](https://www.linkedin.com/jobs/view/4496532057/) — MUFG
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $155,000 - $170,000 per annum
 - 🕒 **Posted:** 2026-12-03
 
-### [Director of Finance](https://www.linkedin.com/jobs/view/4497309034/) — Escape Trailer Industries
-- 📍 **Location:** Chilliwack, British Columbia, Canada
-- 💰 **Salary:** $120,000-$150,000
+### [Directeur(trice) de l'ingénierie | Head of Engineering](https://www.linkedin.com/jobs/view/4490309151/) — Manos Software Group
+- 📍 **Location:** Montreal, Quebec, Canada
 - 🕒 **Posted:** 2026-12-03
 
-### [Assistant Director](https://www.linkedin.com/jobs/view/4497306107/) — University of Toronto
-- 📍 **Location:** Greater Toronto Area, Canada
-- 💰 **Salary:** $125,319.00/yr - CA$208,864.00/yr
+### [Director, Strategy and Partnerships](https://www.linkedin.com/jobs/view/4497831946/) — Government of Nova Scotia
+- 📍 **Location:** Halifax, Nova Scotia, Canada
+- 💰 **Salary:** $4,754.34 - $5,942.94
 - 🕒 **Posted:** 2026-12-03
 
-### [Director, Strategic Global Portfolio Management](https://www.linkedin.com/jobs/view/4498174774/) — iA Financial Group (Industrial Alliance)
-- 📍 **Location:** Quebec, Canada
+### [Associate Director, Solution Architect](https://www.linkedin.com/jobs/view/4498167958/) — RBC
+- 📍 **Location:** Bedford, Nova Scotia, Canada
 - 🕒 **Posted:** 2026-12-03
 
-### [Director of Operations and Lifecycle Services](https://www.linkedin.com/jobs/view/4497184768/) — NEXSOURCE POWER
-- 📍 **Location:** Calgary, Alberta, Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [Director of Project Management](https://www.linkedin.com/jobs/view/4497190585/) — NEXSOURCE POWER
-- 📍 **Location:** Calgary, Alberta, Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [Director of Engineering & Continuous Improvement](https://www.linkedin.com/jobs/view/4428384198/) — McKesson
-- 📍 **Location:** Edmonton, Alberta, Canada
-- 💰 **Salary:** $132,900 - $221,500
-- 🕒 **Posted:** 2026-12-03
-
-### [Director, Capital Markets](https://www.linkedin.com/jobs/view/4482409470/) — Brookfield Renewable N.A.
-- 📍 **Location:** Gatineau, Quebec, Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [Director, Funding & Servicing](https://www.linkedin.com/jobs/view/4474989218/) — KV Capital
+### [Vice-President, Finance](https://www.linkedin.com/jobs/view/4497322044/) — Canadian Federation of Independent Business
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $125,000 - $160,000 annually
+- 💰 **Salary:** $160,000 - $180,000 per year
 - 🕒 **Posted:** 2026-12-03
 
-### [Executive Assistant to the Senior Vice President, Finance & CFO](https://www.linkedin.com/jobs/view/4497196848/) — BCI
-- 📍 **Location:** Victoria, British Columbia, Canada
-- 💰 **Salary:** $78,000.00/yr - CA$95,000.00/yr
+### [Director of Finance](https://www.linkedin.com/jobs/view/4497307432/) — KingFisher Boats Inc.
+- 📍 **Location:** Vernon, British Columbia, Canada
+- 💰 **Salary:** $130,000–$160,000,
+- 🕒 **Posted:** 2026-12-03
+
+### [Sr. Director, Medical Affairs - Neuroscience](https://www.linkedin.com/jobs/view/4490048382/) — Eli Lilly and Company
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $170,250 - $249,700
+- 🕒 **Posted:** 2026-12-03
+
+### [Directeur(trice) des ventes | Head of Sales](https://www.linkedin.com/jobs/view/4490302388/) — Manos Software Group
+- 📍 **Location:** Montreal, Quebec, Canada
+- 🕒 **Posted:** 2026-12-03
+
+### [Head of Mid Market Sales, Americas](https://www.linkedin.com/jobs/view/4497313385/) — Jobgether
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-03
+
+### [Regional Vice President, Western Canada](https://www.linkedin.com/jobs/view/4497308308/) — Thorek/Scott and Partners
+- 📍 **Location:** Alberta, Canada
 - 🕒 **Posted:** 2026-12-03
