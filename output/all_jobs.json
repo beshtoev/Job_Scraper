@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-03 13:49 UTC",
+  "updated_at": "2026-12-03 14:16 UTC",
   "jobs": [
+    {
+      "company": "Altis",
+      "title": "Financial Systems Transformation Director",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4497198122/",
+      "date_posted": "2026-12-03",
+      "salary": "$140,000.00/yr - $170,000.00/yr",
+      "ats": "LinkedIn",
+      "description": "Financial Systems Transformation Director\n\nLocation: Toronto, ON, Hybrid (2 days on-site per week)\nLanguage: Strong written and verbal English communication skills\nEmployment Type: Permanent\nSalary: $140,000–$170,000 annually\nAbout the Opportunity\n\nAre you a strategic finance leader who thrives on transforming complex systems and driving meaningful organizational change? This is an exciting opportunity to lead enterprise-wide financial systems transformation for a large public sector organization, strengthening financial governance, reporting accuracy and operational effectiveness.\nWorking alongside senior Finance, IT and Operations leaders, you'll shape the future of financial systems, guide cross-functional teams and build sustainable solutions that support better decision-making across the organization.\nWhat's In It for You\n\n• Competitive annual salary of $140,000–$170,000.\n• Hybrid work arrangement with 2 days on-site in Toronto.\n• Defined benefit pension plan with employer matching.\n• Minimum 4 weeks of vacation plus 4 paid personal days.\n• Comprehensive health and dental benefits, professional development support and tuition reimbursement.\n• A collaborative environment where your leadership will drive lasting organizational improvements.\nYour Responsibilities\n\n• You'll establish the strategic direction and roadmap for enterprise financial systems transformation, optimization and stabilization.\n• You'll partner with Finance, IT and Operations leaders to align technology solutions with business priorities, governance and financial controls.\n• You'll lead cross-functional teams through process redesign, systems implementation, change management and continuous improvement.\n• You'll develop governance frameworks, reporting standards and risk management strategies that strengthen financial integrity.\n• You'll oversee business readiness, stakeholder engagement, system adoption and long-term operational sustainability.\n• You'll provide executive-level recommendations, resolve complex organizational challenges and measure transformation outcomes.\nSkills and Qualifications\n\n• 10+ years of progressive senior leadership experience in financial systems transformation, enterprise governance or organizational modernization.\n• Proven experience leading ERP or integrated financial systems initiatives, including implementation, upgrades, stabilization and optimization.\n• Strong knowledge of budgeting, forecasting, financial reporting, internal controls, data governance and process improvement.\n• Demonstrated expertise in strategic roadmaps, governance frameworks, KPIs, risk management, change management and benefits realization.\n• Exceptional stakeholder management, executive communication and cross-functional leadership skills, ideally within complex public sector or asset-intensive environments.\n• University degree in Finance, Accounting, Business, Information Systems or a related discipline. CPA designation preferred; MBA or equivalent considered an asset.\nNote from the Hiring Manager\n\n\"We're looking for a collaborative leader who understands both finance and technology, someone who can bring people together, navigate complexity and turn strategic ideas into sustainable improvements.\"\nWhy Partner with Altis\n\nIf you’ve never worked with a staffing agency before, we make it easy. We work with top employers across Canada who have great jobs to fill, each vetted and verified by our team. When you apply for a job with Altis, we get to know you as a candidate and learn what your strengths are. Then, if you’re a solid match, we handle all the logistics, advocating for you as a candidate for the role, providing access to coaching and connecting you directly with the hiring manager. And rest assured, all our services are free of cost for candidates.\n\nShow more\n\nShow less\n\nSeniority level\n\nMid-Senior level\n\nEmployment type\n\nFull-time\n\nIndustries\n\nStaffing and Recruiting",
+      "first_seen": "2026-12-03T14:16:08Z",
+      "work_mode": "Hybrid",
+      "work_mode_evidence": "description",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
     {
       "company": "Varicent",
       "title": "Director, Deal Desk",
@@ -6880,7 +6905,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4490064998/"
+      ]
     },
     {
       "company": "CoolIT Systems",
@@ -13453,7 +13481,10 @@
       "geo_source": "inferred",
       "geo_confidence": "low",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4498163591/"
+      ]
     },
     {
       "company": "Hotel Grand Pacific",
@@ -41571,7 +41602,7 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "ZipRecruiter",
-      "work_mode": "On-site",
+      "work_mode": "Hybrid",
       "work_mode_evidence": "description",
       "geo_category": "Canada (unspecified)",
       "geo_label": "Canada (unspecified)",
