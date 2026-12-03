@@ -1,40 +1,64 @@
 # 🟦 Indeed — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-03 02:54 UTC*
+*Last updated: 2026-12-03 07:44 UTC*
 
-**6 new role(s)** since last run · 30 total in last 24h
+**10 new role(s)** since last run · 37 total in last 24h
 
-### [Director, AI and Data Centre Sales](https://ca.indeed.com/viewjob?jk=4c4692eab94a5097) — Bell
+### [Associate Director, Model Innovation and Implementation](https://ca.indeed.com/viewjob?jk=fc463f94eb589f4d) — RBC
+- 📍 **Location:** Toronto, ON, CA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-03
+
+### [Senior Director, Paraprofessional Services](https://ca.indeed.com/viewjob?jk=b422222fe59bb1a6) — Gowling WLG
+- 📍 **Location:** Hamilton, ON, CA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-10-20
+
+### [Director, AI Data Engineering](https://ca.indeed.com/viewjob?jk=c17dca1bc8d841c2) — RBC
 - 📍 **Location:** Mississauga, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-02
+- 🕒 **Posted:** 2026-12-03
 
-### [Head of Growth Marketing](https://ca.indeed.com/viewjob?jk=d07362459ea107e0) — PheedLoop
+### [Director, Corporate Services](https://ca.indeed.com/viewjob?jk=81c6d181fa67c688) — Gowling WLG
+- 📍 **Location:** Hamilton, ON, CA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-11-02
+
+### [Director, Legal Talent - Corporate](https://ca.indeed.com/viewjob?jk=a734564306fe0211) — Gowling WLG
 - 📍 **Location:** Toronto, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-02
+- 🕒 **Posted:** 2026-10-20
 
-### [Director, Client Leadership](https://ca.indeed.com/viewjob?jk=673d5ab2dec2b19a) — Dentsu
+### [Senior Director, Paraprofessional Services](https://ca.indeed.com/viewjob?jk=76274d83057d1b83) — Gowling WLG
+- 📍 **Location:** Kitchener, ON, CA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-10-20
+
+### [Director, Corporate Services](https://ca.indeed.com/viewjob?jk=8270cf7a917514df) — Gowling WLG
+- 📍 **Location:** Kitchener, ON, CA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-11-02
+
+### [Director, Legal Talent - Corporate](https://ca.indeed.com/viewjob?jk=dc2f06c10b3d289e) — Gowling WLG
+- 📍 **Location:** Kitchener, ON, CA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-10-20
+
+### [Senior Director, Paraprofessional Services](https://ca.indeed.com/viewjob?jk=23367cbe53520cf9) — Gowling WLG
 - 📍 **Location:** Toronto, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-02
+- 🕒 **Posted:** 2026-10-20
 
-### [Associate Director, Infrastructure and Project Finance - Toronto, New York, Denver, Boston or Dallas](https://ca.indeed.com/viewjob?jk=f562cbb92fe17dc5) — S&P Global
+### [Director, Corporate Services](https://ca.indeed.com/viewjob?jk=323783f4305b186a) — Gowling WLG
 - 📍 **Location:** Toronto, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-02
-
-### [Bids Director](https://ca.indeed.com/viewjob?jk=00642064ea40c22b) — Hitachi Energy
-- 📍 **Location:** Toronto, ON, CA
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-02
-
-### [Senior Director of Operations](https://ca.indeed.com/viewjob?jk=269a283e5e165a03) — EVVO
-- 📍 **Location:** Cambridge, ON, CA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-01
+- 🕒 **Posted:** 2026-11-02
