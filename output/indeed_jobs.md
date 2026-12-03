@@ -1,16 +1,16 @@
 # 🟦 Indeed — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-03 09:57 UTC*
+*Last updated: 2026-12-03 12:23 UTC*
 
-**2 new role(s)** since last run · 35 total in last 24h
+**2 new role(s)** since last run · 37 total in last 24h
 
-### [Vice President Consulting Services - Retail](https://ca.indeed.com/viewjob?jk=f91612418c8abc22) — CGI
+### [Director, Enterprise Architecture Governance](https://ca.indeed.com/viewjob?jk=dad3b8e631b481fd) — RBC
 - 📍 **Location:** Toronto, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-02
+- 🕒 **Posted:** 2026-12-03
 
-### [Head of Finance](https://ca.indeed.com/viewjob?jk=5986dfab1788877c) — ZEISS Group
-- 📍 **Location:** Toronto, ON, CA
+### [Director, Corporate Services](https://ca.indeed.com/viewjob?jk=81c6d181fa67c688) — Gowling WLG
+- 📍 **Location:** Hamilton, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-02
+- 🕒 **Posted:** 2026-11-02
