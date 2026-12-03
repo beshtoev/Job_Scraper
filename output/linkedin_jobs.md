@@ -1,27 +1,24 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-03 01:39 UTC*
+*Last updated: 2026-12-03 02:46 UTC*
 
-**5 new role(s)** since last run · 12 total in last 1h
+**5 new role(s)** since last run · 8 total in last 1h
 
-### [Director, Innovation](https://www.linkedin.com/jobs/view/4497857444/) — CIRO / OCRI
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $150,000 - $165,000
+### [Enterprise Managed Services Leader](https://www.linkedin.com/jobs/view/4495885716/) — BDO Canada
+- 📍 **Location:** London, Ontario, Canada
 - 🕒 **Posted:** 2026-12-03
 
-### [EverHealth: Head of Revenue (Behavioral Health)](https://www.linkedin.com/jobs/view/4497877503/) — EverCommerce
+### [Enterprise Managed Services Leader](https://www.linkedin.com/jobs/view/4495897049/) — BDO Canada
+- 📍 **Location:** Barrie, Ontario, Canada
+- 🕒 **Posted:** 2026-12-03
+
+### [Enterprise Managed Services Leader](https://www.linkedin.com/jobs/view/4495891355/) — BDO Canada
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-03
+
+### [Customer Success Director](https://www.linkedin.com/jobs/view/4496998424/) — Haystack
 - 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-03
 
-### [Director, Compliance Testing](https://www.linkedin.com/jobs/view/4496986215/) — Canada Life
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $114,200.00 - $164,200.00 annually
-- 🕒 **Posted:** 2026-12-03
-
-### [Director, AI and Data Centre Sales](https://www.linkedin.com/jobs/view/4497868492/) — Bell
-- 📍 **Location:** Mississauga, Ontario, Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [VP, Partner Ecosystem](https://www.linkedin.com/jobs/view/4495442441/) — Instructure
-- 📍 **Location:** Ontario, Canada
-- 💰 **Salary:** $250K - $290K
+### [Director - SR&ED Financing](https://www.linkedin.com/jobs/view/4494767655/) — R&D Financing
+- 📍 **Location:** Vancouver, British Columbia, Canada
 - 🕒 **Posted:** 2026-12-03
