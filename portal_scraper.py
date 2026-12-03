@@ -422,7 +422,11 @@ def fetch_freshteam(entry: dict) -> list[dict]:
         if item.get("deleted"):
             continue
         branch = branches.get(item.get("branch_id")) or {}
-        office = ", ".join(x for x in (branch.get("city"), branch.get("state"), branch.get("country_code")) if x)
+        # A bare "CA" country code after the city ("Toronto, CA") reads as California to the
+        # location filter, which dropped every Stacktics job; spell Canada out.
+        country = branch.get("country_code")
+        country = "Canada" if str(country or "").upper() == "CA" else country
+        office = ", ".join(x for x in (branch.get("city"), branch.get("state"), country) if x)
         remote = bool(item.get("remote"))
         where = (item.get("preferred_remote_job_locations") or "").strip()
         title = item.get("title", "")
