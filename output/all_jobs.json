@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-03 11:07 UTC",
+  "updated_at": "2026-12-03 11:42 UTC",
   "jobs": [
+    {
+      "company": "McAfee",
+      "title": "Director of Product Design",
+      "location": "Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4471968972/",
+      "date_posted": "2026-12-03",
+      "salary": "",
+      "ats": "LinkedIn",
+      "description": "Role Summary\n\nLeads teams delivering UI/UX design solutions by defining user experience strategy, visual design standards, and interaction guidelines. Oversees requirements analysis and manages reviews of wireframes, prototypes, and design systems. Allocates resources for user research, usability testing, and accessibility audits. Reviews design documentation, user feedback, and compliance reports. Manages budgets for design tools, user testing platforms, and training. Ensures adherence to accessibility, branding, and industry standards. Mentors designers in user-centered design practices and iterative improvement, and represents the team in technical reviews, stakeholder meetings, and client presentations.\n\nPosition Details\n\nMcAfee is seeking a Director of Product Design\nto lead our product design and systems team, raise the bar for design quality, and help the organization deliver better product experiences with greater speed, consistency, and business impact.\n\nThis leader will partner closely with Product, Engineering, Research, Content Design, and executive stakeholders to shape UX strategy, strengthen design operations, and integrate design earlier into planning and delivery. A key focus is advancing AI-driven product design workflows—improving how teams explore concepts, apply the design system, prototype, critique, QA, and hand off work to Engineering, including pushing beyond traditional Figma-based handoff toward more executable, implementation-ready outputs.\n\nThe role is also accountable for strengthening the design system as a foundation for scale, setting clear expectations through the levels and skills framework, and developing managers and senior ICs who can deliver high-quality, production-ready work.\n\nWhat You’ll Do\n\nSet UX strategy and direction across multiple teams, connecting customer needs, business goals, product strategy, and measurable outcomes.\nAdvance AI-enabled product design workflows that improve concept exploration, prototyping, design system application, critique, QA, and handoff—pushing the organization beyond static files toward more executable, implementation-ready deliverables.\nStrengthen the design system as a platform for consistency, efficiency, accessibility, reusable patterns, implementation fidelity, and cross-platform quality.\nRaise the quality of design deliverables by defining what “excellent” looks like across flows, edge cases, interaction details, content, accessibility, specifications, and engineering handoff.\nBuild operational excellence through stronger planning, prioritization, design reviews, decision-making, documentation, and cross-functional alignment.\nLead and influence cross-functionally with Product, Engineering, Research, Marketing, Data, and executive stakeholders to align strategy, scope, trade-offs, and delivery plans.\nGrow talent and design culture by coaching managers and senior ICs, applying the levels and skills framework, and building a culture of ownership, feedback, high craft, and measurable outcomes.\n\nWhat You Bring\n\n10+ years of product design experience, including leadership of managers, senior ICs, or multiple design teams.\nProven ability to set strategy, translate ambiguity into clear priorities, and connect design work to customer and business outcomes.\nStrong experience with design systems, reusable patterns, cross-platform design, and design-to-engineering handoff.\nPractical fluency with AI-enabled product design workflows and strong judgment about where AI can improve speed, quality, system adoption, and implementation readiness versus where human craft must lead.\nTrack record of raising design quality, delivery discipline, operational effectiveness, and implementation fidelity across teams.\nExperience using research, data, experimentation, and customer insight to guide product direction and validate decisions.\nStrong executive communication, storytelling, stakeholder management, and cross-functional influence.\nExperience mentoring and developing design managers, senior designers, and future design leaders against clear level expectations.\nCommitment to inclusive design, accessibility, privacy, trust, and responsible AI practices.\n\nSuccess Looks Like\n\nTeams deliver higher-quality work with clearer expectations, stronger rituals, and better handoff.\nAI-enabled product design workflows improve concept exploration, prototyping, design system usage, critique, QA, and engineering handoff quality.\nThe design system reduces inconsistency, rework, and implementation ambiguity.\nDesign is engaged earlier in planning and contributes more directly to product strategy and business outcomes.\nManagers and designers understand what great looks like at their level and have clearer paths for growth.\n\nCompany Overview\n\nMcAfee is a leader in personal security for consumers. Focused on protecting people, not just devices, McAfee consumer solutions adapt to users’ needs in an always online world, empowering them to live securely through integrated, intuitive solutions that protects their families and communities with the right security at the right moment.\n\nCompany Benefits And Perks\n\nWe work hard to embrace diversity and inclusion and encourage everyone at McAfee to bring their authentic selves to work every day. We offer a variety of social programs, flexible work hours and family-friendly benefits to all of our employees.:\n\nBonus Program\n401k Retirement\nMedical, Dental, Vision, Basic Life, Short Term Disability and Long-Term Disability Coverage\nPaid Parental Leave\nSupport and Community Involvement\n14 Paid Company Holidays\nUnlimited Paid Time Off for Exempt Employees\n96 Hours of Sick Time and 120 Hours of Vacation for Non-Exempt Employees Accrued Each Year\n\nWe're serious about our commitment to diversity which is why McAfee prohibits discrimination based on race, color, religion, gender, national origin, age, disability, veteran status, marital status, pregnancy, gender expression or identity, sexual orientation or any other legally protected status.\n\nPay Range\n\nThe anticipated compensation for this position is USD $149,610.00/Yr. - USD $245,790.00/Yr. depending on experience and qualifications.\n\nJob Applicant Privacy Notice\n\nPlease click here to view and download the Job Applicant Privacy Notice, which applies to all McAfee job applicants who are residents of the state of California.\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nTechnology, Information and Internet",
+      "first_seen": "2026-12-03T11:42:13Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Ontario",
+      "geo_label": "Ontario",
+      "geo_city": "",
+      "geo_province": "ON",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 299999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "only province ON stated",
+      "geo_version": 1
+    },
     {
       "company": "Cognizant",
       "title": "Director - Engineering Excellence & AI Transformation (Hybrid)",
@@ -41159,7 +41184,7 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "ZipRecruiter",
-      "work_mode": "On-site",
+      "work_mode": "Hybrid",
       "work_mode_evidence": "description",
       "geo_category": "Canada (unspecified)",
       "geo_label": "Canada (unspecified)",
@@ -90522,7 +90547,7 @@
       "req_id": "",
       "date_posted": "2026-12-01",
       "date_seen": "2026-11-19T00:37:48Z",
-      "description": "",
+      "description": "Job Description\n\nThe Sr. Director / Vice President, Optical Engineering will be a senior engineering leader responsible for strategy, execution and NPI scale for Nokia’s Product and Solutions Engineering organization within the optical networking portfolio. With a strong focus on high-volume pluggable optical and line system products, this leader will enable the business to scale complex technologies from development into reliable, cost-effective, high-quality volume production.\n\nThe role will serve as the senior operational interface between engineering, supply chain, manufacturing partners, and business leadership, ensuring manufacturing readiness, production scalability, yield performance, quality, delivery, and cost competitiveness across a global footprint. The successful candidate will bring deep credibility in optical networking or adjacent high-tech manufacturing environments, combined with the executive presence and influencing capability required to lead through a complex global matrix.\n\nHow You Will Contribute And What You Will Learn\n\nSet the global manufacturing and operations strategy for optical networking products, with emphasis on high-volume pluggable solutions and complex optical systems.\n\nOwn strategic engagement with global contract manufacturing partners, including key partners across Southeast Asia, to ensure scalable capacity, quality discipline, cost competitiveness, and supply continuity.\n\nLead and coordinate all pre-GA ramp activities across R&D functions, including hardware, PV&T, firmware, and OSG, ensuring seamless manufacturing readiness for successful product launches.\n\nDrive design for Manufacturing ( DfM ) strategies across hardware, firmware, test, calibration, supply chain, quality, and manufacturing engineering teams to optimize scalability, quality, cost, and speed to volume.\n\nDefine and influence manufacturing CAPEX investments to maximize operational efficiency, support scalable production capacity, and minimize long-term impact on COGS.\n\nEstablish manufacturing processes, operating mechanisms, test infrastructure, and governance frameworks capable of supporting production volumes in the millions of units annually.\n\nOwn the CP-to-C5 manufacturing lifecycle, leading post-GA manufacturing performance, yield improvement initiatives, FMA activities, workforce training, test-time optimization, QRBs, binning strategies, and continuous process improvement.\n\nOversee a global manufacturing ecosystem spanning development, testing, qualification, and production sites across North America, Europe, and Asia.\n\nBuild executive-level relationships with external suppliers, contract manufacturers, and ecosystem partners while maintaining rigorous standards of operational performance and accountability.\n\nProvide strong leadership and governance across a complex matrix organization, ensuring accountability, driving timely decision-making, and influencing senior stakeholders to achieve critical business outcomes.\n\nKey Skills And Experience\n\nSenior manufacturing and operations leader with extensive experience (15+ years) in optical networking, photonics, telecommunications hardware, semiconductor-adjacent technologies, or comparable high-tech manufacturing environments.\nStrong industry credibility and technical depth in optical components, pluggable technologies, and complex electro-optical systems\nProven record of scaling complex products from new product introduction, engineering validation, and pre-GA ramp through high-volume global production.\nDeep expertise across manufacturing engineering, product industrialization, supplier strategy, quality systems, operational excellence, and production governance.\nDemonstrated success leading complex, cross-functional global programs involving hardware, PV&T, firmware, OSG, supply chain, quality, and contract manufacturing partners.\nExceptional communication, stakeholder management, and influencing skills with the ability to operate effectively in a global matrix environment.\nAbility to align senior leaders, create clear governance mechanisms, and hold stakeholders accountable for delivering manufacturing, quality, cost, and launch outcomes.\nHigh levels of resilience, credibility, executive presence, and leadership maturity.\nExperience working across geographically distributed teams and manufacturing ecosystems in North America, Europe, and Asia.\n\nSuccess Factors\n\nDeliver scalable manufacturing operations capable of supporting significant growth in optical pluggables volumes, from pre-GA ramp through post-GA sustained production.\nEstablish trusted partnerships with internal engineering organizations and external manufacturing partners.\nDrive operational efficiency, yield performance, test-time optimization, quality, cost, and delivery performance across the entire manufacturing value chain.\nServe as a respected cross-functional leader who can align diverse stakeholders, enforce governance discipline, and execute complex global manufacturing programs with speed and accountability.\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nIT Services and IT Consulting and Telecommunications",
       "is_remote": null,
       "department": "",
       "ats": "Builtin",
@@ -90542,7 +90567,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4472155910/"
+      ]
     },
     {
       "company": "Accion Opportunity Fund Community Development",
@@ -94788,7 +94816,8 @@
       "geo_version": 1,
       "salary": "$150,000.00/yr - CA$190,000.00/yr",
       "duplicate_urls": [
-        "https://www.linkedin.com/jobs/view/4482012862/"
+        "https://www.linkedin.com/jobs/view/4482012862/",
+        "https://www.linkedin.com/jobs/view/4482013746/"
       ]
     },
     {
