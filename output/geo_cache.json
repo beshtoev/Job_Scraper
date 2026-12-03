@@ -205,6 +205,10 @@
       45.3896969,
       -75.61059
     ],
+    "25 capston drive, mississauga, canada": [
+      43.6323781,
+      -79.6902467
+    ],
     "25 ontario street, toronto, canada": [
       43.65254,
       -79.366284
@@ -572,6 +576,10 @@
     "canada; kingston, on, canada": [
       44.2629047,
       -76.4969699
+    ],
+    "canada; niagara falls, on, canada": [
+      43.0873796,
+      -79.1207409
     ],
     "canada; toronto, on, canada": [
       43.6434338,
@@ -1283,10 +1291,6 @@
     "woolwich, on, canada": [
       43.5665497,
       -80.4995154
-    ],
-    "canada; niagara falls, on, canada": [
-      43.0873796,
-      -79.1207409
     ]
   },
   "research": {}
