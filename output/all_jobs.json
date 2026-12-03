@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 14:58 UTC",
+  "updated_at": "2026-12-03 15:37 UTC",
   "jobs": [
     {
       "company": "Gowling WLG",
@@ -41765,7 +41765,7 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "ZipRecruiter",
-      "work_mode": "On-site",
+      "work_mode": "Hybrid",
       "work_mode_evidence": "description",
       "geo_category": "Canada (unspecified)",
       "geo_label": "Canada (unspecified)",
@@ -117302,15 +117302,15 @@
       "req_id": "",
       "date_posted": "2026-11-13",
       "date_seen": "2026-11-17T02:24:36Z",
-      "description": "",
+      "description": "About Us\n\nIt all started when engineer Fred Luddy wrote code that automated a tedious task for his coworker, Phyllis. She cried tears of joy. That moment inspired Fred to build a company that could do that for everyone—freeing people from busywork so they could focus on meaningful work. Today, ServiceNow is the Super Intelligence Control Tower for business reinvention. Our ServiceNow AI platform brings together any AI, any data, and any workflow—helping 85% of the Fortune 500® work smarter, faster, and better. We're building an AI-native culture where technology and talent are unstoppable together. And we're just getting started.\n\nJoin us to put AI to work for people.\n\nThe role\n\nPosition Overview\n\nA Regional Product Manager (RPM) connects global product strategy to execution in a specific market. Product managers build features and own the core roadmap with engineering teams. An RPM takes that roadmap into one market, adapts it to local customers, regulations, and buying patterns, and owns its commercial success there. At ServiceNow, RPM markets are defined by geography, industry, or customer segment.\n\nIn this role, you will own one industry or customer segment in the CANADA and LATAM region. You will be the person responsible for how ServiceNow's AI products are positioned, sold, adopted, and improved in that market. This is an individual contributor (IC) role, reporting to the leader of Regional Product Management for the Americas.\n\nKey Responsibilities\n\nRegional strategy and adaptation\n\nTranslate the global AI product roadmap into a plan for your industry or segment\nTailor use cases, solution packages, and messaging to the operational problems your customers care about most\nAccount for industry regulations and compliance requirements in how solutions are positioned and deployed\nTrack AI adoption trends in your market and adjust priorities as they shift\n\nGo-to-market and sales enablement\n\nPartner with sales, marketing, and channel partners to launch AI products into your market\nRun discovery on priority deals and shape buying criteria and deal sizing toward AI early in the sales cycle\nBuild discovery guides, use case catalogs, demo stories, and value stories that sellers can reuse\nMake sure AI use cases go live after every win, working with customer success, professional services, and partners on success criteria, go-live dates, and adoption metrics\n\nCommercial strategy and financial targets\n\nOwn the commercial strategy for your market, including product mix, packaging, and deal structure, to meet revenue and margin targets\nSet and own quarterly targets for deals in motion, AI attach, and discovery completed before close\nWork with pricing teams on packaging and discount guidance suited to your customers\n\nVoice of the customer\n\nAct as the technical and commercial expert in the field for your market\nGather customer feedback and turn repeated needs into solution requirements for product teams\nTest emerging AI ideas with customers and bring the ones with traction to the teams that build new products\nRepresent ServiceNow with customer executives, at industry events, and in customer advisory sessions\n\nCompetitive intelligence\n\nMonitor competitors selling AI into your market, including industry-specific vendors and horizontal AI platforms\nAnalyze win/loss data to find patterns in why deals are won, lost, or stalled\nEquip sales teams with positioning and responses to competitor claims\n\nWhat you'll bring\n\nTo excel as a Regional Product Manager (RPM), you need a unique blend of commercial acumen, cross-cultural leadership, and technical credibility. Because you sit between global development teams and local sales teams, your skillset must balance strategic thinking with ground-level execution.\n\nCommercial And Strategic Skills\n\nYou design and run launch plans suited to how your market buys, including the partners, procurement processes, and executives involved\nYou can set packaging and discount guidance and judge how deal structure affects margin\nYou turn regulatory and compliance requirements into specific changes in how solutions are built, positioned, and deployed\n\nRelationship And Communication Skills\n\nYou align product teams and field sellers on priorities without direct authority over either\nYou understand how business and IT leaders in your market make decisions, and you adjust how you communicate with each\nYou manage expectations with senior product and sales leaders while supporting account teams on high-stakes customer deals\n\nAnalytical And Technical Skills\n\nYou use sales data, win/loss results, and market share trends to decide where to focus\nYou know enterprise AI and platform technology well enough to handle complex objections and train sellers\nYou turn large volumes of customer feedback into a short, ranked list of requirements product teams can act on\n\nExperience\n\n10+ years in product management, solution consulting, or go-to-market strategy in enterprise software\nDomain depth in at least one industry or customer segment, including its core systems, regulations, and buyers\nA track record of influencing enterprise deals through discovery, solution design, or deal structure\nExperience taking AI or automation use cases from concept to production at customers\nFamiliarity with the ServiceNow AI Platform (a plus)\n\nAdditional information\n\nWork Personas\n\nWe approach our distributed world of work with flexibility and trust. Work personas (flexible, remote, or required in office) are categories that are assigned to ServiceNow employees depending on the nature of their work and their assigned work location. Learn more here. To determine eligibility for a work persona, ServiceNow may confirm the distance between your primary residence and the closest ServiceNow office using a third-party service.\n\nEqual Opportunity Employer\n\nServiceNow is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, national origin, age, disability, gender identity, veteran status, or any other category protected by law. In addition, all qualified applicants with arrest or conviction records will be considered for employment in accordance with legal requirements.\n\nAccommodations\n\nWe strive to create an accessible and inclusive experience for all candidates. If you require a reasonable accommodation to complete any part of the application process, or are unable to use this online application and need an alternative method to apply, please contact globaltalentss@servicenow.com for assistance.\n\nExport Control Regulations\n\nFor positions requiring access to controlled technology subject to export control regulations, including the U.S. Export Administration Regulations (EAR), ServiceNow may be required to obtain export control approval from government authorities for certain individuals. All employment is contingent upon ServiceNow obtaining any export license or other approval that may be required by relevant export control authorities.\n\nFrom Fortune. ©2026 Fortune Media IP Limited. All rights reserved. Used under license.\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nSoftware Development",
       "is_remote": null,
       "department": "",
       "ats": "Builtin",
       "source": "company_portal",
       "archetype": "D",
       "first_seen": "2026-11-17T02:24:48Z",
-      "work_mode": "",
-      "work_mode_evidence": "",
+      "work_mode": "On-site",
+      "work_mode_evidence": "description",
       "geo_category": "Toronto",
       "geo_label": "Toronto",
       "geo_city": "Toronto",
@@ -117322,7 +117322,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4498164775/"
+      ]
     },
     {
       "company": "Mastercard",
@@ -149355,5 +149358,6 @@
       "geo_detail": "",
       "geo_version": 1
     }
-  ]
+  ],
+  "total": 5023
 }
