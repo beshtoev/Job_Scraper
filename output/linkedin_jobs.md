@@ -1,40 +1,53 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-03 18:33 UTC*
+*Last updated: 2026-12-03 19:24 UTC*
 
-**8 new role(s)** since last run · 14 total in last 1h
+**11 new role(s)** since last run · 20 total in last 1h
 
-### [DIRECTOR OF INFORMATION TECHNOLOGY](https://www.linkedin.com/jobs/view/4498217474/) — Lacroix Médecine Privée
-- 📍 **Location:** Québec, Quebec, Canada
-- 💰 **Salary:** $140,000 to $175,000,
+### [Assistant Vice President, Network Services Product Management](https://www.linkedin.com/jobs/view/4498231141/) — TJX Canada – Winners, Marshalls, HomeSense
+- 📍 **Location:** Mississauga, Ontario, Canada
+- 💰 **Salary:** $ 139,216.00-$210,812.80 /year
 - 🕒 **Posted:** 2026-12-03
 
-### [Director of Corporate Services](https://www.linkedin.com/jobs/view/4497307705/) — City of Warman
-- 📍 **Location:** Saskatoon, Saskatchewan, Canada
+### [Associate Vice President, Salesforce Engineering & Development](https://www.linkedin.com/jobs/view/4489988803/) — Infotech
+- 📍 **Location:** London, Ontario, Canada
 - 🕒 **Posted:** 2026-12-03
 
-### [Program Manager, Critical Harm Operations - Toronto](https://www.linkedin.com/jobs/view/4497312876/) — OpenAI
-- 📍 **Location:** Canada
-- 💰 **Salary:** $170,000.00/yr - CA$188,000.00/yr
+### [Director of Business Transformation and Change](https://www.linkedin.com/jobs/view/4495724169/) — Atlantic Packaging Products Ltd.
+- 📍 **Location:** Scarborough, Ontario, Canada
 - 🕒 **Posted:** 2026-12-03
 
-### [Device Safety & Risk Operations Fraud Specialist - Toronto](https://www.linkedin.com/jobs/view/4497330166/) — OpenAI
-- 📍 **Location:** Canada
-- 💰 **Salary:** $170,000.00/yr - CA$188,000.00/yr
+### [Americas HCM & PATTS Director](https://www.linkedin.com/jobs/view/4455541001/) — Kainos
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-03
 
-### [Sr Director, Engineering- Remote](https://www.linkedin.com/jobs/view/4490384543/) — BeyondTrust
-- 📍 **Location:** Canada
+### [Account Executive, Sales Director- Enterprise Red Hat](https://www.linkedin.com/jobs/view/4495704646/) — IBM
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $248,400.00/yr - CA$579,600.00/yr
 - 🕒 **Posted:** 2026-12-03
 
-### [Director – Enterprise Risk Management](https://www.linkedin.com/jobs/view/4490368872/) — Nasdaq
-- 📍 **Location:** St John’s, Newfoundland and Labrador, Canada
+### [Director, Strategic Partnerships](https://www.linkedin.com/jobs/view/4485245181/) — Quadbridge Inc.
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-03
 
-### [Risk & Fraud Analyst - Toronto](https://www.linkedin.com/jobs/view/4497319685/) — OpenAI
-- 📍 **Location:** Canada
-- 💰 **Salary:** $170,000.00/yr - CA$188,000.00/yr
+### [Chief Financial Officer (CFO) - Hybrid](https://www.linkedin.com/jobs/view/4495711774/) — ISAAC Instruments
+- 📍 **Location:** St-Bruno-de-Montarville, Quebec, Canada
 - 🕒 **Posted:** 2026-12-03
 
-### [Directeur(trice) de l'ingénierie | Head of Engineering](https://www.linkedin.com/jobs/view/4490309151/) — Manos Software Group
+### [Director of Finance](https://www.linkedin.com/jobs/view/4497307432/) — KingFisher Boats Inc.
+- 📍 **Location:** Vernon, British Columbia, Canada
+- 💰 **Salary:** $130,000–$160,000,
+- 🕒 **Posted:** 2026-12-03
+
+### [Vice-President, Finance](https://www.linkedin.com/jobs/view/4497322044/) — Canadian Federation of Independent Business
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $160,000 - $180,000 per year
+- 🕒 **Posted:** 2026-12-03
+
+### [Director, Corporate Reporting & Governance](https://www.linkedin.com/jobs/view/4497853160/) — Lambert Nemec Group
+- 📍 **Location:** Winnipeg, Manitoba, Canada
+- 🕒 **Posted:** 2026-12-03
+
+### [Deals Value Creation Analytics Director](https://www.linkedin.com/jobs/view/4482183725/) — PwC Canada
 - 📍 **Location:** Montreal, Quebec, Canada
+- 💰 **Salary:** $175,000 - $225,000
 - 🕒 **Posted:** 2026-12-03
