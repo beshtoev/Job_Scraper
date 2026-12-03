@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 16:13 UTC",
+  "updated_at": "2026-12-03 16:15 UTC",
   "jobs": [
     {
       "company": "LG Electronics Canada",
@@ -41965,7 +41965,7 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "ZipRecruiter",
-      "work_mode": "Hybrid",
+      "work_mode": "On-site",
       "work_mode_evidence": "description",
       "geo_category": "Canada (unspecified)",
       "geo_label": "Canada (unspecified)",
@@ -149390,5 +149390,6 @@
       "geo_detail": "",
       "geo_version": 1
     }
-  ]
+  ],
+  "total": 5025
 }
