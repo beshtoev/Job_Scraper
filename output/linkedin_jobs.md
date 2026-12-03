@@ -1,48 +1,27 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-03 17:04 UTC*
+*Last updated: 2026-12-03 17:52 UTC*
 
-**10 new role(s)** since last run · 13 total in last 1h
+**5 new role(s)** since last run · 10 total in last 1h
 
-### [Enterprise Architecture, Vice President](https://www.linkedin.com/jobs/view/4496532057/) — MUFG
+### [Management Consulting Director, Technology Performance](https://www.linkedin.com/jobs/view/4480735784/) — RSM Canada
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $138,000 - $253,300
+- 🕒 **Posted:** 2026-12-03
+
+### [Director, Software Engineering – Billing](https://www.linkedin.com/jobs/view/4497324030/) — UniSysTech Consulting
+- 📍 **Location:** Greater Toronto Area, Canada
+- 💰 **Salary:** $180,000.00/yr - CA$225,000.00/yr
+- 🕒 **Posted:** 2026-12-03
+
+### [Director, Strategic Partnerships](https://www.linkedin.com/jobs/view/4485245181/) — Quadbridge Inc.
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-03
 
-### [Directeur(trice) de l'ingénierie | Head of Engineering](https://www.linkedin.com/jobs/view/4490309151/) — Manos Software Group
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [Director, Strategy and Partnerships](https://www.linkedin.com/jobs/view/4497831946/) — Government of Nova Scotia
-- 📍 **Location:** Halifax, Nova Scotia, Canada
-- 💰 **Salary:** $4,754.34 - $5,942.94
-- 🕒 **Posted:** 2026-12-03
-
-### [Associate Director, Solution Architect](https://www.linkedin.com/jobs/view/4498167958/) — RBC
-- 📍 **Location:** Bedford, Nova Scotia, Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [Vice-President, Finance](https://www.linkedin.com/jobs/view/4497322044/) — Canadian Federation of Independent Business
+### [Director of Data Services](https://www.linkedin.com/jobs/view/4498206161/) — Virtusa
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $160,000 - $180,000 per year
 - 🕒 **Posted:** 2026-12-03
 
-### [Director of Finance](https://www.linkedin.com/jobs/view/4497307432/) — KingFisher Boats Inc.
-- 📍 **Location:** Vernon, British Columbia, Canada
-- 💰 **Salary:** $130,000–$160,000,
-- 🕒 **Posted:** 2026-12-03
-
-### [Sr. Director, Medical Affairs - Neuroscience](https://www.linkedin.com/jobs/view/4490048382/) — Eli Lilly and Company
+### [AVP, Regulatory Affairs & AI Governance](https://www.linkedin.com/jobs/view/4498215424/) — TD
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $170,250 - $249,700
-- 🕒 **Posted:** 2026-12-03
-
-### [Directeur(trice) des ventes | Head of Sales](https://www.linkedin.com/jobs/view/4490302388/) — Manos Software Group
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [Head of Mid Market Sales, Americas](https://www.linkedin.com/jobs/view/4497313385/) — Jobgether
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [Regional Vice President, Western Canada](https://www.linkedin.com/jobs/view/4497308308/) — Thorek/Scott and Partners
-- 📍 **Location:** Alberta, Canada
+- 💰 **Salary:** $155,000 - $215,000
 - 🕒 **Posted:** 2026-12-03
