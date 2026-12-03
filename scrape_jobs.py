@@ -458,6 +458,11 @@ def _is_target_place(location: str) -> bool:
     # the US state of California.
     if _CANADA_PROVINCE_CODE_RE.search(location):
         return "canada" in TARGET_COUNTRIES
+    # SuccessFactors boards (Canada Life) write "Halifax, Nova Scotia, CA": a full
+    # province name followed by the CA country code. Without this the trailing
+    # ", CA" is read as California below. Only adds: needs both the name and ", CA".
+    if _CANADA_PROVINCE_NAME_RE.search(location) and re.search(r",\s*CA\s*$", location):
+        return "canada" in TARGET_COUNTRIES
     # Resolve US states before country names so New Mexico/Indiana are not
     # mistaken for Mexico/India. A US location is accepted only when the
     # United States is actually part of the configured search.

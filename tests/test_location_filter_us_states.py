@@ -146,3 +146,12 @@ def test_multi_site_job_with_no_target_place_stays_out(monkeypatch):
     monkeypatch.setattr(scrape_jobs, "TARGET_COUNTRIES", {"canada"})
     monkeypatch.setattr(scrape_jobs, "TARGET_LOCATIONS", ["toronto"])
     assert not is_target_location("New York City; Austin, Texas; London, United Kingdom")
+
+
+def test_province_name_then_ca_code_is_canada_not_california(monkeypatch):
+    monkeypatch.setattr(scrape_jobs, "TARGET_COUNTRIES", {"canada"})
+    for loc in ["Halifax, Nova Scotia, CA", "Montreal, Quebec, CA", "Toronto, Ontario, CA",
+                "Vancouver, British Columbia, CA", "Charlottetown, Prince Edward Island, CA"]:
+        assert is_target_location(loc), loc
+    for loc in ["San Francisco, CA", "Los Angeles, CA", "New Brunswick, NJ"]:
+        assert not is_target_location(loc), loc
