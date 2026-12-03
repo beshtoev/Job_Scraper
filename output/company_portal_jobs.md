@@ -1,69 +1,32 @@
 # Company Portals — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-03 10:04 UTC*
+*Last updated: 2026-12-03 13:10 UTC*
 
-**15 new role(s)** since last run · 1347 total in current portal openings
+**6 new role(s)** since last run · 1312 total in current portal openings
 
-### [VP Sales & Marketing](https://jobs.lever.co/jobgether/645e4021-7609-41c9-9519-ddd76ca3dd1b) — Jobgether
+### [Associate Director, Human Resources Business Partner](https://jobs.lever.co/jobgether/01c572ee-9b10-4854-b14a-b5dc25ddbeac) — Jobgether
 - 📍 **Location:** Canada
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-03
 
-### [VP, Head of Medical and Scientific Strategy](https://jobs.lever.co/jobgether/96552053-d443-4a18-a3ca-07958df00250) — Jobgether
+### [Head of Performance Creative](https://jobs.lever.co/jobgether/ae663476-cff3-47de-bef3-2d1b05e74071) — Jobgether
 - 📍 **Location:** Canada
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-03
 
-### [Senior Leader (Managing Director or Partner), Technology, Data and AI Advisory – Energy & Infrastructure (Power, Utilities & Renewables)](https://ats.rippling.com/leoberwick/jobs/d6f200c3-47bc-47bc-bb30-3ccb8f983e38) — Leo Berwick
-- 📍 **Location:** Remote (Canada)
+### [AVP, Regulatory Affairs & AI Governance](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/AVP--Regulatory-Affairs---AI-Governance_R_1504658) — TD
+- 📍 **Location:** Toronto, Ontario
+- 🕒 **Posted:** 2026-12-03
+
+### [Director, Technology, Enterprise Software](https://jobs.lighthousehiring.ai/aquila/2f05e71a-7b74-4a34-931e-675296556ded/b4fb7a88-3db5-4f90-92d0-df7a5856047b) — Aquila
+- 📍 **Location:** Remote, ON, Canada
 - **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-10-06
+- 🕒 **Posted:** 2026-11-17
 
-### [Regional Sales Director - Government Solutions](https://jobs.workable.com/view/7gPD4hFJNLPgvMfyNeredc/remote-regional-sales-director---government-solutions-in-toronto-at-archistar) — Archistar
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Director of Technology, HealthTech](https://jobs.lighthousehiring.ai/aquila/2f05e71a-7b74-4a34-931e-675296556ded/1d820545-5942-4eb3-9dfd-604577511d1d) — Aquila
+- 📍 **Location:** Remote, ON, Canada
 - **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-09-03
+- 🕒 **Posted:** 2026-11-27
 
-### [BDR Director, North America](https://jobs.workable.com/view/mJYJRjLwYEvjRXNa4aCBbJ/hybrid-bdr-director%2C-north-america-in-calgary-at-sidetrade) — Sidetrade
-- 📍 **Location:** Calgary, Alberta, Canada
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-09-03
-
-### [Director of Project Controls](https://builtintoronto.com/job/director-project-controls/12767625) — Bird Construction
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [Director, Commercial Finance](https://builtintoronto.com/job/director-commercial-finance/12767119) — VetStrategy
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [Director, Office North America Workplace Services](https://builtintoronto.com/job/director-office-north-america-workplace-services/12056705) — BMO
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [Director, National Accounts](https://builtintoronto.com/job/director-national-accounts/12765022) — BMO
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [Director, Client Leadership](https://builtintoronto.com/job/director-client-leadership/12764414) — Dentsu Creative
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [Sr Director/Director, Strategy & Delivery (Oncology)](https://builtintoronto.com/job/sr-director-director-strategy-delivery-oncology/12767381) — Syneos Health
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [Director of Legal Operations](https://builtintoronto.com/job/director-legal-operations/12275853) — Foundant Technologies
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [VP, Partner Ecosystem](https://builtintoronto.com/job/vp-partner-ecosystem/12764206) — Instructure
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [Head of People](https://builtintoronto.com/job/head-people/12764000) — Felix (felixforyou.ca)
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [Head of Product Design](https://builtintoronto.com/job/head-product-design/12766345) — Blue J
+### [Head of Mid Market Sales, Americas](https://builtintoronto.com/job/head-mid-market-sales-americas/12146223) — Ashby
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-03
