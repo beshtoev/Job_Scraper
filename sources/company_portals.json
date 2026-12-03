@@ -54,8 +54,8 @@
     "awstrack.me"
   ],
   "counts": {
-    "companies": 420,
-    "pollable": 291,
+    "companies": 421,
+    "pollable": 292,
     "unresolved": 129
   },
   "companies": [
@@ -5556,6 +5556,19 @@
       "ats": "phenom",
       "slug": "jobs.bell.ca",
       "careers_url": "https://jobs.bell.ca/ca/en/search-results",
+      "source": "murat 2026-12-03",
+      "include": [],
+      "exclude": [],
+      "searches": [],
+      "enabled": true,
+      "resolution_status": "resolved"
+    },
+    {
+      "company": "Our Place Peel",
+      "archetype": "D",
+      "ats": "adp",
+      "slug": "8d2ffeb2-1c4f-41ec-90f3-ce0622103ca0",
+      "careers_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8d2ffeb2-1c4f-41ec-90f3-ce0622103ca0&ccId=9201329442967_2&lang=en_CA&selectedMenuKey=CurrentOpenings",
       "source": "murat 2026-12-03",
       "include": [],
       "exclude": [],
