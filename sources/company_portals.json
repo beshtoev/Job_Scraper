@@ -54,8 +54,8 @@
     "awstrack.me"
   ],
   "counts": {
-    "companies": 418,
-    "pollable": 289,
+    "companies": 419,
+    "pollable": 290,
     "unresolved": 129
   },
   "companies": [
@@ -5530,6 +5530,19 @@
       "ats": "ashby",
       "slug": "gigi",
       "careers_url": "https://jobs.ashbyhq.com/gigi",
+      "source": "murat 2026-12-03",
+      "include": [],
+      "exclude": [],
+      "searches": [],
+      "enabled": true,
+      "resolution_status": "resolved"
+    },
+    {
+      "company": "VetStrategy",
+      "archetype": "D",
+      "ats": "dayforce",
+      "slug": "vetstrategy",
+      "careers_url": "https://jobs.dayforcehcm.com/en-US/vetstrategy/VSCareer",
       "source": "murat 2026-12-03",
       "include": [],
       "exclude": [],
