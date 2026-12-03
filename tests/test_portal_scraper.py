@@ -412,3 +412,36 @@ def test_workday_missing_location_is_read_from_detail(monkeypatch):
     monkeypatch.setattr(portals, "WORKDAY_TERMS", ("data",))
     [job] = portals.fetch_workday({**_entry("workday"), "careers_url": "https://acme.wd1.myworkdayjobs.com/en-US/External"})
     assert job["location"] == "Toronto-Ontario-Canada"
+
+
+def test_clearcompany_pages_through_site_api(monkeypatch):
+    calls = []
+
+    def fake_http_json(url, payload=None):
+        calls.append(url)
+        page = int(url.split("pageIndex=")[1].split("&")[0])
+        rows = [{"id": f"id-{n}", "positionTitle": f"Director {n}", "location": "Toronto Ontario",
+                 "applyLink": f"https://org.clearcompany.com/careers/jobs/id-{n}/apply",
+                 "description": "<p>Lead <b>risk</b></p>", "departmentName": "41- Canada"}
+                for n in range(page * 2, min(page * 2 + 2, 3))]
+        return {"results": rows, "totalCount": 3, "currentPageIndex": page}
+
+    monkeypatch.setattr(portals, "http_json", fake_http_json)
+    monkeypatch.setattr(portals, "CLEARCOMPANY_PAGE_SIZE", 2)
+    entry = {**_entry("clearcompany"), "slug": "site-123",
+             "careers_url": "https://apply.clearcompany.com/org?source=JB-1"}
+    jobs = portals.fetch_clearcompany(entry)
+    assert [j["title"] for j in jobs] == ["Director 0", "Director 1", "Director 2"]
+    assert jobs[0]["url"] == "https://org.clearcompany.com/careers/jobs/id-0/apply"
+    assert jobs[0]["location"] == "Toronto Ontario"
+    assert "Lead" in jobs[0]["description"] and "<p>" not in jobs[0]["description"]
+    assert calls[0].startswith("https://careers-api.clearcompany.com/v1/site-123?")
+    assert "source=JB-1" in calls[0] and len(calls) == 2
+
+
+def test_clearcompany_reads_site_id_from_page(monkeypatch):
+    monkeypatch.setattr(portals, "http_text", lambda url: '<script data-site-id="537c5217-e515-0733-e43e-67091a4401b0">')
+    seen = []
+    monkeypatch.setattr(portals, "http_json", lambda url, payload=None: seen.append(url) or {"results": [], "totalCount": 0})
+    portals.fetch_clearcompany({**_entry("clearcompany"), "slug": "", "careers_url": "https://apply.clearcompany.com/org"})
+    assert "/v1/537c5217-e515-0733-e43e-67091a4401b0?" in seen[0]
