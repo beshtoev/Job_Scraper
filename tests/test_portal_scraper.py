@@ -477,3 +477,16 @@ def test_lighthouse_uses_applicant_place_only_when_location_blank(monkeypatch):
                                "careers_url": "https://jobs.lighthousehiring.ai/acme/11111111-1111-1111-1111-111111111111"})
     assert [j["location"] for j in jobs] == ["Remote, ON, Canada", "Toronto, ON, CA"]
     assert jobs[0]["is_remote"] is True
+
+
+def test_freshteam_spells_out_canada_so_ca_is_not_california(monkeypatch):
+    import portal_scraper as P
+    import scrape_jobs as S
+    feed = {"jobs": [{"id": 1, "title": "Finance Director", "branch_id": 7, "remote": False, "description": "<p>d</p>"},
+                     {"id": 2, "title": "Controller", "branch_id": 8, "remote": False, "description": "<p>d</p>"}],
+            "branches": [{"id": 7, "city": "Toronto", "state": None, "country_code": "CA"},
+                         {"id": 8, "city": "Austin", "state": "TX", "country_code": "US"}]}
+    monkeypatch.setattr(P, "http_json", lambda *a, **k: feed)
+    jobs = P.fetch_freshteam({"company": "Acme", "ats": "freshteam", "slug": "acme"})
+    assert [j["location"] for j in jobs] == ["Toronto, Canada", "Austin, TX, US"]
+    assert S.is_target_location(jobs[0]["location"])
