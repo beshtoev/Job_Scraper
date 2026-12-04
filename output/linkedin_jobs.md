@@ -1,28 +1,16 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-04 02:35 UTC*
+*Last updated: 2026-12-04 03:19 UTC*
 
-**6 new role(s)** since last run · 17 total in last 1h
+**3 new role(s)** since last run · 15 total in last 1h
 
-### [Director, Enterprise Machine Learning Frameworks & Operations](https://www.linkedin.com/jobs/view/4498267779/) — CIBC
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [Director, AI and Data Centre Sales](https://www.linkedin.com/jobs/view/4497365349/) — Bell
-- 📍 **Location:** Ottawa, Ontario, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [Director, AI and Data Centre Sales](https://www.linkedin.com/jobs/view/4497367284/) — Bell
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [Director, AI and Data Centre Sales](https://www.linkedin.com/jobs/view/4497378014/) — Bell
+### [AVP, Technology Lead - Digital](https://www.linkedin.com/jobs/view/4495747885/) — Sunlife Québec
 - 📍 **Location:** Montreal, Quebec, Canada
 - 🕒 **Posted:** 2026-12-04
 
-### [Sr. Director of Engineering](https://www.linkedin.com/jobs/view/4495743421/) — YPO
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-03
+### [AVP, Technology Lead - Digital](https://www.linkedin.com/jobs/view/4495760253/) — Sunlife
+- 📍 **Location:** Waterloo, Ontario, Canada
+- 🕒 **Posted:** 2026-12-04
 
-### [Senior Director, Insurance Fraud Strategy](https://www.linkedin.com/jobs/view/4498253305/) — RBC
+### [AVP, Technology Lead - Digital](https://www.linkedin.com/jobs/view/4495764095/) — Sunlife
 - 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-03
+- 🕒 **Posted:** 2026-12-04
