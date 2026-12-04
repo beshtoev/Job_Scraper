@@ -1,21 +1,33 @@
 # 🟦 Indeed — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-04 16:19 UTC*
+*Last updated: 2026-12-04 18:49 UTC*
 
-**3 new role(s)** since last run · 31 total in last 24h
+**5 new role(s)** since last run · 30 total in last 24h
 
-### [Executive Operations Lead, Office of the VP, Google Cloud Consulting](https://ca.indeed.com/viewjob?jk=b7a669effef28137) — Google
+### [Director, Business Development](https://ca.indeed.com/viewjob?jk=95b6ed50a463eefa) — FacilityOS
+- 📍 **Location:** North York, ON, CA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-04
+
+### [Director, the Dilawri Cardiovascular Institute - Regular Full-time - 2026-19508](https://ca.indeed.com/viewjob?jk=0087cf62da2ecf81) — Sunnybrook Health Sciences Centre
+- 📍 **Location:** Toronto, ON, CA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-03
+
+### [Director, Finance & Facilities](https://ca.indeed.com/viewjob?jk=f79ae58dd1cbce61) — Canadian Mental Health Association | York Region & South Simcoe
+- 📍 **Location:** Newmarket, ON, CA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-04
+
+### [Director - Financial Due Diligence](https://ca.indeed.com/viewjob?jk=f83314d5e1525067) — RSM
 - 📍 **Location:** Toronto, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-04
 
-### [Compliance Advisory Associate Director](https://ca.indeed.com/viewjob?jk=ede69f22f0d5d8b3) — Amgen
+### [Finance and Administration Director](https://ca.indeed.com/viewjob?jk=5d03bb604dead830) — Secure Shield Security
 - 📍 **Location:** Mississauga, ON, CA
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-03
-
-### [Director, Sustainability](https://ca.indeed.com/viewjob?jk=7224ca4e702670e5) — Brookfield Asset Management
-- 📍 **Location:** Toronto, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-04
