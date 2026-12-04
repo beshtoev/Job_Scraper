@@ -1,20 +1,9 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-04 13:47 UTC*
+*Last updated: 2026-12-04 14:35 UTC*
 
-**4 new role(s)** since last run · 18 total in last 1h
+**1 new role(s)** since last run · 8 total in last 1h
 
-### [Director, Regional Product Management](https://www.linkedin.com/jobs/view/4498164775/) — ServiceNow
-- 📍 **Location:** Vancouver, British Columbia, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [VP, Customer Success](https://www.linkedin.com/jobs/view/4497526445/) — Property Vista
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [Director, Global Marketing & Sales Enablement](https://www.linkedin.com/jobs/view/4497517513/) — Husky Technologies
-- 📍 **Location:** Bolton, Ontario, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [Senior Director, Database & Operations](https://www.linkedin.com/jobs/view/4490532872/) — McKesson
-- 📍 **Location:** Mississauga, Ontario, Canada
+### [VP, Global Customer Support](https://www.linkedin.com/jobs/view/4454450519/) — Clio
+- 📍 **Location:** Canada
+- 💰 **Salary:** $261,200 to $485,000
 - 🕒 **Posted:** 2026-12-04
