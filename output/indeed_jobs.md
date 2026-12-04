@@ -1,33 +1,33 @@
 # 🟦 Indeed — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-04 02:38 UTC*
+*Last updated: 2026-12-04 05:04 UTC*
 
-**5 new role(s)** since last run · 35 total in last 24h
+**5 new role(s)** since last run · 39 total in last 24h
 
-### [Senior Human Resources Director](https://ca.indeed.com/viewjob?jk=9c3b345ad784b464) — Steam Whistle Brewing
+### [Senior Director, IT Risk – Personal Banking and Digital Technology](https://ca.indeed.com/viewjob?jk=e8fc04d2230a9205) — RBC
+- 📍 **Location:** Toronto, ON, CA
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-03
+
+### [Vice President, Capital Markets Strategy](https://ca.indeed.com/viewjob?jk=2b8036b60a46470a) — RBC
 - 📍 **Location:** Toronto, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-03
 
-### [Director, Media Planning](https://ca.indeed.com/viewjob?jk=c738c41abc08882b) — WPP Media
-- 📍 **Location:** Toronto, ON, CA
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-03
-
-### [Executive Assistant to the Chief Corporate Affairs Officer](https://ca.indeed.com/viewjob?jk=42abf923b8649bab) — Skilled Trades Ontario
+### [Compliance Advisory Associate Director](https://ca.indeed.com/viewjob?jk=ede69f22f0d5d8b3) — Amgen
 - 📍 **Location:** Mississauga, ON, CA
 - **Work mode:** On-site
-- **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-03
 
-### [Director, Finance & Administration](https://ca.indeed.com/viewjob?jk=86dbc152cfa158cd) — talentforcegroup
-- 📍 **Location:** Markham, ON, CA
+### [Associate.Director, Information Technology (Hybrid)](https://ca.indeed.com/viewjob?jk=fe16dd1075bc29f1) — McMaster University
+- 📍 **Location:** Hamilton, ON, CA
 - **Work mode:** On-site
-- **Job type:** fulltime
+- **Job type:** parttime, fulltime
 - 🕒 **Posted:** 2026-12-03
 
-### [Associate Director, Commercial Operations](https://ca.indeed.com/viewjob?jk=b39f9555d0e2fc26) — KARL STORZ
-- 📍 **Location:** Mississauga, ON, CA
-- **Work mode:** On-site
+### [Head of Design and Engineering](https://ca.indeed.com/viewjob?jk=e826f21cd8b6350e) — The AES Group
+- 📍 **Location:** Vancouver, BC, CA
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-03
