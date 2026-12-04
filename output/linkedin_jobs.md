@@ -1,37 +1,30 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-04 00:55 UTC*
+*Last updated: 2026-12-04 01:35 UTC*
 
-**8 new role(s)** since last run · 17 total in last 1h
+**6 new role(s)** since last run · 18 total in last 1h
 
-### [Head, ALM Hedging Strategy](https://www.linkedin.com/jobs/view/4498256836/) — BMO
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $140,000.00 - $240,000.00
-- 🕒 **Posted:** 2026-12-04
-
-### [AVP, Technology Lead - Digital](https://www.linkedin.com/jobs/view/4495760253/) — Sunlife
-- 📍 **Location:** Waterloo, Ontario, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [AVP, Technology Lead - Digital](https://www.linkedin.com/jobs/view/4495747885/) — Sunlife Québec
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [AVP, Technology Lead - Digital](https://www.linkedin.com/jobs/view/4495764095/) — Sunlife
+### [Director - Governance & Client Account Management](https://www.linkedin.com/jobs/view/4485223044/) — International Financial Data Services (IFDS)
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-04
 
-### [Chief of Staff to the Managing Director](https://www.linkedin.com/jobs/view/4495760198/) — TAG Software Group
+### [Director Corporate Services](https://www.linkedin.com/jobs/view/4497355972/) — Ontario Association of Optometrists
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-04
+
+### [Director of People Operations, Systems & Governance](https://www.linkedin.com/jobs/view/4497369355/) — Tailscale
 - 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-04
 
-### [Regional Director - Dental Clinic Support](https://www.linkedin.com/jobs/view/4495726744/) — Passion Dental Group
+### [AVP, Regulatory Affairs & AI Governance](https://www.linkedin.com/jobs/view/4498215424/) — TD
 - 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $155,000 - $215,000
 - 🕒 **Posted:** 2026-12-03
 
-### [Director of Delivery](https://www.linkedin.com/jobs/view/4497348744/) — Space Dinosaurs
+### [Director, Risk Management](https://www.linkedin.com/jobs/view/4495739760/) — Mastercard
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $148,000 - $237,000
+- 🕒 **Posted:** 2026-12-03
+
+### [Associate Director, Data Platform Engineering](https://www.linkedin.com/jobs/view/4498253145/) — Clario
 - 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-03
-
-### [Head, Legal Information Management & Supervisor, Information Management](https://www.linkedin.com/jobs/view/4497345353/) — Canadian Security Intelligence Service (CSIS) | Service canadien du renseignement de sécurité (SCRS)
-- 📍 **Location:** Ottawa, Ontario, Canada
 - 🕒 **Posted:** 2026-12-03
