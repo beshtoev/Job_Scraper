@@ -1,37 +1,46 @@
 # Company Portals — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-04 05:15 UTC*
+*Last updated: 2026-12-04 08:20 UTC*
 
-**8 new role(s)** since last run · 1352 total in current portal openings
+**10 new role(s)** since last run · 1356 total in current portal openings
 
-### [Vice President, Growth and Acquisition Marketing](https://jobs.lever.co/jobgether/3cb1019e-12f3-4cb3-9997-dc99cdbaea5b) — Jobgether
+### [Group Account Director, Client Strategy](https://jobs.lever.co/jobgether/5f8c3176-bef7-461a-9c44-8c1ac98f95c3) — Jobgether
 - 📍 **Location:** Canada
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-04
 
-### [AVP, Regulatory Affairs & AI Governance](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/AVP--Regulatory-Affairs---AI-Governance_R_1504658) — TD
-- 📍 **Location:** Toronto, Ontario
+### [Media Director](https://jobs.lever.co/jobgether/ca075cb5-0700-4f8b-adce-d1157ad56ce6) — Jobgether
+- 📍 **Location:** Canada
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-04
+
+### [Planning Director, Estate & Financial Planning Services](https://sunlife.wd3.myworkdayjobs.com/en-US/Experienced-Jobs/job/Edmonton-Alberta/Planning-Director--Estate---Financial-Planning-Services_JR00130057) — Sun Life
+- 📍 **Location:** Edmonton, Alberta; Regina, Saskatchewan; Montreal, Quebec; Nova Scotia Telecommuters; New Brunswick Telecommuters; British Columbia Telecommuters; Winnipeg, Manitoba; Ontario Telecommuters
+- **Work mode:** Telecommute eligible
+- 🕒 **Posted:** 2026-12-01
+
+### [Director, Digital Marketing](https://sunlife.wd3.myworkdayjobs.com/en-US/Experienced-Jobs/job/Toronto-Ontario/Director--Digital-Marketing_JR00129616-1) — Sun Life
+- 📍 **Location:** Toronto, Ontario; Waterloo, Ontario
+- 🕒 **Posted:** 2026-11-24
+
+### [Director,  Consolidation Planning and Reporting](https://sunlife.wd3.myworkdayjobs.com/en-US/Experienced-Jobs/job/Toronto-Ontario/Director---Consolidation-Planning-and-Reporting_JR00129986) — Sun Life
+- 📍 **Location:** Toronto, Ontario; Sun Life Waterloo King
+- 🕒 **Posted:** 2026-11-20
+
+### [AVP, Technology Lead - Digital](https://sunlife.wd3.myworkdayjobs.com/en-US/Experienced-Jobs/job/Toronto-Ontario/AVP--Technology-Lead---Digital_JR00126372) — Sun Life
+- 📍 **Location:** Toronto, Ontario; Montreal, Quebec; Waterloo, Ontario
 - 🕒 **Posted:** 2026-12-03
 
-### [Associate Vice President, Compliance, Governance and Programs, TD Securities Canada](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Associate-Vice-President--Compliance--Governance-and-Programs--TD-Securities-Canada_R_1524351-1) — TD
-- 📍 **Location:** Toronto, Ontario
-- 🕒 **Posted:** 2026-11-27
-
-### [EXECUTIVE DIRECTOR](https://builtintoronto.com/job/executive-director/12820166) — Southbridge Care Homes
+### [Director, Enterprise Machine Learning Frameworks & Operations](https://builtintoronto.com/job/director-enterprise-machine-learning-frameworks-operations/12828286) — CIBC
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-04
 
-### [Director, eCommerce (21-month contract)](https://builtintoronto.com/job/director-ecommerce-21-month-contract/12819305) — Rakuten Kobo
+### [Director, Media Planning](https://builtintoronto.com/job/director-media-planning/12828249) — WPP
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-04
 
-### [Sr. Director of Engineering](https://builtintoronto.com/job/sr-director-engineering/12823291) — YPO
+### [Associate Director, Product Owner - Global Plasma Payments](https://builtintoronto.com/job/po-global-plasma-payments/12007937) — CSL
 - 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-04
 
-### [Director of People Operations, Systems & Governance](https://builtintoronto.com/job/director-people-operations-systems-governance/12822217) — Tailscale
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [Director, Channel Operations](https://builtintoronto.com/job/director-channel-operations/12591099) — 1Password
+### [Head, ALM Hedging Strategy](https://builtintoronto.com/job/head-alm-hedging-strategy/12827539) — BMO
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-04
