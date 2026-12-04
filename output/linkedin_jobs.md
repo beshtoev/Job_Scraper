@@ -1,28 +1,18 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-04 05:01 UTC*
+*Last updated: 2026-12-04 05:43 UTC*
 
-**5 new role(s)** since last run · 6 total in last 1h
+**3 new role(s)** since last run · 5 total in last 1h
 
-### [VP, Enterprise Data](https://www.linkedin.com/jobs/view/4497375875/) — Beem Credit Union
-- 📍 **Location:** Burnaby, British Columbia, Canada
-- 💰 **Salary:** $204,300 - $224,700
+### [Associate Director, Commercial Operations](https://www.linkedin.com/jobs/view/4498282805/) — KARL STORZ North America
+- 📍 **Location:** Mississauga, Ontario, Canada
+- 💰 **Salary:** $113,600.00/yr - $153,600.00/yr
 - 🕒 **Posted:** 2026-12-04
 
-### [VP, Products - Analytics](https://www.linkedin.com/jobs/view/4498279515/) — EarthDaily
-- 📍 **Location:** Vancouver, British Columbia, Canada
-- 💰 **Salary:** $190,000 - $250,000
+### [Director, Global Marketing & Sales Enablement](https://www.linkedin.com/jobs/view/4497399161/) — Husky Technologies
+- 📍 **Location:** Bolton, Ontario, Canada
+- 💰 **Salary:** $150,000.00 - 185,000.00
 - 🕒 **Posted:** 2026-12-04
 
-### [VP, Product and UX](https://www.linkedin.com/jobs/view/4498290003/) — Aha!
-- 📍 **Location:** Canada
-- 💰 **Salary:** $245,000-$320,000,
-- 🕒 **Posted:** 2026-12-04
-
-### [Director of Marketing - 12 Month Contract](https://www.linkedin.com/jobs/view/4498293114/) — Ratehub.ca
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $160,000 – $185,000
-- 🕒 **Posted:** 2026-12-04
-
-### [Senior Director, Operational Risk Management (Global Security)](https://www.linkedin.com/jobs/view/4498278508/) — RBC
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Sr Director, Business Strategy and Operations](https://www.linkedin.com/jobs/view/4481609816/) — Gilead Sciences
+- 📍 **Location:** Edmonton, Alberta, Canada
 - 🕒 **Posted:** 2026-12-04
