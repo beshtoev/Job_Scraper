@@ -1,50 +1,31 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-04 09:59 UTC*
+*Last updated: 2026-12-04 10:38 UTC*
 
-**11 new role(s)** since last run · 12 total in last 1h
+**6 new role(s)** since last run · 16 total in last 1h
 
-### [Senior Technology Director - Merchandise Planning](https://www.linkedin.com/jobs/view/4488900307/) — lululemon
-- 📍 **Location:** Vancouver, British Columbia, Canada
-- 💰 **Salary:** $230,300 - 302,300 annually
+### [Associate Director, Fund Onboarding & Accounting, Private Equity](https://www.linkedin.com/jobs/view/4489264866/) — MUFG Investor Services
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $76,730.00/yr - CA$112,537.00/yr
 - 🕒 **Posted:** 2026-12-04
 
-### [Director, Partnerships & Data Strategy (CA)](https://www.linkedin.com/jobs/view/4489257985/) — PointClickCare
-- 📍 **Location:** Canada
-- 💰 **Salary:** $171,000.00/yr - CA$213,000.00/yr
+### [Director, Practice Delivery and Innovation](https://www.linkedin.com/jobs/view/4463602362/) — McMillan LLP
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-04
 
-### [Director, Product Operations & Execution](https://www.linkedin.com/jobs/view/4490520348/) — Kinaxis
-- 📍 **Location:** Ottawa, Ontario, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [Director, Product Operations & Execution](https://www.linkedin.com/jobs/view/4490509940/) — Kinaxis
-- 📍 **Location:** Calgary, Alberta, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [Director, Mass Markets](https://www.linkedin.com/jobs/view/4489516163/) — Manulife
-- 📍 **Location:** Waterloo, Ontario, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [Director of Engineering](https://www.linkedin.com/jobs/view/4495795310/) — TAIRC
-- 📍 **Location:** Regional Municipality of York, Ontario, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [Director, Product Operations & Execution](https://www.linkedin.com/jobs/view/4490514660/) — Kinaxis
-- 📍 **Location:** Halifax, Nova Scotia, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [Director, Product Operations & Execution](https://www.linkedin.com/jobs/view/4490509939/) — Kinaxis
+### [Directeur.trice associé.e en technologie – Associate Director of Technology - Beenox](https://www.linkedin.com/jobs/view/4400904211/) — Activision
 - 📍 **Location:** Montreal, Quebec, Canada
 - 🕒 **Posted:** 2026-12-04
 
-### [Founding Head Of Growth Marketing](https://www.linkedin.com/jobs/view/4497397788/) — Eureka DevSecOps
-- 📍 **Location:** Vancouver, British Columbia, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [Senior Director, Developer Experience](https://www.linkedin.com/jobs/view/4472663366/) — Equinix
+### [Senior Director Applied Machine Learning](https://www.linkedin.com/jobs/view/4479441788/) — Equinix
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-04
 
-### [Director, Product Operations & Execution](https://www.linkedin.com/jobs/view/4490508909/) — Kinaxis
+### [Canada Chief Compliance Officer & MLRO](https://www.linkedin.com/jobs/view/4490524997/) — PayPal
 - 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $152,000.00 - $215,250.00
+- 🕒 **Posted:** 2026-12-04
+
+### [Director, Product Management, Sandboxes](https://www.linkedin.com/jobs/view/4490530491/) — Docker, Inc
+- 📍 **Location:** Canada
+- 💰 **Salary:** $280,000 - $315,000
 - 🕒 **Posted:** 2026-12-04
