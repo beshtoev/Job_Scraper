@@ -1,33 +1,22 @@
 # 🟦 Indeed — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-03 21:52 UTC*
+*Last updated: 2026-12-04 00:13 UTC*
 
-**5 new role(s)** since last run · 38 total in last 24h
+**3 new role(s)** since last run · 39 total in last 24h
 
-### [Director, Marketing – Lung Cancer](https://ca.indeed.com/viewjob?jk=8afd9191329f8cca) — AstraZeneca
+### [Assistant Vice President, Network Services Product Management](https://ca.indeed.com/viewjob?jk=6268406d5966e272) — TJX Canada
 - 📍 **Location:** Mississauga, ON, CA
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-03
-
-### [Chief of Staff to the Managing Director](https://ca.indeed.com/viewjob?jk=da3945f3bf16f4f2) — Valsoft
-- 📍 **Location:** Toronto, ON, CA
-- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-03
 
-### [Media Director](https://ca.indeed.com/viewjob?jk=8bb73b27bfa42e42) — Northern Commerce
-- 📍 **Location:** Toronto, ON, CA
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-03
-
-### [Director, Campaign Strategy and Engagement](https://ca.indeed.com/viewjob?jk=94f2cf8c2cda5ead) — Scarborough Health Network
-- 📍 **Location:** Scarborough, ON, CA
+### [Chief Financial Officer (CFO)](https://ca.indeed.com/viewjob?jk=897157f68bd8d53a) — DGC construction
+- 📍 **Location:** Concord, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-03
 
-### [Director, Sales Enablement](https://ca.indeed.com/viewjob?jk=6d1eadd41c796959) — Manulife
-- 📍 **Location:** Waterloo, ON, CA
+### [Senior Director, Canada Card Products & Solutions](https://ca.indeed.com/viewjob?jk=dfbef8a50f7773be) — Visa
+- 📍 **Location:** Toronto, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-02
+- 🕒 **Posted:** 2026-12-03
