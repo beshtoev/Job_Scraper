@@ -1,16 +1,24 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-03 23:33 UTC*
+*Last updated: 2026-12-04 00:11 UTC*
 
-**3 new role(s)** since last run · 8 total in last 1h
+**5 new role(s)** since last run · 12 total in last 1h
 
-### [Executive Director, Finance Transformation and Performance](https://www.linkedin.com/jobs/view/4497346417/) — Saskatchewan Health Authority
-- 📍 **Location:** Saskatoon, Saskatchewan, Canada
+### [Chief of Staff](https://www.linkedin.com/jobs/view/4497348741/) — Altis Labs
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-03
 
-### [Sr. Director of Engineering](https://www.linkedin.com/jobs/view/4495743421/) — YPO
+### [Director of Operations – Contract Services](https://www.linkedin.com/jobs/view/4497348079/) — Building Transformations
 - 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-03
 
-### [AVP, Regulatory Affairs & AI Governance](https://www.linkedin.com/jobs/view/4498215424/) — TD
+### [Sr Director, Business Strategy and Operations](https://www.linkedin.com/jobs/view/4481609816/) — Gilead Sciences
+- 📍 **Location:** Edmonton, Alberta, Canada
+- 🕒 **Posted:** 2026-12-03
+
+### [Senior Director, Redevelopment](https://www.linkedin.com/jobs/view/4496089681/) — University Health Network
 - 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-03
+
+### [Director, Home Charging and Rewards](https://www.linkedin.com/jobs/view/4498235868/) — ChargeLab
+- 📍 **Location:** Etobicoke, Ontario, Canada
 - 🕒 **Posted:** 2026-12-03
