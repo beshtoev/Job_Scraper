@@ -1,61 +1,48 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-05 19:39 UTC*
+*Last updated: 2026-12-05 20:20 UTC*
 
-**14 new role(s)** since last run · 24 total in last 1h
+**10 new role(s)** since last run · 24 total in last 1h
 
-### [Director of Sales & Partnerships](https://www.linkedin.com/jobs/view/4497751471/) — Gutsy AI
-- 📍 **Location:** Greater Toronto Area, Canada
+### [Head of Technology - Questbank](https://www.linkedin.com/jobs/view/4489858240/) — Questrade Financial Group
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-05
 
-### [Director of Strategic Accounts, AI Search (AEO and GEO) (Remote, Thunder Bay)](https://www.linkedin.com/jobs/view/4498909983/) — Blacksmith Agency
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [VP of Business Development, AI Search (AEO and GEO) (Remote, Moncton)](https://www.linkedin.com/jobs/view/4498922193/) — Blacksmith Agency
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [Regional Sales Director, AI Search (AEO and GEO) (Remote, Abbotsford)](https://www.linkedin.com/jobs/view/4498923123/) — Blacksmith Agency
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [Regional Sales Director, AI Search (AEO and GEO) (Remote, Laval)](https://www.linkedin.com/jobs/view/4498911929/) — Blacksmith Agency
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [Director of New Business, AI Search (AEO and GEO) (Remote, Kelowna)](https://www.linkedin.com/jobs/view/4498916757/) — Blacksmith Agency
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [Director of New Business, AI Search (AEO and GEO) (Remote, Surrey)](https://www.linkedin.com/jobs/view/4498922147/) — Blacksmith Agency
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [Head of Sales, AI Search (AEO and GEO) (Remote, Saskatoon)](https://www.linkedin.com/jobs/view/4498924056/) — Blacksmith Agency
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [Director of New Business, AI Search (AEO and GEO) (Remote, Saint John)](https://www.linkedin.com/jobs/view/4498914838/) — Blacksmith Agency
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [Director of New Business, AI Search (AEO and GEO) (Remote, Burnaby)](https://www.linkedin.com/jobs/view/4498922092/) — Blacksmith Agency
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [Senior Account Director, AI Search (AEO and GEO) (Remote, Montreal)](https://www.linkedin.com/jobs/view/4498915816/) — Blacksmith Agency
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [Principal Backend Engineer Vice President](https://www.linkedin.com/jobs/view/4480493324/) — Citi
+### [Sr. Developer SRE - Vice President](https://www.linkedin.com/jobs/view/4489871230/) — Citi
 - 📍 **Location:** Mississauga, Ontario, Canada
 - 💰 **Salary:** $120,800.00 - $170,800.00
 - 🕒 **Posted:** 2026-12-05
 
-### [Associate Director, Strategic Pursuits, Managed Services](https://www.linkedin.com/jobs/view/4472843500/) — EY
-- 📍 **Location:** Victoria, British Columbia, Canada
+### [Associate Director, Strategic Pursuits, Managed Services](https://www.linkedin.com/jobs/view/4472851102/) — EY
+- 📍 **Location:** Saint John, New Brunswick, Canada
+- 💰 **Salary:** $126,800 to $211,300
 - 🕒 **Posted:** 2026-12-05
 
-### [Associate Director, Strategic Pursuits, Managed Services](https://www.linkedin.com/jobs/view/4472852113/) — EY
-- 📍 **Location:** Dieppe, New Brunswick, Canada
+### [Managing Director, Financial Planning & Analysis](https://www.linkedin.com/jobs/view/4489809889/) — Questrade Financial Group
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-05
+
+### [Associate Director, Strategic Pursuits, Managed Services](https://www.linkedin.com/jobs/view/4472843499/) — EY
+- 📍 **Location:** Winnipeg, Manitoba, Canada
+- 💰 **Salary:** $126,800 to $211,300
+- 🕒 **Posted:** 2026-12-05
+
+### [Cyber Security Risk Director](https://www.linkedin.com/jobs/view/4472949744/) — Fidelity Canada
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-05
+
+### [Costing and Inventory Director](https://www.linkedin.com/jobs/view/4489820852/) — Olymel
+- 📍 **Location:** Boucherville, Quebec, Canada
+- 🕒 **Posted:** 2026-12-05
+
+### [VP Operations, Western Canada](https://www.linkedin.com/jobs/view/4463556495/) — FlatironDragados
+- 📍 **Location:** Richmond, British Columbia, Canada
+- 🕒 **Posted:** 2026-12-05
+
+### [Director & Team Leader, Cash Management](https://www.linkedin.com/jobs/view/4491021184/) — CIBC
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-05
+
+### [Vice President, Mergers and Acquisitions](https://www.linkedin.com/jobs/view/4480610747/) — Kroll
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $130,000 to $150,000
 - 🕒 **Posted:** 2026-12-05
