@@ -1,6 +1,8 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-05 22:11 UTC*
+*Last updated: 2026-12-05 22:35 UTC*
 
-**0 new role(s)** since last run · 1 total in last 1h
+**1 new role(s)** since last run · 2 total in last 1h
 
-No new roles since the last run.
+### [Director Total Rewards](https://www.linkedin.com/jobs/view/4497757802/) — Haystack
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-05

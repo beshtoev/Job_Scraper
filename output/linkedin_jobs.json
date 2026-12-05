@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-05 22:11 UTC",
-  "total": 1,
-  "new_count": 0,
+  "scraped_at": "2026-12-05 22:35 UTC",
+  "total": 2,
+  "new_count": 1,
   "jobs": [
     {
       "company": "TAIRC",
@@ -26,7 +26,56 @@
       "geo_confidence": "low",
       "geo_detail": "centre of Regional Municipality of York",
       "geo_version": 1
+    },
+    {
+      "company": "Haystack",
+      "title": "Director Total Rewards",
+      "location": "Canada",
+      "url": "https://www.linkedin.com/jobs/view/4497757802/",
+      "date_posted": "2026-12-05",
+      "salary": "",
+      "ats": "LinkedIn",
+      "description": "We're hiring on behalf of a Haystack partner!\n\nA fast-growing AI risk and compliance software company with over $300M in annual recurring revenue is looking for a Director, People Rewards to lead compensation, benefits and equity. The company offers a competitive salary and bonus.\n\nThe Role\n• Lead the global Total Rewards strategy, reporting to the CHRO\n• Own compensation programs, including salary structures, merit, bonus and promotion cycles\n• Lead global benefits strategy with brokers and vendors\n• Advise executives and the Board, and lead executive compensation\n• Lead and develop a specialist Total Rewards team\n\nWhat You'll Need\n• 10+ years of leadership experience in Total Rewards\n• Experience presenting to C-suite and preparing Board materials\n• Experience advising a Compensation Committee\n• Strong people leadership skills\n\nWhat's On Offer\n• A competitive salary and bonus\n• Fully remote\n• A monthly lifestyle allowance and comprehensive health coverage\n\nApply via Haystack today!\n\nShow more\n\nShow less\n\nSeniority level\n\nDirector\n\nEmployment type\n\nFull-time\n\nIndustries\n\nTechnology, Information and Internet",
+      "work_mode": "Remote",
+      "work_mode_evidence": "description",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (Canada-wide)",
+      "geo_city": "",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 399999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "only country stated",
+      "geo_version": 1
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "Haystack",
+      "title": "Director Total Rewards",
+      "location": "Canada",
+      "url": "https://www.linkedin.com/jobs/view/4497757802/",
+      "date_posted": "2026-12-05",
+      "salary": "",
+      "ats": "LinkedIn",
+      "description": "We're hiring on behalf of a Haystack partner!\n\nA fast-growing AI risk and compliance software company with over $300M in annual recurring revenue is looking for a Director, People Rewards to lead compensation, benefits and equity. The company offers a competitive salary and bonus.\n\nThe Role\n• Lead the global Total Rewards strategy, reporting to the CHRO\n• Own compensation programs, including salary structures, merit, bonus and promotion cycles\n• Lead global benefits strategy with brokers and vendors\n• Advise executives and the Board, and lead executive compensation\n• Lead and develop a specialist Total Rewards team\n\nWhat You'll Need\n• 10+ years of leadership experience in Total Rewards\n• Experience presenting to C-suite and preparing Board materials\n• Experience advising a Compensation Committee\n• Strong people leadership skills\n\nWhat's On Offer\n• A competitive salary and bonus\n• Fully remote\n• A monthly lifestyle allowance and comprehensive health coverage\n\nApply via Haystack today!\n\nShow more\n\nShow less\n\nSeniority level\n\nDirector\n\nEmployment type\n\nFull-time\n\nIndustries\n\nTechnology, Information and Internet",
+      "work_mode": "Remote",
+      "work_mode_evidence": "description",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (Canada-wide)",
+      "geo_city": "",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 399999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "only country stated",
+      "geo_version": 1
+    }
+  ]
 }
