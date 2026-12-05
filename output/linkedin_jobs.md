@@ -1,13 +1,26 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-05 15:35 UTC*
+*Last updated: 2026-12-05 16:16 UTC*
 
-**2 new role(s)** since last run · 6 total in last 1h
+**5 new role(s)** since last run · 7 total in last 1h
 
-### [Head of Immunology Canada](https://www.linkedin.com/jobs/view/4491006674/) — UCB
-- 📍 **Location:** Oakville, Ontario, Canada
-- 💰 **Salary:** $174,000 - 229,000
+### [Head of Product - Personal Banking](https://www.linkedin.com/jobs/view/4463903673/) — Mercury
+- 📍 **Location:** Canada
+- 💰 **Salary:** $289,700—$362,100 USD
 - 🕒 **Posted:** 2026-12-05
 
-### [VP - Capital Partnerships, Energy](https://www.linkedin.com/jobs/view/4459146565/) — Brookfield
+### [Director of Finance And Operations](https://www.linkedin.com/jobs/view/4496134459/) — Conestoga College
+- 📍 **Location:** Ancaster, Ontario, Canada
+- 🕒 **Posted:** 2026-12-05
+
+### [Senior Director, Product Marketing](https://www.linkedin.com/jobs/view/4489845054/) — Varicent
 - 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-05
+
+### [Responsable Programme du Control de la gestion du Changement / Head of Programme Control Change Management](https://www.linkedin.com/jobs/view/4452896944/) — Airbus Aircraft
+- 📍 **Location:** Montreal, Quebec, Canada
+- 🕒 **Posted:** 2026-12-05
+
+### [Director, Compliance & Ethics](https://www.linkedin.com/jobs/view/4482720440/) — McKesson
+- 📍 **Location:** Mississauga, Ontario, Canada
+- 💰 **Salary:** $126,900 - $169,200
 - 🕒 **Posted:** 2026-12-05
