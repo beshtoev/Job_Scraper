@@ -1,47 +1,70 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-05 04:33 UTC*
+*Last updated: 2026-12-05 05:18 UTC*
 
-**10 new role(s)** since last run · 41 total in last 1h
+**16 new role(s)** since last run · 49 total in last 1h
 
-### [Director, Revenue Operations](https://www.linkedin.com/jobs/view/4498834268/) — Motion Recruitment
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $155,000.00/yr - $180,000.00/yr
-- 🕒 **Posted:** 2026-12-05
-
-### [Regional Director - Dental Clinic Support](https://www.linkedin.com/jobs/view/4495726744/) — Passion Dental Group
+### [Delivery Director - GFT](https://www.linkedin.com/jobs/view/4498856424/) — RBC
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-05
 
-### [Chief Financial Officer](https://www.linkedin.com/jobs/view/4488036160/) — GlassRatner Canada
-- 📍 **Location:** Ontario, Canada
+### [Director - Governance & Client Account Management](https://www.linkedin.com/jobs/view/4485223044/) — International Financial Data Services (IFDS)
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-05
+
+### [Vice-President Consulting Services (Financial Services)](https://www.linkedin.com/jobs/view/4498869427/) — CGI
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-05
+
+### [Senior Director, Go-to-Market and Growth Strategy](https://www.linkedin.com/jobs/view/4497550293/) — Autodesk
+- 📍 **Location:** Greater Toronto Area, Canada
 - 🕒 **Posted:** 2026-12-04
 
-### [Business Unit Director, Surgical](https://www.linkedin.com/jobs/view/4498566803/) — KARL STORZ North America
-- 📍 **Location:** Mississauga, Ontario, Canada
+### [Vice President of Manufacturing and Supply Chain](https://www.linkedin.com/jobs/view/4497573905/) — Envent
+- 📍 **Location:** Calgary, Alberta, Canada
 - 🕒 **Posted:** 2026-12-04
 
-### [Director of Operational Excellence](https://www.linkedin.com/jobs/view/4498584133/) — Summit Search Group
-- 📍 **Location:** Winnipeg, Manitoba, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [Everhealth - Head of Behavioral Health](https://www.linkedin.com/jobs/view/4498591450/) — EverCommerce
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [Executive Director, Customer & Commercial Development](https://www.linkedin.com/jobs/view/4497591225/) — Toronto Pearson International Airport
+### [SVP Digital Marketing](https://www.linkedin.com/jobs/view/4496137628/) — OpenText
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-04
 
-### [Vice President of Sales](https://www.linkedin.com/jobs/view/4497560904/) — MacDonald Search Group
+### [SVP Digital Marketing](https://www.linkedin.com/jobs/view/4496145368/) — OpenText
 - 📍 **Location:** Mississauga, Ontario, Canada
-- 💰 **Salary:** $250,000.00/yr - CA$270,000.00/yr
 - 🕒 **Posted:** 2026-12-04
 
-### [Director, Business Intelligence](https://www.linkedin.com/jobs/view/4498816648/) — Viral Nation
+### [SVP Digital Marketing](https://www.linkedin.com/jobs/view/4496140560/) — OpenText
+- 📍 **Location:** Richmond Hill, Ontario, Canada
+- 🕒 **Posted:** 2026-12-04
+
+### [SVP Digital Marketing](https://www.linkedin.com/jobs/view/4496145367/) — OpenText
+- 📍 **Location:** Waterloo, Ontario, Canada
+- 🕒 **Posted:** 2026-12-04
+
+### [Technical Director IS Business Enablement, Products & Innovation](https://www.linkedin.com/jobs/view/4434583955/) — Fidelity Canada
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $150,000 - $170,000
 - 🕒 **Posted:** 2026-12-04
 
-### [Vice President of Sales](https://www.linkedin.com/jobs/view/4497551610/) — Godspeed Group
-- 📍 **Location:** Brantford, Ontario, Canada
+### [Technical Director IS Business Enablement, Client Experience](https://www.linkedin.com/jobs/view/4434590797/) — Fidelity Canada
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-04
+
+### [Senior Director Software Engineer](https://www.linkedin.com/jobs/view/4482419786/) — Broadridge
+- 📍 **Location:** Markham, Ontario, Canada
+- 🕒 **Posted:** 2026-12-04
+
+### [Director Systems](https://www.linkedin.com/jobs/view/4498598802/) — Fathom Talent Group
+- 📍 **Location:** Markham, Ontario, Canada
+- 🕒 **Posted:** 2026-12-04
+
+### [Director - Technical Transformation](https://www.linkedin.com/jobs/view/4498587388/) — Fujitsu
+- 📍 **Location:** Québec, Quebec, Canada
+- 💰 **Salary:** $143,000 to $192,080
+- 🕒 **Posted:** 2026-12-04
+
+### [Client & Product Transformation | AVP to EVP](https://www.linkedin.com/jobs/view/4496154178/) — Hays
+- 📍 **Location:** Halifax, Nova Scotia, Canada
+- 🕒 **Posted:** 2026-12-04
+
+### [Director - Product Management](https://www.linkedin.com/jobs/view/4498582486/) — Fujitsu
+- 📍 **Location:** Québec, Quebec, Canada
+- 💰 **Salary:** $143,000 to $192,080
 - 🕒 **Posted:** 2026-12-04
