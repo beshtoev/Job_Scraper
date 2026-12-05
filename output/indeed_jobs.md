@@ -1,15 +1,15 @@
 # 🟦 Indeed — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-05 02:13 UTC*
+*Last updated: 2026-12-05 04:35 UTC*
 
-**2 new role(s)** since last run · 38 total in last 24h
+**2 new role(s)** since last run · 34 total in last 24h
 
-### [Content Strategy Leader](https://ca.indeed.com/viewjob?jk=f6d603a04f20c626) — Gusto
+### [Vice-President, Intellectual Property (VP IP)](https://ca.indeed.com/viewjob?jk=c55fd1d2085db159) — CGI
 - 📍 **Location:** Toronto, ON, CA
-- **Work mode:** Remote in-state eligible
+- **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-04
 
-### [Associate Director, RECYCLEAN](https://ca.indeed.com/viewjob?jk=22aef78128304dba) — University of Toronto
+### [Oracle ERP Program Director](https://ca.indeed.com/viewjob?jk=ed94901db6505e7d) — PwC Canada
 - 📍 **Location:** Toronto, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime

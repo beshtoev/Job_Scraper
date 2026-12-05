@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-05 04:33 UTC",
+  "updated_at": "2026-12-05 04:35 UTC",
   "jobs": [
+    {
+      "company": "CGI",
+      "title": "Vice-President, Intellectual Property (VP IP)",
+      "location": "Toronto, ON, CA",
+      "url": "https://ca.indeed.com/viewjob?jk=c55fd1d2085db159",
+      "direct_url": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-1828&BRID=1355817&sbdid=936",
+      "company_url": "https://ca.indeed.com/cmp/CGI",
+      "date_posted": "2026-12-04",
+      "description": "CGI is seeking an accomplished financial services executive to drive the growth, market positioning and strategic development of its Wealth \\& Asset Management business.  \n\n  \n\nThis executive leadership opportunity is designed for an industry leader who combines deep wealth and asset management expertise, established executive relationships, commercial acumen and a strong understanding of the evolving financial services landscape.  \n\n  \n\nAs Vice\\-President, you will play a pivotal role in shaping CGI's market strategy, expanding its industry presence and accelerating business growth across its intellectual property, business process services, systems integration and consulting capabilities.  \n\n  \n\nActing as a trusted advisor to senior financial services executives, you will connect industry challenges and emerging market opportunities with CGI's technology, consulting, operational and innovation capabilities to deliver measurable business outcomes.  \n\n  \n\nThis role extends beyond traditional business development. It offers the opportunity to influence CGI's strategic direction within the wealth and asset management sector, strengthen its competitive positioning, develop long\\-term client partnerships and shape the next generation of industry solutions.  \n\n  \n\nWorking collaboratively with CGI's executive leadership, industry experts, product leaders, consulting practices and delivery teams, you will translate market insights into sustainable business growth and differentiated client value.\n\n**Your future duties and responsibilities**\n\n* Market strategy and business growth: Define and execute CGI's market development strategy for Wealth \\& Asset Management, identifying growth opportunities, priority market segments, strategic accounts and emerging business needs. Drive sustainable business and sales growth across CGI's portfolio of capabilities.\n* Executive client relationships: Establish, strengthen and nurture trusted relationships with C\\-suite executives and senior decision\\-makers across wealth management firms, asset managers, banks, investment dealers, trust companies, pension organizations and fund service providers.\n* Industry leadership and market presence: Serve as a recognized industry leader and ambassador for CGI. Strengthen CGI's brand, visibility and credibility through executive engagement, industry events, strategic discussions and thought leadership.\n* Commercial leadership and business development: Lead and develop business development resources, oversee strategic opportunities and partner with account teams to qualify pursuits, shape commercial strategies, develop compelling value propositions and support complex negotiations.\n* Integrated business development: Drive cross\\-selling opportunities across CGI's intellectual property, business process outsourcing, systems integration and consulting services, connecting complementary capabilities to address complex client challenges.\n* Business and technology transformation: Guide the development of business\\-led solutions across investment operations, fund accounting, transfer agency, securities processing, reconciliations, registered plans, pension administration, client servicing, payments, data and reporting. Leverage AI, automation, cloud, digital platforms and managed services to deliver measurable improvements.\n* Intellectual property and solution innovation: Identify emerging market needs and opportunities for CGI's proprietary solutions. Collaborate with product leaders and technology teams to influence solution roadmaps, develop investment cases and support the commercialization of differentiated offerings.\n* Strategic partnerships: Develop and strengthen relationships with relevant technology providers and industry partners to expand CGI's capabilities, enhance its competitive positioning and create new market opportunities.\n* Executive and organizational leadership: Bring together industry experts, business development, consulting, product, architecture, technology, operations and delivery teams around shared strategic objectives. Foster collaboration, accountability and a client\\-centric approach to business growth.\n* Business performance and execution: Maintain accountability for market development, sales growth, strategic pursuits and client relationship development. Partner with operational and delivery leaders to ensure business opportunities translate into successful execution and measurable client outcomes.\n\n**Required qualifications to be successful in this role**\n\n* Significant executive or senior leadership experience within wealth management, asset management, investment services or related financial services environments.\n* Deep understanding of the wealth and asset management ecosystem, including its business models, investment operations, regulatory environment and evolving competitive landscape.\n* Demonstrated track record of driving business growth, market development and strategic commercial initiatives.\n* Established executive\\-level relationships within the financial services industry and demonstrated ability to engage, influence and advise senior decision\\-makers.\n* Experience developing and executing market strategies, identifying commercial opportunities and leading complex business development initiatives.\n* Strong understanding of financial services technology, investment platforms, proprietary software solutions, business process services and consulting capabilities.\n* Demonstrated ability to translate complex industry challenges into actionable business strategies, technology\\-enabled solutions and compelling client value propositions.\n* Experience leading teams and influencing multidisciplinary stakeholders within a complex organizational environment.\n* Understanding of emerging technologies, including artificial intelligence, automation, cloud computing and data\\-driven transformation, and their application within financial services.\n* Strong executive communication, presentation, neg",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed",
+      "first_seen": "2026-12-05T04:35:24Z",
+      "work_mode": "On-site",
+      "work_mode_evidence": "description",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
     {
       "company": "Motion Recruitment",
       "title": "Director, Revenue Operations",
@@ -1679,11 +1712,13 @@
       "geo_version": 1,
       "salary": "$197,000 - $247,000",
       "duplicate_urls": [
+        "https://ca.indeed.com/viewjob?jk=ed94901db6505e7d",
         "https://www.linkedin.com/jobs/view/4498831509/",
         "https://www.linkedin.com/jobs/view/4498836446/",
         "https://www.linkedin.com/jobs/view/4498838407/",
         "https://www.linkedin.com/jobs/view/4498845235/"
-      ]
+      ],
+      "job_type": "fulltime"
     },
     {
       "company": "JPMorganChase",
