@@ -1,35 +1,30 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-05 14:30 UTC*
+*Last updated: 2026-12-05 15:11 UTC*
 
-**7 new role(s)** since last run · 15 total in last 1h
+**6 new role(s)** since last run · 8 total in last 1h
 
-### [Director - Product Management B2B](https://www.linkedin.com/jobs/view/4456786781/) — Staples Canada
-- 📍 **Location:** Richmond Hill, Ontario, Canada
-- 💰 **Salary:** $140,000.00/yr - CA$190,000.00/yr
+### [Director - Global AI Risk Management](https://www.linkedin.com/jobs/view/4489584556/) — Scotiabank
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-05
 
-### [Director, Application Delivery & Support](https://www.linkedin.com/jobs/view/4480067245/) — CAA Club Group
-- 📍 **Location:** Vaughan, Ontario, Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [Chief Executive Officer](https://www.linkedin.com/jobs/view/4464178327/) — MNP Executive Search & Professional Recruitment
-- 📍 **Location:** British Columbia, Canada
-- 💰 **Salary:** $125,000 – $150,000/annum
-- 🕒 **Posted:** 2026-12-05
-
-### [Director, Human Resources Business Partner](https://www.linkedin.com/jobs/view/4498895811/) — L3Harris Technologies
-- 📍 **Location:** Waterdown, Ontario, Canada
-- 💰 **Salary:** $175,000-205,000/yr
-- 🕒 **Posted:** 2026-12-05
-
-### [Power Services Director](https://www.linkedin.com/jobs/view/4474346617/) — Graham
+### [Category Director, Drinks & Cannabis](https://www.linkedin.com/jobs/view/4481184759/) — Calgary Co-op
 - 📍 **Location:** Calgary, Alberta, Canada
 - 🕒 **Posted:** 2026-12-05
 
-### [Director, Canadian Tax](https://www.linkedin.com/jobs/view/4487871203/) — Sunlife
-- 📍 **Location:** Kitchener, Ontario, Canada
+### [Director, Client Enablement Analytics](https://www.linkedin.com/jobs/view/4491012163/) — BMO Capital Markets
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-05
 
-### [Director, Canadian Tax](https://www.linkedin.com/jobs/view/4487868358/) — Sunlife
-- 📍 **Location:** Waterloo, Ontario, Canada
+### [Business Development Director - Hyperscaler Clients - Americas Region](https://www.linkedin.com/jobs/view/4444136302/) — Arcadis
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 💰 **Salary:** $186,000 - $213,900 USD
+- 🕒 **Posted:** 2026-12-05
+
+### [Head of Product - Personal Banking](https://www.linkedin.com/jobs/view/4463903673/) — Mercury
+- 📍 **Location:** Canada
+- 💰 **Salary:** $289,700—$362,100 USD
+- 🕒 **Posted:** 2026-12-05
+
+### [Senior MSSQL/Sybase Database Administrator – VP](https://www.linkedin.com/jobs/view/4464262000/) — BNP Paribas
+- 📍 **Location:** Montreal, Quebec, Canada
 - 🕒 **Posted:** 2026-12-05
