@@ -1,52 +1,57 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-05 11:31 UTC*
+*Last updated: 2026-12-05 12:09 UTC*
 
-**11 new role(s)** since last run · 13 total in last 1h
+**12 new role(s)** since last run · 20 total in last 1h
 
-### [Chief Artificial Intelligence Architect](https://www.linkedin.com/jobs/view/4497742105/) — National Bank of Canada
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [Director, Product Portfolio Management](https://www.linkedin.com/jobs/view/4481617016/) — Thomson Reuters
+### [Citi Services Partnerships and Innovation SVP](https://www.linkedin.com/jobs/view/4497734717/) — Citi
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $181,400 USD - $337,000 USD
+- 💰 **Salary:** $141,600.00 - $212,400.00
 - 🕒 **Posted:** 2026-12-05
 
-### [Digital Payments and Tokenized Assets Leader](https://www.linkedin.com/jobs/view/4497724812/) — National Bank of Canada
-- 📍 **Location:** Montreal, Quebec, Canada
+### [Senior Director, Revenue Enablement](https://www.linkedin.com/jobs/view/4490750060/) — Seequent
+- 📍 **Location:** Vancouver, British Columbia, Canada
 - 🕒 **Posted:** 2026-12-05
 
-### [Senior Director, Brand Marketing](https://www.linkedin.com/jobs/view/4482797139/) — CoLab
-- 📍 **Location:** Canada
+### [Associate Director, Vendor Management - Remote](https://www.linkedin.com/jobs/view/4464493710/) — NTT DATA North America
+- 📍 **Location:** Burnaby, British Columbia, Canada
+- 💰 **Salary:** $90,825-$166,525
 - 🕒 **Posted:** 2026-12-05
 
-### [Executive Director, Financial Services](https://www.linkedin.com/jobs/view/4497735657/) — Interlake-Eastern Regional Health Authority
-- 📍 **Location:** Selkirk, Manitoba, Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [Executive Director, Enterprise Core Services](https://www.linkedin.com/jobs/view/4491035490/) — KPMG Canada
-- 📍 **Location:** Kelowna, British Columbia, Canada
-- 💰 **Salary:** $125,000 to $175,000
-- 🕒 **Posted:** 2026-12-05
-
-### [Executive Director, Enterprise Core Services](https://www.linkedin.com/jobs/view/4491025950/) — KPMG Canada
-- 📍 **Location:** Vernon, British Columbia, Canada
-- 💰 **Salary:** $125,000 to $175,000
-- 🕒 **Posted:** 2026-12-05
-
-### [Associate Director, Solution Design](https://www.linkedin.com/jobs/view/4497728778/) — Syneos Health Commercial Solutions
-- 📍 **Location:** Winnipeg, Manitoba, Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [Associate Director, Solution Design](https://www.linkedin.com/jobs/view/4497741234/) — Syneos Health Commercial Solutions
-- 📍 **Location:** Ottawa, Ontario, Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [Global Sales & Marketing Content Director](https://www.linkedin.com/jobs/view/4497737255/) — Arcadis
+### [Associate Director, Solution Design](https://www.linkedin.com/jobs/view/4497731669/) — Syneos Health Commercial Solutions
 - 📍 **Location:** Calgary, Alberta, Canada
+- 🕒 **Posted:** 2026-12-05
+
+### [Associate Director, Solution Design](https://www.linkedin.com/jobs/view/4497736462/) — Syneos Health Commercial Solutions
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-05
+
+### [Global Sales & Marketing Content Director](https://www.linkedin.com/jobs/view/4497730679/) — Arcadis
+- 📍 **Location:** Toronto, Ontario, Canada
 - 💰 **Salary:** $124,000 - $178,250 USD
 - 🕒 **Posted:** 2026-12-05
 
-### [Global Sales & Marketing Content Director](https://www.linkedin.com/jobs/view/4497739247/) — Arcadis
-- 📍 **Location:** Vancouver, British Columbia, Canada
+### [Global Sales & Marketing Content Director](https://www.linkedin.com/jobs/view/4497726889/) — Arcadis
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $124,000 - $178,250 USD
+- 🕒 **Posted:** 2026-12-05
+
+### [Director, Global Marketing & Sales Enablement](https://www.linkedin.com/jobs/view/4497744356/) — Husky Technologies
+- 📍 **Location:** Bolton, Ontario, Canada
+- 💰 **Salary:** $150,000.00 - 185,000.00
+- 🕒 **Posted:** 2026-12-05
+
+### [Compliance Advisory Associate Director](https://www.linkedin.com/jobs/view/4498893561/) — Amgen
+- 📍 **Location:** Mississauga, Ontario, Canada
+- 🕒 **Posted:** 2026-12-05
+
+### [Senior Director, People Operations](https://www.linkedin.com/jobs/view/4485760953/) — Boldr
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-05
+
+### [Delivery Director Alliance](https://www.linkedin.com/jobs/view/4455953923/) — Mace
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-05
+
+### [Director, Canadian Tax](https://www.linkedin.com/jobs/view/4487871203/) — Sunlife
+- 📍 **Location:** Kitchener, Ontario, Canada
 - 🕒 **Posted:** 2026-12-05
