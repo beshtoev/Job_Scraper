@@ -1,29 +1,33 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-05 17:09 UTC*
+*Last updated: 2026-12-05 18:02 UTC*
 
-**6 new role(s)** since last run · 9 total in last 1h
+**7 new role(s)** since last run · 10 total in last 1h
 
-### [Sr. Director, AI Engineer](https://www.linkedin.com/jobs/view/4498905684/) — Capital One
+### [Director of Business Operations](https://www.linkedin.com/jobs/view/4497761245/) — RevWhisper
+- 📍 **Location:** Hamilton, Ontario, Canada
+- 🕒 **Posted:** 2026-12-05
+
+### [Director, Architecture](https://www.linkedin.com/jobs/view/4488994772/) — Fidelity Canada
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-05
 
-### [Head of Technology - Questbank](https://www.linkedin.com/jobs/view/4489858240/) — Questrade Financial Group
+### [Associate or Vice President Full Stack Engineer](https://www.linkedin.com/jobs/view/4454592851/) — BMO Capital Markets
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-05
 
-### [Sr. Developer SRE - Vice President](https://www.linkedin.com/jobs/view/4489871230/) — Citi
-- 📍 **Location:** Mississauga, Ontario, Canada
-- 💰 **Salary:** $120,800.00 - $170,800.00
+### [Costing and Inventory Director](https://www.linkedin.com/jobs/view/4489820852/) — Olymel
+- 📍 **Location:** Boucherville, Quebec, Canada
 - 🕒 **Posted:** 2026-12-05
 
-### [Managing Director, Financial Planning & Analysis](https://www.linkedin.com/jobs/view/4489809889/) — Questrade Financial Group
+### [Head of Growth & Marketing](https://www.linkedin.com/jobs/view/4497761224/) — PheedLoop
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-05
 
-### [Director, Financial Planning & Analysis (FP&A)](https://www.linkedin.com/jobs/view/4489823546/) — Questrade Financial Group
+### [Head of Product, Questrade Experience Platform](https://www.linkedin.com/jobs/view/4489857267/) — Questrade Financial Group
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-05
 
-### [Interim Vice President, Finance & Operation](https://www.linkedin.com/jobs/view/4497765006/) — LHH Knightsbridge
-- 📍 **Location:** Canada
+### [Product Chief of Staff](https://www.linkedin.com/jobs/view/4489860588/) — Corpay
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $170,000-200,000
 - 🕒 **Posted:** 2026-12-05
