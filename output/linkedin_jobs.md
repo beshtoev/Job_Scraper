@@ -1,26 +1,29 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-05 16:16 UTC*
+*Last updated: 2026-12-05 17:09 UTC*
 
-**5 new role(s)** since last run · 7 total in last 1h
+**6 new role(s)** since last run · 9 total in last 1h
 
-### [Head of Product - Personal Banking](https://www.linkedin.com/jobs/view/4463903673/) — Mercury
-- 📍 **Location:** Canada
-- 💰 **Salary:** $289,700—$362,100 USD
-- 🕒 **Posted:** 2026-12-05
-
-### [Director of Finance And Operations](https://www.linkedin.com/jobs/view/4496134459/) — Conestoga College
-- 📍 **Location:** Ancaster, Ontario, Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [Senior Director, Product Marketing](https://www.linkedin.com/jobs/view/4489845054/) — Varicent
+### [Sr. Director, AI Engineer](https://www.linkedin.com/jobs/view/4498905684/) — Capital One
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-05
 
-### [Responsable Programme du Control de la gestion du Changement / Head of Programme Control Change Management](https://www.linkedin.com/jobs/view/4452896944/) — Airbus Aircraft
-- 📍 **Location:** Montreal, Quebec, Canada
+### [Head of Technology - Questbank](https://www.linkedin.com/jobs/view/4489858240/) — Questrade Financial Group
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-05
 
-### [Director, Compliance & Ethics](https://www.linkedin.com/jobs/view/4482720440/) — McKesson
+### [Sr. Developer SRE - Vice President](https://www.linkedin.com/jobs/view/4489871230/) — Citi
 - 📍 **Location:** Mississauga, Ontario, Canada
-- 💰 **Salary:** $126,900 - $169,200
+- 💰 **Salary:** $120,800.00 - $170,800.00
+- 🕒 **Posted:** 2026-12-05
+
+### [Managing Director, Financial Planning & Analysis](https://www.linkedin.com/jobs/view/4489809889/) — Questrade Financial Group
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-05
+
+### [Director, Financial Planning & Analysis (FP&A)](https://www.linkedin.com/jobs/view/4489823546/) — Questrade Financial Group
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-05
+
+### [Interim Vice President, Finance & Operation](https://www.linkedin.com/jobs/view/4497765006/) — LHH Knightsbridge
+- 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-05
