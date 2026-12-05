@@ -1,70 +1,56 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-05 05:18 UTC*
+*Last updated: 2026-12-05 06:03 UTC*
 
-**16 new role(s)** since last run · 49 total in last 1h
+**12 new role(s)** since last run · 39 total in last 1h
 
-### [Delivery Director - GFT](https://www.linkedin.com/jobs/view/4498856424/) — RBC
+### [Oracle ERP Program Director](https://www.linkedin.com/jobs/view/4498838407/) — PwC Canada
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 💰 **Salary:** $197,000 - $247,000
+- 🕒 **Posted:** 2026-12-05
+
+### [Director, Oracle ERP Product Management](https://www.linkedin.com/jobs/view/4492517387/) — Tru Cooperative Bank
+- 📍 **Location:** Langley, British Columbia, Canada
+- 💰 **Salary:** $120,000.00/yr - $153,800.00/yr
+- 🕒 **Posted:** 2026-12-05
+
+### [Director, Chapter Lead, Mass Market](https://www.linkedin.com/jobs/view/4498834437/) — CIBC
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-05
 
-### [Director - Governance & Client Account Management](https://www.linkedin.com/jobs/view/4485223044/) — International Financial Data Services (IFDS)
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Senior Director of Data](https://www.linkedin.com/jobs/view/4498826930/) — Cover Genius
+- 📍 **Location:** Vancouver, British Columbia, Canada
 - 🕒 **Posted:** 2026-12-05
 
-### [Vice-President Consulting Services (Financial Services)](https://www.linkedin.com/jobs/view/4498869427/) — CGI
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [Senior Director, Go-to-Market and Growth Strategy](https://www.linkedin.com/jobs/view/4497550293/) — Autodesk
-- 📍 **Location:** Greater Toronto Area, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [Vice President of Manufacturing and Supply Chain](https://www.linkedin.com/jobs/view/4497573905/) — Envent
-- 📍 **Location:** Calgary, Alberta, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [SVP Digital Marketing](https://www.linkedin.com/jobs/view/4496137628/) — OpenText
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [SVP Digital Marketing](https://www.linkedin.com/jobs/view/4496145368/) — OpenText
-- 📍 **Location:** Mississauga, Ontario, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [SVP Digital Marketing](https://www.linkedin.com/jobs/view/4496140560/) — OpenText
-- 📍 **Location:** Richmond Hill, Ontario, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [SVP Digital Marketing](https://www.linkedin.com/jobs/view/4496145367/) — OpenText
+### [Director, Product Strategy and Adoption](https://www.linkedin.com/jobs/view/4497705128/) — Sunlife
 - 📍 **Location:** Waterloo, Ontario, Canada
-- 🕒 **Posted:** 2026-12-04
+- 🕒 **Posted:** 2026-12-05
 
-### [Technical Director IS Business Enablement, Products & Innovation](https://www.linkedin.com/jobs/view/4434583955/) — Fidelity Canada
+### [Director, Product Strategy and Adoption](https://www.linkedin.com/jobs/view/4497586990/) — Sunlife
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-05
+
+### [Director, TFM Portfolio Management, Risk & Total Fund Management Technology](https://www.linkedin.com/jobs/view/4496127596/) — CPP Investments | Investissements RPC
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-04
 
-### [Technical Director IS Business Enablement, Client Experience](https://www.linkedin.com/jobs/view/4434590797/) — Fidelity Canada
+### [Director, Business Intelligence](https://www.linkedin.com/jobs/view/4498816648/) — Viral Nation
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-04
 
-### [Senior Director Software Engineer](https://www.linkedin.com/jobs/view/4482419786/) — Broadridge
-- 📍 **Location:** Markham, Ontario, Canada
+### [Director, CX Analytics & Insights](https://www.linkedin.com/jobs/view/4498827452/) — Element Fleet Management
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $133,400-$183,400 annually
 - 🕒 **Posted:** 2026-12-04
 
-### [Director Systems](https://www.linkedin.com/jobs/view/4498598802/) — Fathom Talent Group
-- 📍 **Location:** Markham, Ontario, Canada
+### [Director, Databricks Consultant - Strategic Solution Architecture](https://www.linkedin.com/jobs/view/4452562430/) — Concentrix
+- 📍 **Location:** Ontario, Canada
+- 💰 **Salary:** $200,000 -$250,000,
 - 🕒 **Posted:** 2026-12-04
 
-### [Director - Technical Transformation](https://www.linkedin.com/jobs/view/4498587388/) — Fujitsu
-- 📍 **Location:** Québec, Quebec, Canada
-- 💰 **Salary:** $143,000 to $192,080
+### [Director, Data Architecture & Information Management](https://www.linkedin.com/jobs/view/4442118411/) — Momentum Financial Services Group
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-04
 
-### [Client & Product Transformation | AVP to EVP](https://www.linkedin.com/jobs/view/4496154178/) — Hays
-- 📍 **Location:** Halifax, Nova Scotia, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [Director - Product Management](https://www.linkedin.com/jobs/view/4498582486/) — Fujitsu
-- 📍 **Location:** Québec, Quebec, Canada
-- 💰 **Salary:** $143,000 to $192,080
+### [Director, Client Experience Measurement](https://www.linkedin.com/jobs/view/4498829456/) — Element Fleet Management
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-04
