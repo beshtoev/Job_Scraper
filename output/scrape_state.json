@@ -9,13 +9,13 @@
     "last_success": "2026-12-05T13:44:16Z"
   },
   "linkedin": {
-    "last_success": "2026-12-05T11:39:54Z"
+    "last_success": "2026-12-05T13:59:07Z"
   },
   "linkedin_cursor": {
-    "cycle_started": "2026-12-05T12:15:14Z",
-    "last_success": "2026-12-05T13:43:51Z",
-    "next_term": 20,
-    "partial": true
+    "cycle_started": null,
+    "last_success": "2026-12-05T14:30:46Z",
+    "next_term": 0,
+    "partial": false
   },
   "ziprecruiter_email": {
     "last_success": "2026-12-05T13:04:31Z"

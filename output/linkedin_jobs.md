@@ -1,44 +1,35 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-05 13:43 UTC*
+*Last updated: 2026-12-05 14:30 UTC*
 
-**9 new role(s)** since last run · 11 total in last 1h
+**7 new role(s)** since last run · 15 total in last 1h
 
-### [Director - Regulatory Reporting & Control Infrastructure (GWO)](https://www.linkedin.com/jobs/view/4489829387/) — Scotiabank
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Director - Product Management B2B](https://www.linkedin.com/jobs/view/4456786781/) — Staples Canada
+- 📍 **Location:** Richmond Hill, Ontario, Canada
+- 💰 **Salary:** $140,000.00/yr - CA$190,000.00/yr
 - 🕒 **Posted:** 2026-12-05
 
-### [Senior Director - Identity and Access Management Operations](https://www.linkedin.com/jobs/view/4489839164/) — Scotiabank
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Director, Application Delivery & Support](https://www.linkedin.com/jobs/view/4480067245/) — CAA Club Group
+- 📍 **Location:** Vaughan, Ontario, Canada
 - 🕒 **Posted:** 2026-12-05
 
-### [Business Development Director - Hyperscaler Clients - Americas Region](https://www.linkedin.com/jobs/view/4444137177/) — Arcadis
+### [Chief Executive Officer](https://www.linkedin.com/jobs/view/4464178327/) — MNP Executive Search & Professional Recruitment
+- 📍 **Location:** British Columbia, Canada
+- 💰 **Salary:** $125,000 – $150,000/annum
+- 🕒 **Posted:** 2026-12-05
+
+### [Director, Human Resources Business Partner](https://www.linkedin.com/jobs/view/4498895811/) — L3Harris Technologies
+- 📍 **Location:** Waterdown, Ontario, Canada
+- 💰 **Salary:** $175,000-205,000/yr
+- 🕒 **Posted:** 2026-12-05
+
+### [Power Services Director](https://www.linkedin.com/jobs/view/4474346617/) — Graham
 - 📍 **Location:** Calgary, Alberta, Canada
-- 💰 **Salary:** $186,000 - $213,900 USD
 - 🕒 **Posted:** 2026-12-05
 
-### [Senior Director, Client Retention](https://www.linkedin.com/jobs/view/4455920462/) — VetStrategy
-- 📍 **Location:** Woodbridge, Ontario, Canada
+### [Director, Canadian Tax](https://www.linkedin.com/jobs/view/4487871203/) — Sunlife
+- 📍 **Location:** Kitchener, Ontario, Canada
 - 🕒 **Posted:** 2026-12-05
 
-### [Director, Global Marketing & Sales Enablement](https://www.linkedin.com/jobs/view/4497744356/) — Husky Technologies
-- 📍 **Location:** Bolton, Ontario, Canada
-- 💰 **Salary:** $150,000.00 - 185,000.00
-- 🕒 **Posted:** 2026-12-05
-
-### [Director of Cloud & Kubernetes Platform](https://www.linkedin.com/jobs/view/4491043704/) — McKesson
-- 📍 **Location:** Mississauga, Ontario, Canada
-- 💰 **Salary:** $126,900 - $169,200
-- 🕒 **Posted:** 2026-12-05
-
-### [Senior Director, People Operations](https://www.linkedin.com/jobs/view/4485760953/) — Boldr
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [Director of Engineering, Maintenance & Reliability](https://www.linkedin.com/jobs/view/4490760024/) — Mother Parkers Tea & Coffee
-- 📍 **Location:** Mississauga, Ontario, Canada
-- 💰 **Salary:** $225,000 - $235,000 annually
-- 🕒 **Posted:** 2026-12-05
-
-### [AVP, Corporate Development](https://www.linkedin.com/jobs/view/4480750059/) — Sunlife
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Director, Canadian Tax](https://www.linkedin.com/jobs/view/4487868358/) — Sunlife
+- 📍 **Location:** Waterloo, Ontario, Canada
 - 🕒 **Posted:** 2026-12-05
