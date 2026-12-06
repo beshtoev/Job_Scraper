@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 10:46 UTC",
+  "updated_at": "2026-12-06 11:17 UTC",
   "jobs": [
     {
       "company": "OMERS",
@@ -56270,7 +56270,7 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "ZipRecruiter",
-      "work_mode": "On-site",
+      "work_mode": "Hybrid",
       "work_mode_evidence": "description",
       "geo_category": "Canada (unspecified)",
       "geo_label": "Canada (unspecified)",
@@ -157854,74 +157854,6 @@
       "geo_confidence": "low",
       "geo_detail": "only country stated",
       "geo_version": 1
-    },
-    {
-      "company": "Jobgether",
-      "title": "Vice President, Intelligence & Impact",
-      "location": "Canada",
-      "url": "https://jobs.lever.co/jobgether/f22af739-5bb0-4d48-aa0c-76d9d7ebdbc7",
-      "direct_url": "https://jobs.lever.co/jobgether/f22af739-5bb0-4d48-aa0c-76d9d7ebdbc7",
-      "req_id": "f22af739-5bb0-4d48-aa0c-76d9d7ebdbc7",
-      "date_posted": "2026-11-06",
-      "date_seen": "2026-11-06T10:59:28Z",
-      "description": "Partner with the CEO and senior leadership team to define organizational strategy, establish priorities, and guide resource allocation based on evidence, expected impact, and strategic objectives.\n\n Evaluate the organization's global portfolio of initiatives, assessing their effectiveness, feasibility, cost-efficiency, strategic alignment, and potential to improve animal welfare outcomes.\n\n Provide data-driven recommendations on which programs and initiatives should be expanded, maintained, redesigned, or discontinued, while identifying opportunities for geographic expansion, new program areas, and strategic partnerships.\n\n Develop a proactive strategic intelligence function to monitor emerging trends, risks, and opportunities across animal agriculture, corporate practices, public policy, technology, and relevant markets.\n\n Translate complex research, external developments, and quantitative and qualitative data into clear, actionable recommendations that support organizational strategy and systemic change.\n\n Establish an organization-wide impact measurement framework, including meaningful performance indicators, evaluation methodologies, and learning mechanisms to assess effectiveness across programs and geographies.\n\n Ensure that insights and evaluation findings consistently inform strategic decisions, operational improvements, and resource allocation.\n\n Lead technology-enabled transformation by identifying opportunities to improve productivity and organizational effectiveness through AI, automation, integrated data systems, and emerging technologies.\n\n Oversee the development, integration, and adoption of technology solutions that streamline workflows, strengthen decision-making, and improve operational performance.\n\n Define and implement a practical technology roadmap, prioritizing investments according to organizational needs, expected value, scalability, and implementation feasibility.\n\n Collaborate with IT to ensure technology solutions and data systems are secure, integrated, scalable, and aligned with organizational priorities.\n\n Build and lead a lean, multidisciplinary Intelligence & Impact team covering strategy, research, impact assessment, analytics, and technology development.\n\n Act as a trusted strategic advisor to the CEO, offering independent perspectives, challenging assumptions, and delivering clear, decision-ready recommendations.\n\n Work closely with regional and functional leaders to strengthen execution capabilities, encourage collaboration, and maintain accountability for measurable results.\n\n Contribute actively to senior leadership discussions and organization-wide decision-making, fostering a culture of evidence-based thinking, innovation, and continuous improvement.\n\n Requirements:\n\n Significant senior leadership experience in strategy, organizational transformation, analytics, impact evaluation, technology, or a related discipline.\n\n Proven ability to assess complex opportunities, navigate ambiguity, challenge assumptions, and translate sophisticated analysis into practical strategic decisions.\n\n Strong quantitative, qualitative, financial, and operational skills, with the ability to combine analytical rigor with sound business judgment.\n\n Demonstrated experience leading technology-enabled transformation initiatives, including systems development or integration, AI adoption, automation, and process optimization.\n\n Experience developing and implementing performance measurement frameworks, evaluation methodologies, and data-informed decision-making processes.\n\n Proven ability to build and lead multidisciplinary teams, influence senior stakeholders, and collaborate effectively across functions, cultures, and geographical regions.\n\n Strong strategic thinking and problem-solving capabilities, with the ability to identify opportunities for greater efficiency, collaboration, and long-term impact.\n\n Excellent communication and interpersonal skills, including the ability to present complex findings clearly and influence decisions at executive level.\n\n High levels of intellectual curiosity, humility, adaptability, sound judgment, and a strong bias toward action.\n\n Ability to understand how advocacy, corporate engagement, and institutional change can contribute to improving animal welfare, while remaining open to learning from subject-matter experts.\n\n A genuine commitment to improving the lives of farmed animals and advancing a more compassionate and sustainable food system.\n\n Experience in management consulting, corporate strategy, strategic philanthropy, business transformation, or leadership within a mission-driven organization is particularly valuable.\n\n Previous experience in animal protection is preferred but not essential. Candidates from other sectors with transferable expertise and a strong commitment to the mission are encouraged to apply.\n\n Relevant academic qualifications in business, management, economics, public policy, data analytics, technology, or another related field are an advantage.\n\n Benefits:\n\n Competitive compensation: The expected starting annual salary range is $130,720–$150,800 for the US-based position. Compensation may be adjusted beyond this range depending on the candidate's leadership experience, specialized expertise, geographical location, and strategic capabilities.\n\n International compensation: For candidates based outside the United States, including Poland, regional salary expectations and applicable benefits will be discussed during the initial interview stage.\n\n Healthcare coverage: Access to comprehensive health, vision, and dental insurance at no or low cost, depending on eligibility and location.\n\n Retirement savings: A 401(k) retirement plan with a dollar-for-dollar employer contribution match of up to 3.5% of annual earnings, subject to eligibility.\n\n Generous paid time off: Access to paid vacation and sick leave to support work-life balance and personal well-being.\n\n Remote working environment: Flexibility to work remotely in a globally minded and collaborative organization.\n\n Meaningful leadership opportunity: The chance to work directly with executive leadership and influence organization-wide strategy, priorities, and resource allocation.\n\n Purpose-driven work: An opportunity to apply strategic, analytical, and technological expertise toward measurable improvements in animal welfare.\n\n Collaborative culture: Work alongside passionate, multidisciplinary colleagues in an environment that values innovation, authenticity, equity, inclusion, and continuous learning.\n\n Professional impact: The opportunity to build a new strategic function, develop organizational capabilities, and introduce innovative approaches that strengthen long-term effectiveness.",
-      "is_remote": false,
-      "department": "IT",
-      "ats": "Lever",
-      "source": "company_portal",
-      "archetype": "D",
-      "work_arrangement": "On-site",
-      "first_seen": "2026-11-06T11:12:17Z",
-      "work_mode": "On-site",
-      "work_mode_evidence": "description",
-      "geo_category": "Canada (unspecified)",
-      "geo_label": "Canada (unspecified)",
-      "geo_city": "",
-      "geo_province": "",
-      "geo_lat": null,
-      "geo_lon": null,
-      "geo_distance_km": null,
-      "geo_rank": 599999,
-      "geo_source": "inferred",
-      "geo_confidence": "low",
-      "geo_detail": "only country stated",
-      "geo_version": 1,
-      "salary": "$130,720–$150,800",
-      "duplicate_urls": [
-        "https://www.linkedin.com/jobs/view/4486976586/"
-      ]
-    },
-    {
-      "company": "KPMG Canada",
-      "title": "Associate Vice President, Corporate Finance",
-      "location": "Calgary, Alberta, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4480332531/",
-      "date_posted": "2026-11-06",
-      "salary": "$98,000 to $131,500",
-      "ats": "LinkedIn",
-      "description": "Overview\n\nAt KPMG in Canada, our people bring their unique perspectives to Canada’s most important challenges. Here, you can build momentum that reaches beyond our business, develop skills for the future, and take ownership of your career with support at every stage. Join a firm where your career can make a difference.\n\nKPMG Corporate Finance Inc. is the Ontario Securities Commission (OSC)-regulated entity through which KPMG LLP provides investment banking services in Canada. KPMG Corporate Finance services are principally comprised of merger, acquisition and divestiture services and financing services, including raising debt and equity capital. We offer independent financial advisory and investment banking services to both private and public companies.\n\nWith over 100 professionals across Canada and a global network of 3,000+ bankers in 160 offices, we combine local execution expertise with global reach. KPMG Corporate Finance is consistently ranked the #1 mid-market investment bank in Canada.\n\nOur growing diversified investment banking team is seeking an Associate Vice President (Manager) to join our team in Calgary, Edmonton or Winnipeg to play a key role across all aspects of transaction delivery.\n\nWhat You Will Do\n\nAssume responsibility for the day-to-day execution and delivery of service on a range of corporate finance projects.\nDraft pitch books, teasers, confidential information memorandums (CIM) and other transaction process documentation.\nManage, mentor and train junior corporate finance professionals (Analysts & Associates).\nPrepare and review various forms of financial analysis, including complex financial models.\nConduct market and industry research, detailed financial analysis and business valuations.\nAssist in the identification of potential acquisition targets, purchasers and/or investors.\nUndertake engagement and practice management responsibilities, including billings and adherence to professional practice requirements.\nLead proactive business development and deal initiation activities.\n\nThis role provides significant learning opportunities and increasing responsibility over time. At times, business needs arise, and employees are required and agree to work beyond their normal workday or work week to fulfill the accountabilities required for their job. Likewise, employees need time to devote to personal matters, and our approach to flexibility provides for this.\n\nWhat You Bring To The Role\n\nAn undergraduate degree in finance, commerce, business, accounting, economics or other related field.\n4-6 years of relevant post-graduate experience, in Corporate Finance, or a related field e.g. transaction advisory, investment banking, private equity, or corporate development.\nProven track record of M&A transaction initiation/execution in a fast-paced professional setting – as exhibited by your deal credential list which should accompany your cover letter.\nCPA, CBV or CFA designations are all considered assets.\nStrong technical finance proficiency, including knowledge of financial statements and general accounting principles.\nDemonstrated experience or ability in training and developing junior staff members.\nExcellent written and verbal communication skills (English).\n\nWhat We Offer\n\nSupport for candidates enrolled in professionally accredited designation programs (CPA, CBV, CFA, etc.) including paid enrollment costs, paid study / exam days, ongoing coaching and third-party courses / materials for exam preparation.\nMeaningful roles on a variety of Corporate Finance assignments for some of Canada’s premier companies, with support and coaching from senior Corporate Finance executives that promote professional growth and development.\nAssignment of a Performance Manager on day one to help guide and grow your career as a Corporate Finance professional.\nDeal Advisory team events throughout the year to help build a strong team culture.\nModern office space in our recently renovated downtown offices in Calgary, Edmonton and Winnipeg.\n\nProviding you with the support you need to be at your best\n\nOur Values, The KPMG Way\n\nIntegrity\n, we do what is right | Excellence\n, we never stop learning and improving | Courage\n, we think and act boldly | Together\n, we respect each other and draw strength from our differences | For Better\n, we do what matters\n\nKPMG in Canada is a proud equal opportunities employer and we are committed to creating a respectful, inclusive and barrier-free workplace that allows all of our people to reach their full potential. A diverse workforce is key to our success and we believe in bringing your whole self to work. We welcome all qualified candidates to apply and hope you will choose KPMG in Canada as your employer of choice.\n\nAdjustments and accommodations throughout the recruitment process\n\nAt KPMG, we are committed to fostering an inclusive recruitment process where all candidates can be themselves and excel. We aim to provide a positive experience and are prepared to offer adjustments or accommodations to help you perform at your best. Adjustments (informal requests), such as extra preparation time or the option for micro breaks during interviews, and accommodations (formal requests), such as accessible communication supports or technology aids, are tailored to individual needs and role requirements. You will have an opportunity to request an adjustment or accommodation at any point throughout the recruitment process. If you require support, please contact KPMG’s Employee Relations Service team by calling 1-888-466-4778.\n\nAI Usage\n\nWe embrace the use of artificial intelligence (AI) to enhance the candidate experience and streamline our recruitment processes. AI tools may help with organizing applications or surfacing relevant qualifications. However, no hiring decisions are made using AI. Every hiring decision is made by our hiring managers and recruitment professionals, who are equipped with training that empowers them to use these tools responsibly. AI technologies used in our recruitment process undergo detailed risk assessments, including security and privacy requirements, that align with KPMG’s Trusted AI framework.\n\nWe believe technology should empower human judgment, not replace it. It’s one of the many ways we’re delivering on our vision of being a technology-first, people-driven firm.\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nFinancial Services",
-      "first_seen": "2026-11-06T10:47:29Z",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "Other Canada",
-      "geo_label": "Other Canada (AB)",
-      "geo_city": "Calgary",
-      "geo_province": "AB",
-      "geo_lat": 51.0447,
-      "geo_lon": -114.0719,
-      "geo_distance_km": 2706.9,
-      "geo_rank": 427069,
-      "geo_source": "posting-city",
-      "geo_confidence": "medium",
-      "geo_detail": "",
-      "geo_version": 1,
-      "duplicate_urls": [
-        "https://www.linkedin.com/jobs/view/4447711997/",
-        "https://www.linkedin.com/jobs/view/4447717950/",
-        "https://www.linkedin.com/jobs/view/4447723873/",
-        "https://www.linkedin.com/jobs/view/4447724866/",
-        "https://www.linkedin.com/jobs/view/4447732067/"
-      ]
     }
   ]
 }
