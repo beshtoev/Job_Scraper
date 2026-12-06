@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 02:27 UTC",
+  "updated_at": "2026-12-06 02:55 UTC",
   "jobs": [
     {
       "company": "Docebo",
@@ -5210,16 +5210,16 @@
       "salary_currency": "CAD",
       "ats": "Glassdoor",
       "first_seen": "2026-12-04T20:44:50Z",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "GTA",
-      "geo_label": "GTA",
+      "work_mode": "Remote",
+      "work_mode_evidence": "title/location",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (ON)",
       "geo_city": "Vaughan",
       "geo_province": "ON",
       "geo_lat": 43.8372,
       "geo_lon": -79.5083,
       "geo_distance_km": 17.0,
-      "geo_rank": 100170,
+      "geo_rank": 300170,
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
@@ -7234,16 +7234,16 @@
       "salary_currency": "CAD",
       "ats": "Glassdoor",
       "first_seen": "2026-12-04T17:19:16Z",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "Toronto",
-      "geo_label": "Toronto",
+      "work_mode": "Remote",
+      "work_mode_evidence": "title/location",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (ON)",
       "geo_city": "Toronto",
       "geo_province": "ON",
       "geo_lat": 43.6532,
       "geo_lon": -79.3832,
       "geo_distance_km": 6.1,
-      "geo_rank": 61,
+      "geo_rank": 300061,
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
@@ -11562,16 +11562,16 @@
       "salary_currency": "CAD",
       "ats": "Glassdoor",
       "first_seen": "2026-12-03T21:14:06Z",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "Toronto",
-      "geo_label": "Toronto",
+      "work_mode": "Remote",
+      "work_mode_evidence": "title/location",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (ON)",
       "geo_city": "Toronto",
       "geo_province": "ON",
       "geo_lat": 43.6532,
       "geo_lon": -79.3832,
       "geo_distance_km": 6.1,
-      "geo_rank": 61,
+      "geo_rank": 300061,
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
@@ -47837,7 +47837,8 @@
       "geo_version": 1,
       "duplicate_urls": [
         "https://www.linkedin.com/jobs/view/4495357261/",
-        "https://www.linkedin.com/jobs/view/4495672505/"
+        "https://www.linkedin.com/jobs/view/4495672505/",
+        "https://www.linkedin.com/jobs/view/4497767785/"
       ]
     },
     {
@@ -126446,7 +126447,8 @@
         "https://www.linkedin.com/jobs/view/4495352401/",
         "https://www.linkedin.com/jobs/view/4495674214/",
         "https://www.linkedin.com/jobs/view/4496998424/",
-        "https://www.linkedin.com/jobs/view/4497616777/"
+        "https://www.linkedin.com/jobs/view/4497616777/",
+        "https://www.linkedin.com/jobs/view/4497762884/"
       ]
     },
     {
