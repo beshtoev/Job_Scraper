@@ -1,5 +1,5 @@
 # 🟦 Indeed — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-06 14:13 UTC*
+*Last updated: 2026-12-06 19:05 UTC*
 
 **0 new role(s)** since last run · 3 total in last 24h
 
