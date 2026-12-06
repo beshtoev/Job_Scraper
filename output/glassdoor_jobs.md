@@ -1,38 +1,19 @@
 # 🟩 Glassdoor — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-06 19:17 UTC*
+*Last updated: 2026-12-06 20:13 UTC*
 
-**8 new role(s)** since last run · 122 total in last 24h
+**3 new role(s)** since last run · 112 total in last 24h
 
-### [Executive Vice President, Investments, Sponsorship & Operational Integration](https://www.glassdoor.ca/job-listing/j?jl=1010345465295) — Metrolinx
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [Head of Managed IT and Cybersecurity Services](https://www.glassdoor.ca/job-listing/j?jl=1010346433696) — Orchestrator AI Systems LTD
-- 📍 **Location:** Calgary, Canada
-- 💰 **Salary:** $50k–$70k/yr
-- 🕒 **Posted:** 2026-12-06
-
-### [Director, Clinical Practice, Quality and Resident Safety](https://www.glassdoor.ca/job-listing/j?jl=1010345298428) — Shannex Corporate & Shared Services
-- 📍 **Location:** Halifax, Canada
+### [VP, Enterprise Data](https://www.glassdoor.ca/job-listing/j?jl=1010344492641) — Beem Credit Union
+- 📍 **Location:** Burnaby, Canada
+- 💰 **Salary:** $204k–$225k/yr
 - 🕒 **Posted:** 2026-12-04
 
-### [Director, Data & Information Governance](https://www.glassdoor.ca/job-listing/j?jl=1010344626240) — Acara Solutions
-- 📍 **Location:** Toronto, Canada
-- 💰 **Salary:** $200k–$230k/yr
-- 🕒 **Posted:** 2026-12-04
-
-### [Director, Business Transformation and Change](https://www.glassdoor.ca/job-listing/j?jl=1010345497553) — Summit Search Group
+### [Director, Campaign Strategy and Engagement](https://www.glassdoor.ca/job-listing/j?jl=1010344349606) — Scarborough Health Network
 - 📍 **Location:** Scarborough, Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [Director, Media Planning](https://www.glassdoor.ca/job-listing/j?jl=1010344509910) — WPP Media
-- 📍 **Location:** Toronto, Canada
+- 💰 **Salary:** $69.23–$79.49/hr
 - 🕒 **Posted:** 2026-12-04
 
-### [Director, Facilities](https://www.glassdoor.ca/job-listing/j?jl=1010345375874) — Alto
-- 📍 **Location:** Montreal, Canada
-- 🕒 **Posted:** 2026-12-04
-
-### [Director CE - Ports and Coastal](https://www.glassdoor.ca/job-listing/j?jl=1010345307738) — Norda Stelo
-- 📍 **Location:** Quebec, Canada
+### [Director - Client, Business and Technology Solutions (CBTS)](https://www.glassdoor.ca/job-listing/j?jl=1010344932464) — Yukon Government
+- 📍 **Location:** Whitehorse, Canada
+- 💰 **Salary:** $125k–$174k/yr
 - 🕒 **Posted:** 2026-12-04
