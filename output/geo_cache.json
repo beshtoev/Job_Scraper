@@ -60,6 +60,7 @@
       -78.8451973
     ],
     "130 adelaide street west, greater toronto area, on, canada": null,
+    "14 wall street, toronto, on, canada": null,
     "145 richmond street, charlottetown, canada": [
       46.2342658,
       -63.126619
@@ -237,6 +238,10 @@
     "250 yonge street, toronto, on, canada": [
       43.6544237,
       -79.3805659
+    ],
+    "2500 university drive, calgary, ab, canada": [
+      51.0780839,
+      -114.1305436
     ],
     "259 portage avenue, winnipeg, canada": [
       49.8947962,
