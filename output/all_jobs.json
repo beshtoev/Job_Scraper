@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 20:41 UTC",
+  "updated_at": "2026-12-06 21:17 UTC",
   "jobs": [
     {
       "company": "Blacksmith Agency",
@@ -57594,7 +57594,7 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "ZipRecruiter",
-      "work_mode": "On-site",
+      "work_mode": "Hybrid",
       "work_mode_evidence": "description",
       "geo_category": "Canada (unspecified)",
       "geo_label": "Canada (unspecified)",
@@ -158070,43 +158070,6 @@
       ],
       "job_type": "fulltime",
       "work_arrangement": "On-site"
-    },
-    {
-      "company": "Ashby",
-      "title": "Head of Platform & Infrastructure Engineering",
-      "location": "Toronto, Canada",
-      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010319552662",
-      "date_posted": "2026-11-06",
-      "description": "Our remote, low-meeting, high-ownership culture gives engineers (and to a similar degree, you) a lot of flexibility in how they structure their days and weeks.",
-      "salary": "$475k–$550k/yr",
-      "salary_source": "employer",
-      "salary_currency": "CAD",
-      "ats": "Glassdoor",
-      "first_seen": "2026-11-06T21:08:36Z",
-      "duplicate_urls": [
-        "https://builtintoronto.com/job/head-platform-infrastructure-engineering/12120141",
-        "https://www.glassdoor.ca/job-listing/j?jl=1010319552661",
-        "https://www.linkedin.com/jobs/view/4487351881/",
-        "https://www.linkedin.com/jobs/view/4487354422/",
-        "https://www.linkedin.com/jobs/view/4487355432/",
-        "https://www.linkedin.com/jobs/view/4496630631/",
-        "https://www.linkedin.com/jobs/view/4496641156/"
-      ],
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "Toronto",
-      "geo_label": "Toronto",
-      "geo_city": "Toronto",
-      "geo_province": "ON",
-      "geo_lat": 43.6532,
-      "geo_lon": -79.3832,
-      "geo_distance_km": 6.1,
-      "geo_rank": 61,
-      "geo_source": "posting-city",
-      "geo_confidence": "medium",
-      "geo_detail": "",
-      "geo_version": 1,
-      "direct_url": "https://builtintoronto.com/job/head-platform-infrastructure-engineering/12120141"
     }
   ]
 }
