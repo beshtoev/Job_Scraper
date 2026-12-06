@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-06 15:34 UTC",
+  "scraped_at": "2026-12-06 16:31 UTC",
   "total": 125,
-  "new_count": 2,
+  "new_count": 0,
   "jobs": [
     {
       "company": "EarthDaily Analytics",
@@ -3259,58 +3259,5 @@
       "geo_version": 1
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Beem Credit Union",
-      "title": "VP, Enterprise Data",
-      "location": "Burnaby, Canada",
-      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010344492641",
-      "date_posted": "2026-12-04",
-      "description": "Bachelor's degree in Computer Science, Data Science, Information Technology, or a related field; advanced degree preferred. Data Strategy: Set the direction.",
-      "salary": "$204k–$225k/yr",
-      "salary_source": "employer",
-      "salary_currency": "CAD",
-      "ats": "Glassdoor",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "Other Canada",
-      "geo_label": "Other Canada (BC)",
-      "geo_city": "Burnaby",
-      "geo_province": "BC",
-      "geo_lat": 49.2488,
-      "geo_lon": -122.9805,
-      "geo_distance_km": 3345.6,
-      "geo_rank": 433456,
-      "geo_source": "posting-city",
-      "geo_confidence": "medium",
-      "geo_detail": "",
-      "geo_version": 1
-    },
-    {
-      "company": "Interlake-Eastern Regional Health Authority",
-      "title": "Executive Director, Financial Services",
-      "location": "Selkirk, Canada",
-      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010345861604",
-      "date_posted": "2026-12-05",
-      "description": "As a condition of employment, all successful applicants will be required to provide a satisfactory criminal record check (with vulnerable sector screening),…",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "CAD",
-      "ats": "Glassdoor",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "Canada (unspecified)",
-      "geo_label": "Canada (unspecified)",
-      "geo_city": "Selkirk",
-      "geo_province": "",
-      "geo_lat": null,
-      "geo_lon": null,
-      "geo_distance_km": null,
-      "geo_rank": 599999,
-      "geo_source": "inferred",
-      "geo_confidence": "low",
-      "geo_detail": "",
-      "geo_version": 1
-    }
-  ]
+  "new_jobs": []
 }
