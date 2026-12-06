@@ -1,6 +1,9 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-06 08:21 UTC*
+*Last updated: 2026-12-06 08:54 UTC*
 
-**0 new role(s)** since last run · 1 total in last 1h
+**1 new role(s)** since last run · 2 total in last 1h
 
-No new roles since the last run.
+### [Director-Sales (Business)](https://www.linkedin.com/jobs/view/4492701042/) — SaskTel
+- 📍 **Location:** Saskatchewan, Canada
+- 💰 **Salary:** $126,437 - $168,583
+- 🕒 **Posted:** 2026-12-06
