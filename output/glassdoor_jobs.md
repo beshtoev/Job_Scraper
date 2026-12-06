@@ -1,21 +1,22 @@
 # 🟩 Glassdoor — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-06 10:17 UTC*
+*Last updated: 2026-12-06 11:38 UTC*
 
-**4 new role(s)** since last run · 133 total in last 24h
+**4 new role(s)** since last run · 123 total in last 24h
 
-### [Executive Vice President, Investments, Sponsorship & Operational Integration](https://www.glassdoor.ca/job-listing/j?jl=1010345465295) — Metrolinx
-- 📍 **Location:** Canada
+### [Director, Business Transformation and Change](https://www.glassdoor.ca/job-listing/j?jl=1010345497553) — Summit Search Group
+- 📍 **Location:** Scarborough, Canada
 - 🕒 **Posted:** 2026-12-05
 
-### [Director, Internal Audit](https://www.glassdoor.ca/job-listing/j?jl=1010346098287) — Sun Life
-- 📍 **Location:** Waterloo, Canada
-- 💰 **Salary:** $130k–$180k/yr
-- 🕒 **Posted:** 2026-12-06
+### [Associate Director of Care | Temporary Full-time Days](https://www.glassdoor.ca/job-listing/j?jl=1010345268442) — Sienna Senior Living
+- 📍 **Location:** Stittsville, Canada
+- 🕒 **Posted:** 2026-12-05
 
-### [Director, Global Markets Compliance Advisory](https://www.glassdoor.ca/job-listing/j?jl=1010345439615) — BNP Paribas
+### [Director, Information Technology](https://www.glassdoor.ca/job-listing/j?jl=1010344466338) — Robert Half
+- 📍 **Location:** Edmonton, Canada
+- 💰 **Salary:** $150k–$180k/yr
+- 🕒 **Posted:** 2026-12-04
+
+### [Director Strategic Workforce Management / Directeur ou directrice, Planification stratégique de la capacité du personnel](https://www.glassdoor.ca/job-listing/j?jl=1010345192992) — ADP
 - 📍 **Location:** Montreal, Canada
-- 🕒 **Posted:** 2026-12-05
-
-### [Executive Director of La Maison de la Sérénité](https://www.glassdoor.ca/job-listing/j?jl=1010345313980) — La Maison de la Sérénité
-- 📍 **Location:** Laval, Canada
+- 💰 **Salary:** $145k–$195k/yr
 - 🕒 **Posted:** 2026-12-05
