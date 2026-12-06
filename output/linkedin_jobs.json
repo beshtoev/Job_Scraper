@@ -1,7 +1,57 @@
 {
-  "scraped_at": "2026-12-06 02:00 UTC",
-  "total": 0,
-  "new_count": 0,
-  "jobs": [],
-  "new_jobs": []
+  "scraped_at": "2026-12-06 02:15 UTC",
+  "total": 1,
+  "new_count": 1,
+  "jobs": [
+    {
+      "company": "Haystack",
+      "title": "Human Resources Director",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4497774432/",
+      "date_posted": "2026-12-06",
+      "salary": "",
+      "ats": "LinkedIn",
+      "description": "An employer is seeking a Director, Global People Operations to lead HR and people operations across multiple regions and support a fast-scaling workforce. This role will own the global people operations function, systems, and distributed team while partnering with leadership on strategic talent and organizational initiatives.\n\nThe Role\n\n• Lead and scale the global people operations function, setting consistent operating standards and managing a distributed team across multiple regions and time zones.\n• Oversee day-to-day service delivery across regions, encompassing HRIS, people systems, onboarding, offboarding, and the full employee lifecycle with modern process automation.\n• Manage multi-region compliance, statutory requirements, and complex employee relations, serving as a senior escalation point for investigations and risk mitigation.\n• Partner with senior leadership to provide insight-led guidance on organizational design, workforce planning, change management, and talent strategy.\n• Own the design, governance, and scaling of global compensation, performance frameworks, benefits, and people programs.\n\nWhat You'll Need\n\n• 12 to 15+ years of progressive HR and people operations experience within multi-country, high-growth technology environments.\n• 7+ years of people leadership managing and developing HR teams across multiple regions and time zones.\n• Demonstrated expertise in multi-region compliance, employment law, and global operational ownership.\n• Bachelor's degree required, with strong strategic business partnering and systems-oriented backgrounds.\n\nWhat's On Offer\n\n• Annual salary of CA$167,000 - CA$243,000\n• Annual bonus and equity on top of base salary\n• Benefits package and a remote role leading a distributed team\n\nApply via Haystack today!\n\nShow more\n\nShow less\n\nSeniority level\n\nDirector\n\nEmployment type\n\nFull-time\n\nIndustries\n\nTechnology, Information and Internet",
+      "work_mode": "Remote",
+      "work_mode_evidence": "description",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (ON)",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 300061,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "Haystack",
+      "title": "Human Resources Director",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4497774432/",
+      "date_posted": "2026-12-06",
+      "salary": "",
+      "ats": "LinkedIn",
+      "description": "An employer is seeking a Director, Global People Operations to lead HR and people operations across multiple regions and support a fast-scaling workforce. This role will own the global people operations function, systems, and distributed team while partnering with leadership on strategic talent and organizational initiatives.\n\nThe Role\n\n• Lead and scale the global people operations function, setting consistent operating standards and managing a distributed team across multiple regions and time zones.\n• Oversee day-to-day service delivery across regions, encompassing HRIS, people systems, onboarding, offboarding, and the full employee lifecycle with modern process automation.\n• Manage multi-region compliance, statutory requirements, and complex employee relations, serving as a senior escalation point for investigations and risk mitigation.\n• Partner with senior leadership to provide insight-led guidance on organizational design, workforce planning, change management, and talent strategy.\n• Own the design, governance, and scaling of global compensation, performance frameworks, benefits, and people programs.\n\nWhat You'll Need\n\n• 12 to 15+ years of progressive HR and people operations experience within multi-country, high-growth technology environments.\n• 7+ years of people leadership managing and developing HR teams across multiple regions and time zones.\n• Demonstrated expertise in multi-region compliance, employment law, and global operational ownership.\n• Bachelor's degree required, with strong strategic business partnering and systems-oriented backgrounds.\n\nWhat's On Offer\n\n• Annual salary of CA$167,000 - CA$243,000\n• Annual bonus and equity on top of base salary\n• Benefits package and a remote role leading a distributed team\n\nApply via Haystack today!\n\nShow more\n\nShow less\n\nSeniority level\n\nDirector\n\nEmployment type\n\nFull-time\n\nIndustries\n\nTechnology, Information and Internet",
+      "work_mode": "Remote",
+      "work_mode_evidence": "description",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (ON)",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 300061,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    }
+  ]
 }
