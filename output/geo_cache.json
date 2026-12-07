@@ -1080,6 +1080,10 @@
       45.4653654,
       -75.5035343
     ],
+    "paradise, nl, canada": [
+      47.5255933,
+      -52.8724145
+    ],
     "parry sound, on, canada": [
       45.6675279,
       -80.1055284
@@ -1091,6 +1095,10 @@
     "permanent north american gaeltacht, on, canada": [
       44.5013762,
       -76.9877269
+    ],
+    "petawawa, on, canada": [
+      45.8984286,
+      -77.2826645
     ],
     "pitt meadows, bc, canada": [
       49.2207623,
@@ -1357,10 +1365,6 @@
     "woolwich, on, canada": [
       43.5665497,
       -80.4995154
-    ],
-    "paradise, nl, canada": [
-      47.5255933,
-      -52.8724145
     ]
   },
   "research": {}
