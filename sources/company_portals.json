@@ -54,8 +54,8 @@
     "awstrack.me"
   ],
   "counts": {
-    "companies": 421,
-    "pollable": 292,
+    "companies": 422,
+    "pollable": 293,
     "unresolved": 129
   },
   "companies": [
@@ -5570,6 +5570,19 @@
       "slug": "8d2ffeb2-1c4f-41ec-90f3-ce0622103ca0",
       "careers_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8d2ffeb2-1c4f-41ec-90f3-ce0622103ca0&ccId=9201329442967_2&lang=en_CA&selectedMenuKey=CurrentOpenings",
       "source": "murat 2026-12-03",
+      "include": [],
+      "exclude": [],
+      "searches": [],
+      "enabled": true,
+      "resolution_status": "resolved"
+    },
+    {
+      "company": "Versaterm",
+      "archetype": "A",
+      "ats": "greenhouse",
+      "slug": "versaterm",
+      "careers_url": "https://job-boards.greenhouse.io/versaterm",
+      "source": "manual:user-request",
       "include": [],
       "exclude": [],
       "searches": [],
