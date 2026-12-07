@@ -1,47 +1,52 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-07 16:31 UTC*
+*Last updated: 2026-12-07 17:16 UTC*
 
-**10 new role(s)** since last run · 12 total in last 1h
+**11 new role(s)** since last run · 22 total in last 1h
 
-### [Director, Data Architecture & Information Management](https://www.linkedin.com/jobs/view/4442118411/) — Momentum Financial Services Group
+### [Sr. Director- Agent & Supervisor Experience (CCaaS & UC), Engineering Lead](https://www.linkedin.com/jobs/view/4429975594/) — McKesson
+- 📍 **Location:** Mississauga, Ontario, Canada
+- 💰 **Salary:** $151,200 - $201,600
+- 🕒 **Posted:** 2026-12-07
+
+### [Vice President of Finance](https://www.linkedin.com/jobs/view/4466304906/) — Orion Services Group
+- 📍 **Location:** Mississauga, Ontario, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Assistant Vice President of Finance, 3002](https://www.linkedin.com/jobs/view/4321333420/) — Hannover Re
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $110,000 to $160,000,
+- 🕒 **Posted:** 2026-12-07
+
+### [Associate Director, Wholesale Financial Control](https://www.linkedin.com/jobs/view/4499285135/) — RBC
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-07
 
-### [Senior Director, Enterprise Data Management](https://www.linkedin.com/jobs/view/4466099724/) — Versapay
-- 📍 **Location:** Canada
-- 💰 **Salary:** $190,000.00/yr - CA$230,000.00/yr
-- 🕒 **Posted:** 2026-12-07
-
-### [Director, Cyber Risk](https://www.linkedin.com/jobs/view/4446021230/) — Momentum Financial Services Group
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $175,000.00/yr - CA$190,000.00/yr
-- 🕒 **Posted:** 2026-12-07
-
-### [Director – Data, Analytics & AI (BFSI)](https://www.linkedin.com/jobs/view/4496468758/) — N2P Systems
+### [Vice President Finance](https://www.linkedin.com/jobs/view/4496473818/) — Thorek/Scott and Partners
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-07
 
-### [VP of Robotics Research (Remote)](https://www.linkedin.com/jobs/view/4499258862/) — Crewlia
-- 📍 **Location:** Canada
+### [Chief Financial Officer](https://www.linkedin.com/jobs/view/4499274147/) — Accountant Staffing
+- 📍 **Location:** Paradise, Newfoundland and Labrador, Canada
 - 🕒 **Posted:** 2026-12-07
 
-### [Director of Engineering, Internal Platforms (Remote)](https://www.linkedin.com/jobs/view/4499268304/) — Crewlia
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Director, Application Delivery & Support](https://www.linkedin.com/jobs/view/4496476714/) — CAA Club Group
-- 📍 **Location:** Vaughan, Ontario, Canada
-- 💰 **Salary:** $124,600.00/yr - CA$160,000.00/yr
-- 🕒 **Posted:** 2026-12-07
-
-### [Program Director - Financial Systems](https://www.linkedin.com/jobs/view/4497095398/) — AtkinsRéalis
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Director Program Management Office](https://www.linkedin.com/jobs/view/4496474467/) — Kellton
+### [Chief Financial Officer](https://www.linkedin.com/jobs/view/4488036160/) — GlassRatner Canada
 - 📍 **Location:** Ontario, Canada
 - 🕒 **Posted:** 2026-12-07
 
-### [Finance Director](https://www.linkedin.com/jobs/view/4496481544/) — Parklane
-- 📍 **Location:** Oakville, Ontario, Canada
+### [Director of Finance - Mining](https://www.linkedin.com/jobs/view/4493792393/) — ML6 Search + Talent Advisory
+- 📍 **Location:** Greater Toronto Area, Canada
+- 💰 **Salary:** $190,000 - $210,000
+- 🕒 **Posted:** 2026-12-07
+
+### [Director of Operations](https://www.linkedin.com/jobs/view/4496202866/) — New Media Manitoba
+- 📍 **Location:** Winnipeg, Manitoba, Canada
+- 💰 **Salary:** $80k–$100k/yr
+- 🕒 **Posted:** 2026-12-07
+
+### [Accounting Director](https://www.linkedin.com/jobs/view/4498600315/) — L'OCCITANE Group (B Corp)
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Regional Director of Operations](https://www.linkedin.com/jobs/view/4499263791/) — The Fastener Group Ltd.
+- 📍 **Location:** British Columbia, Canada
 - 🕒 **Posted:** 2026-12-07
