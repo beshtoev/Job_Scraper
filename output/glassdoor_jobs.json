@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-07 03:31 UTC",
+  "scraped_at": "2026-12-07 04:25 UTC",
   "total": 91,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "CGI",
@@ -2375,32 +2375,5 @@
       "geo_version": 1
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Versaterm",
-      "title": "Director, Product – Drones and Devices",
-      "location": "Vancouver, Canada",
-      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010345643301",
-      "date_posted": "2026-12-05",
-      "description": "Bachelor's degree in Business, Product Management, Engineering, or a related field; MBA or advanced degree preferred.",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "CAD",
-      "ats": "Glassdoor",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "Other Canada",
-      "geo_label": "Other Canada (BC)",
-      "geo_city": "Vancouver",
-      "geo_province": "BC",
-      "geo_lat": 49.2827,
-      "geo_lon": -123.1207,
-      "geo_distance_km": 3355.3,
-      "geo_rank": 433553,
-      "geo_source": "posting-city",
-      "geo_confidence": "medium",
-      "geo_detail": "",
-      "geo_version": 1
-    }
-  ]
+  "new_jobs": []
 }
