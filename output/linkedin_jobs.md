@@ -1,26 +1,44 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-07 22:30 UTC*
+*Last updated: 2026-12-07 23:16 UTC*
 
-**5 new role(s)** since last run · 11 total in last 1h
+**10 new role(s)** since last run · 16 total in last 1h
 
-### [Director, Technology, Enterprise Software](https://www.linkedin.com/jobs/view/4499430609/) — Campana Systems
-- 📍 **Location:** Canada
-- 💰 **Salary:** $150,000 to $200,000
-- 🕒 **Posted:** 2026-12-07
-
-### [Director Corporate Finance](https://www.linkedin.com/jobs/view/4489260369/) — Randstad Canada
+### [Director, Solutions Engineering](https://www.linkedin.com/jobs/view/4498646670/) — Scotiabank
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $160,000.00/yr - CA$200,000.00/yr
 - 🕒 **Posted:** 2026-12-07
 
-### [Director of Finance](https://www.linkedin.com/jobs/view/4499437454/) — North America Construction LTD
-- 📍 **Location:** Morriston, Ontario, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Director of Corporate and Financial Services (CFO/Treasurer)](https://www.linkedin.com/jobs/view/4499432746/) — Town of The Blue Mountains
-- 📍 **Location:** The Blue Mountains, Ontario, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [AVP for Credit Risk Analytics](https://www.linkedin.com/jobs/view/4499436620/) — MUFG
+### [Director, Solutions Engineering](https://www.linkedin.com/jobs/view/4498653434/) — Scotiabank
 - 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Global Alliance Director](https://www.linkedin.com/jobs/view/4499448315/) — Pigment
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Data Strategy & Data Enabled Solutions - Associate Director - Toronto](https://www.linkedin.com/jobs/view/4496807884/) — EY
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Director, Global HR Operations](https://www.linkedin.com/jobs/view/4498649685/) — Scotiabank
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Country Head of Commercial Finance](https://www.linkedin.com/jobs/view/4496801999/) — DLL
+- 📍 **Location:** Burlington, Ontario, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Director of Financial Reporting](https://www.linkedin.com/jobs/view/4498644380/) — Canadian Accounting Consultants [CPA Recruitment]
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Executive Director, Capital Planning](https://www.linkedin.com/jobs/view/4498658308/) — Government of Alberta
+- 📍 **Location:** Edmonton, Alberta, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Senior Director, Global Strategic Planning](https://www.linkedin.com/jobs/view/4496818362/) — WSP in Canada
+- 📍 **Location:** Montreal, Quebec, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Chief Executive Officer](https://www.linkedin.com/jobs/view/4498644532/) — German-Canadian Benevolent Society of BC
+- 📍 **Location:** Vancouver, British Columbia, Canada
 - 🕒 **Posted:** 2026-12-07
