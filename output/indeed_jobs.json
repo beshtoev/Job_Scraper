@@ -1,40 +1,7 @@
 {
-  "scraped_at": "2026-12-06 21:18 UTC",
-  "total": 1,
+  "scraped_at": "2026-12-07 04:08 UTC",
+  "total": 0,
   "new_count": 0,
-  "jobs": [
-    {
-      "company": "Sunlife",
-      "title": "Director, Product Strategy and Adoption",
-      "location": "Toronto, ON, CA",
-      "url": "https://ca.indeed.com/viewjob?jk=5b5db862a850b0e3",
-      "direct_url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Experienced-Jobs/job/Toronto-Ontario/Director--Product-Strategy-and-Adoption_JR00130663",
-      "company_url": "https://ca.indeed.com/cmp/Sunlife-c37d578b",
-      "date_posted": "2026-12-04",
-      "description": "You are as unique as your background, experience and point of view. Here, you’ll be encouraged, empowered and challenged to be your best self. You'll work with dynamic colleagues \\- experts in their fields \\- who are eager to share their knowledge with you. Your leaders will inspire and help you reach your potential and soar to new heights. Every day, you'll have new and exciting opportunities to make life brighter for our Clients \\- who are at the heart of everything we do.  \n\n\n\n  \n\nAt Sun Life, we're driven by our Purpose: helping our Clients achieve lifetime financial security and live healthier lives. Our values shape how we work: caring, authentic, bold, inspiring, and impactful.  \n\n\n\n  \n\nWhen you join Sun Life, you'll work with passionate colleagues and empowering leaders who support your growth and celebrate your contributions, so you can make a meaningful difference in our Clients' lives.  \n\n\n\n  \n\nDiscover how you can make a difference in the lives of individuals, families and communities around the world.  \n\n\n\n  \n\n**Job Description:**\n\nThe Director, Product Strategy \\& Adoption is accountable for defining the strategic direction, adoption approach, and enterprise feedback loops for the Governance by Design product ecosystem. The role translates governance requirements, stakeholder needs, regulatory expectations, technology opportunities, and organizational priorities into a cohesive product strategy that accelerates technology delivery while strengthening governance, transparency, and risk oversight.  \n\n\n\n  \n\nWorking across Platform, Data, Technology, Enterprise Risk Management, Business Group GRC, Operations, and business stakeholders, the Director leads product strategy, enterprise adoption, organizational readiness, workforce enablement, and benefits realization. The role drives sustainable transformation through influence, partnership, and enterprise leadership.  \n\n\n\n  \n\n**What will you do?**\n\n**Product Strategy \\& Roadmap Leadership**\n\n* Define and maintain the Governance by Design vision, roadmap, priorities, and long\\-term evolution.\n* Translate governance requirements, regulatory developments, stakeholder needs, market trends, and technology opportunities into product priorities and strategic investments.\n* Lead portfolio planning across governance workflows, AI\\-enabled capabilities, automation, reporting, insights, and risk oversight.\n* Establish outcome\\-based objectives, adoption measures, and value realization metrics.\n* Develop business cases and executive recommendations to support investment and prioritization decisions.\n* Use stakeholder feedback, adoption insights, and performance metrics to continuously improve the roadmap and simplify governance experiences.\n\n**Adoption, Change \\& Enablement**\n\n* Define and execute the enterprise adoption and enablement strategy for Governance by Design.\n* Lead stakeholder engagement, organizational readiness, implementation planning, and change management activities.\n* Build strong partnerships across Technology, Risk, Compliance, Privacy, Data Governance, Architecture, Operations, and business functions.\n* Develop scalable implementation playbooks, communications, toolkits, guidance, and adoption resources.\n* Identify and address adoption risks, stakeholder barriers, and transformation challenges.\n* Establish adoption, maturity, stakeholder satisfaction, and value realization measures, providing executive reporting and insights on progress.\n* Drive sustainable behavioural and operational changes that improve governance effectiveness, transparency, efficiency, and user experience.\n\n**Workforce Capability \\& Learning**\n\n* Define capability development priorities supporting AI\\-enabled governance operations.\n* Support learning pathways, onboarding, and enablement programs for governance practitioners, technology teams, risk stakeholders, and business partners.\n* Promote governance literacy, AI literacy, Responsible AI practices, and risk awareness.\n* Support communities of practice and knowledge sharing, using stakeholder feedback to continuously improve enablement.\n\n**Leadership Responsibilities**\n\n* Provide strategic leadership across Governance by Design product strategy, adoption, and change.\n* Influence senior leaders on product priorities, organizational readiness, adoption, and value realization.\n* Coach leaders and stakeholders through strategic prioritization and transformation challenges.\n* Champion customer\\-centricity, human\\-centered design, collaboration, accountability, and outcome\\-based decision making.\n* Build strong partnerships across business, technology, governance, and risk communities.\n\n**Decision Rights**\n\n* Governance by Design strategy, roadmap, and prioritization recommendations.\n* Adoption, stakeholder engagement, and enablement approaches.\n* Learning and workforce capability priorities.\n* Adoption metrics, value realization frameworks, and success measures.\n* Product investment recommendations and portfolio trade\\-offs.\n* Implementation guidance and supporting toolkits.\n\n**What you’ll need to succeed**\n\n* 10\\+ years of progressive leadership experience in product strategy, digital transformation, technology, governance, organizational change, or related disciplines.\n* Demonstrated success leading enterprise transformation, product strategy, and adoption within complex, matrixed organizations.\n* Strong experience influencing senior stakeholders across business, technology, risk, and governance.\n* Strong understanding of governance, risk, compliance, technology delivery, and operating model transformation.\n* Experience with product\\-led methodologies, customer\\-centric design, organizational change, and value realization.\n* Experience with AI\\-enabled solutions, automation, analytics, or digital transformation.\n* Financial services or other highly regulated industry experience is an asset.\n* University degree in Business, Technology, Strategy, Organizational Development, Risk Management, Human Resou",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "thebrightside@sunlife.com",
-      "ats": "Indeed",
-      "work_mode": "On-site",
-      "work_mode_evidence": "description",
-      "geo_category": "Toronto",
-      "geo_label": "Toronto",
-      "geo_city": "Toronto",
-      "geo_province": "ON",
-      "geo_lat": 43.6532,
-      "geo_lon": -79.3832,
-      "geo_distance_km": 6.1,
-      "geo_rank": 61,
-      "geo_source": "posting-city",
-      "geo_confidence": "medium",
-      "geo_detail": "",
-      "geo_version": 1
-    }
-  ],
+  "jobs": [],
   "new_jobs": []
 }
