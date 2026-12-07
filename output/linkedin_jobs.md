@@ -1,48 +1,57 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-07 18:55 UTC*
+*Last updated: 2026-12-07 20:03 UTC*
 
-**11 new role(s)** since last run · 32 total in last 1h
+**12 new role(s)** since last run · 40 total in last 1h
 
-### [Senior Director, Total Portfolio Strategy & Risk](https://www.linkedin.com/jobs/view/4414654470/) — HOOPP (Healthcare of Ontario Pension Plan)
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Vice President, Growth](https://www.linkedin.com/jobs/view/4498484317/) — Dexcent
-- 📍 **Location:** Alberta, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Chief Revenue and Operating Officer (Remote, Edmonton)](https://www.linkedin.com/jobs/view/4499291904/) — Blacksmith Agency
+### [Senior Director, Enterprise Data Management](https://www.linkedin.com/jobs/view/4466099724/) — Versapay
 - 📍 **Location:** Canada
+- 💰 **Salary:** $190,000.00/yr - CA$230,000.00/yr
 - 🕒 **Posted:** 2026-12-07
 
-### [Fractional Director of Operations & Operational Management](https://www.linkedin.com/jobs/view/4499292644/) — BoomerangFX
+### [Senior Director, Oncology Clinical Intelligence & Evidence](https://www.linkedin.com/jobs/view/4498490408/) — AstraZeneca
 - 📍 **Location:** Mississauga, Ontario, Canada
 - 🕒 **Posted:** 2026-12-07
 
-### [Director, Application Delivery & Support](https://www.linkedin.com/jobs/view/4496476714/) — CAA Club Group
+### [Director, Global GTM Operation](https://www.linkedin.com/jobs/view/4489781838/) — EZRA
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $140,000 - $160,000
+- 🕒 **Posted:** 2026-12-07
+
+### [Vice President, Marketing](https://www.linkedin.com/jobs/view/4491659151/) — WOW 1 DAY PAINTING
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 💰 **Salary:** $160,000-190,000
+- 🕒 **Posted:** 2026-12-07
+
+### [Director, Club Operations](https://www.linkedin.com/jobs/view/4496480507/) — CAA Club Group
 - 📍 **Location:** Vaughan, Ontario, Canada
+- 💰 **Salary:** $124,600.00/yr - CA$166,100.00/yr
 - 🕒 **Posted:** 2026-12-07
 
-### [AVP/ VP, Delivery Lead](https://www.linkedin.com/jobs/view/4496498516/) — Chubb
+### [Director, Corporate Services](https://www.linkedin.com/jobs/view/4498617949/) — Ontario Public Service Leadership | Leadership dans la fonction publique de l’Ontario
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $160,317.00/yr - CA$201,962.00/yr
+- 🕒 **Posted:** 2026-12-07
+
+### [Associate Director, Sales Support Enablement](https://www.linkedin.com/jobs/view/4499272912/) — BMO
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-07
 
-### [AVP / VP Delivery Lead](https://www.linkedin.com/jobs/view/4499290450/) — Chubb
+### [Director, AI Solutions Architect](https://www.linkedin.com/jobs/view/4439343644/) — Brookfield
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-07
 
-### [VP, Finance](https://www.linkedin.com/jobs/view/4499402794/) — Planitar Inc.
-- 📍 **Location:** Waterloo, Ontario, Canada
+### [Director of Finance](https://www.linkedin.com/jobs/view/4498617986/) — GJV Group
+- 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-07
 
-### [Director – Data, Analytics & AI (BFSI)](https://www.linkedin.com/jobs/view/4496468758/) — N2P Systems
+### [Director of Accounting](https://www.linkedin.com/jobs/view/4498627594/) — Winchesters
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-07
 
-### [Director, Data Architecture & Information Management](https://www.linkedin.com/jobs/view/4442118411/) — Momentum Financial Services Group
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Sr Director/Director, Strategy & Delivery (Oncology)](https://www.linkedin.com/jobs/view/4498294951/) — Syneos Health
+- 📍 **Location:** Ontario, Canada
 - 🕒 **Posted:** 2026-12-07
 
-### [DIRECTOR OF INFORMATION TECHNOLOGY](https://www.linkedin.com/jobs/view/4499408004/) — Lacroix Médecine Privée
-- 📍 **Location:** Québec, Quebec, Canada
+### [Director, Project & Commercial Development](https://www.linkedin.com/jobs/view/4492857112/) — pH7 Technologies
+- 📍 **Location:** Vancouver, British Columbia, Canada
 - 🕒 **Posted:** 2026-12-07
