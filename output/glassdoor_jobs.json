@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-07 05:51 UTC",
+  "scraped_at": "2026-12-07 06:52 UTC",
   "total": 31,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "CGI",
@@ -812,32 +812,5 @@
       "geo_version": 1
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Simplycan",
-      "title": "Head of Web Development & Digital Marketing",
-      "location": "North Vancouver, Canada",
-      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010346643209",
-      "date_posted": "2026-12-07",
-      "description": "Front-end and back-end development. This opportunity will initially be project-based, with the potential to evolve into a long-term role with greater…",
-      "salary": "$75k/yr",
-      "salary_source": "employer",
-      "salary_currency": "CAD",
-      "ats": "Glassdoor",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "Canada (unspecified)",
-      "geo_label": "Canada (unspecified)",
-      "geo_city": "North Vancouver",
-      "geo_province": "",
-      "geo_lat": null,
-      "geo_lon": null,
-      "geo_distance_km": null,
-      "geo_rank": 599999,
-      "geo_source": "inferred",
-      "geo_confidence": "low",
-      "geo_detail": "",
-      "geo_version": 1
-    }
-  ]
+  "new_jobs": []
 }
