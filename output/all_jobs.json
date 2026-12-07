@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 00:00 UTC",
+  "updated_at": "2026-12-07 00:42 UTC",
   "jobs": [
     {
       "company": "RBC",
@@ -57736,7 +57736,7 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "ZipRecruiter",
-      "work_mode": "On-site",
+      "work_mode": "Hybrid",
       "work_mode_evidence": "description",
       "geo_category": "Canada (unspecified)",
       "geo_label": "Canada (unspecified)",
@@ -157625,31 +157625,6 @@
       "geo_source": "inferred",
       "geo_confidence": "low",
       "geo_detail": "only country stated",
-      "geo_version": 1
-    },
-    {
-      "company": "PepsiCo",
-      "title": "Director, Digital Commerce",
-      "location": "Mississauga, Ontario, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4486609010/",
-      "date_posted": "2026-11-07",
-      "salary": "",
-      "ats": "LinkedIn",
-      "description": "Overview\n\nWe are seeking a Director, Digital Commerce to lead PepsiCo Canada’s next phase of digital growth. This role will shape and deliver an integrated digital commerce strategy across customers, channels and brands. The Director will lead priority initiatives, embed digital commerce in omnichannel planning, build cross-functional partnerships and drive sustainable growth through strategic investment, capability building and talent development.\n\nWhat you can expect from us:\n\nCompetitive compensation and comprehensive benefits designed to fit your unique needs\nA dynamic and inclusive culture that promotes you to bring your whole self to work\nInspiring positive change for people and the planet with sustainability goals\nA supportive team that will encourage your professional growth and development\n\nResponsibilities\n\nOwn PepsiCo Canada’s digital commerce strategy and roadmap, defining growth priorities, investments, milestones and performance measures.\nLead strategies for priority digital customers and platforms, including omnichannel retailers, Amazon and delivery partners.\nBuild senior customer partnerships and joint business plans across sales, assortment, content, retail media, availability, service and data sharing.\nEmbed digital commerce into commercial planning and ways of working across the organization.\nImprove online assortment, availability, visibility, content quality and conversion by setting standards and addressing execution gaps.\nGuide marketing and retail media investments, using performance and incremental growth to prioritize the strongest opportunities.\nAdvance data, analytics and technology capabilities by connecting dashboards and retailer data to improve decision-making.\nPartner with supply chain and customer teams to improve fulfillment, in-stock performance and online assortment across digital channels.\nIdentify and scale new growth opportunities, including digital-first products, emerging platforms, new business models and pilot programs.\nLead and develop the digital commerce team, clarify accountabilities and build specialist capabilities.\nInfluence senior leaders, clarify trade-offs and secure the resources and decisions needed to deliver the strategy.\nTranslate customer, shopper and financial data into clear performance insights, risks and recommendations for senior leaders.\n\nQualifications\n\nA post-secondary degree; advanced business education is an asset.\n10+ years of progressive leadership experience in customer development, digital commerce, sales or marketing.\nProven success leading complex customer or channel strategies and cross-functional growth.\nStrong knowledge of omnichannel retail, online grocery, digital marketplaces, retail media, digital shelf practices and shopper behaviour.\nExperience with Amazon Vendor Central, retail media platforms, retailer data and performance marketing is an asset.\nStrong commercial and financial acumen to balance growth, share, investment and profitability.\nThe ability to translate complex data into clear insights and recommendations.\nProven ability to align senior stakeholders, challenge constructively and mobilize teams.\nPeople leadership experience developing talent, clarifying accountabilities and building an inclusive, high-performance culture.\nEntrepreneurial, agile and comfortable building capabilities in a fast-paced environment.\nExceptional communication and storytelling for customers and senior executives.\n\nCareers to Smile About:\n\nAt PepsiCo, you’ll discover a place where our mission is to create smiles around the world. With a portfolio of more than 500 beloved brands including, Gatorade, Lay’s and Quaker, our work touches millions of people every day.\n\nAt the heart of the company is a team of thinkers, creators, and problem-solvers who collaborate to innovate and turn ideas into action. Driven by innovation and a focus on creating joyful moments through food and drinks, our decisions are guided by consumer centricity, creating opportunities for our associates to do meaningful work and make a lasting impact in the communities we serve.\n\nWhatever your role, you’ll be part of a global community that values your ideas and empowers you to make an impact, on your career and on the world around you.\n\nPepsiCo may use Artificial Intelligence as part of its hiring process.  Specifically, we may use AI-based tools to screen, assess, or select applicants.\n\nThis posting is for an existing vacancy.\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nManufacturing and Food and Beverage Services",
-      "first_seen": "2026-11-07T00:40:07Z",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "GTA",
-      "geo_label": "GTA",
-      "geo_city": "Mississauga",
-      "geo_province": "ON",
-      "geo_lat": 43.589,
-      "geo_lon": -79.6441,
-      "geo_distance_km": 23.9,
-      "geo_rank": 100239,
-      "geo_source": "posting-city",
-      "geo_confidence": "medium",
-      "geo_detail": "",
       "geo_version": 1
     }
   ]
