@@ -1,6 +1,9 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-07 10:08 UTC*
+*Last updated: 2026-12-07 10:57 UTC*
 
-**0 new role(s)** since last run · 1 total in last 1h
+**1 new role(s)** since last run · 2 total in last 1h
 
-No new roles since the last run.
+### [Senior Director, Consumer-Driven Banking](https://www.linkedin.com/jobs/view/4496451495/) — Bank of Canada
+- 📍 **Location:** Ottawa, Ontario, Canada
+- 💰 **Salary:** $229,265 to $269,724
+- 🕒 **Posted:** 2026-12-07
