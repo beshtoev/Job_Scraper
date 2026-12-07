@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-07 05:04 UTC",
+  "scraped_at": "2026-12-07 05:30 UTC",
   "total": 1,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Vital Bio",
@@ -28,30 +28,5 @@
       "geo_version": 1
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Vital Bio",
-      "title": "Chief of Staff to the CEO",
-      "location": "Oakville, Ontario, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4496423676/",
-      "date_posted": "2026-12-07",
-      "salary": "$140,000.00/yr - CA$160,000.00/yr",
-      "ats": "LinkedIn",
-      "description": "VitalBio exists to make diagnostics ubiquitous, moving healthcare beyond episodic encounters toward proactive, accessible care. Our chemistry, microfluidics, engineering, software, and manufacturing teams are building VitalOne to bring routine blood testing into the patient visit. As we transition from R&D toward commercialization, we are looking for a Chief of Staff to work directly with our CEO and help drive critical business priorities during a defining stage of the company's growth.\n\nAbout you:\n\nYou are a sharp, hands-on operator who is equally comfortable shaping strategy and driving execution. You know how to turn business priorities into action, accelerate decision-making, and solve complex problems that don't always have a clear owner.\n\nWhether shaping a board presentation, delivering on a partner commitment, or rolling up your sleeves to solve an urgent operational challenge, you protect the leadership team’s focus while helping them and the broader business move faster.\n\nYou work well in ambiguity without a playbook, balancing relentless agility with the discipline required in medical diagnostics. You communicate with candor and zero ego, know when to act independently and when to challenge a decision. You are intellectually curious about the science and engineering behind VitalOne, set a high standard for execution, and take ownership of outcomes, not just activities.\n\nSuccess in this role means the CEO has more time to focus on the company's most important decisions, critical initiatives move faster, and teams deliver on their commitments.\n\nFor someone aspiring to lead a function or business in the future, this role offers firsthand experience in executive decision-making, scaling a business, and bringing a complex technology from R&D to market.\n\nWhat you'll do:\n\nExecutive Operations\n\nWork directly with the CEO to translate business priorities into actionable plans, prepare briefings for key meetings and decisions, and partner with the Executive Assistant to keep the CEO focused on the company's most important priorities.\nAttend key internal and external meetings alongside or on behalf of the CEO, representing business priorities, advancing decisions, and ensure teams follow through on commitments.\nIdentify emerging business risks, roadblocks, and competing priorities before they require CEO intervention.\n\nStrategy and Communications\n\nOwn the development of investor updates, board presentations, strategy memos, and company-wide communications, working directly with functional leaders to ensure accuracy and clarity.\nConduct independent analysis, challenge assumptions, and develop recommendations to support critical business decisions.\nBuild relationships with external partners and their leadership teams, follow through on commitments, and identify opportunities to strengthen those partnerships.\nSupport external communications, from preparing the CEO for press interviews to ensuring effective follow-through after VitalOne clinical demonstrations.\n\nCross-Functional Problem Solving\n\nOwn high-priority strategic and operational initiatives from start to finish, bringing teams together to deliver results without introducing unnecessary bureaucracy.\nStep into urgent operational challenges, whether coordinating a demonstration for a visiting clinical team or unblocking a critical partner commitment.\nPartner with the CEO, Head of Talent Acquisition, and hiring managers to drive executive and business-critical hiring, shape role requirements, identify exceptional talent, and accelerate hiring decisions.\nEnsure all work is performed in accordance with applicable Quality Management System (QMS) documentation and procedures.\n\nWhat you need:\n\n5+ years of experience in strategy, management consulting, finance, product management, startup operations, or a similarly demanding environment.\nA proven track record of independently owning complex, cross-functional initiatives from start to finish, solving unfamiliar problems, and delivering meaningful business results in fast-moving environments.\nStrong analytical and commercial acumen, with the ability to break down complex problems and make sound, evidence-based recommendations.\nExceptional written and verbal communication skills, with the ability to translate complex technical and business discussions into clear executive-level communications.\nA high degree of discretion, sound judgment, and the confidence to give direct, constructive feedback to executives and peers.\nAbility to influence without authority, build trust across functions, and drive accountability while maintaining attention to detail as priorities shift.\nAbility to work full-time on-site in Oakville, Ontario, with approximately 25% travel.\n\nBonus points for:\n\nExperience working directly with founders or executive leadership in a high-growth, venture-backed company.\nExperience in medical devices, diagnostics, life sciences, or regulated hardware/software environments.\nExperience scaling operations or supporting a business through clinical validation or commercial launch.\nExperience building a function, launching a new business initiative, or scaling an operational capability.\n\nCompensation:\n\nThe salary range for this position is $140,000 - 160,000 CAD annually, plus equity and benefits. Compensation will be determined based on the individual's demonstrated experience.\n\nThis role is a current, onsite vacancy.\n\nAbout Vital Bio\n\nVital is revolutionizing point-of-care diagnostics with our VitalOne platform, delivering real-time care wherever patients are. Our mission is to democratize health technology, making healthcare more accessible and proactive.\n\nOur global team of experts spans chemistry, software, engineering, and microfluidics. We thrive on change, operate on trust, and value diverse perspectives. Our growth-minded culture empowers front-line decision-making and fosters impactful work.\n\nWe seek tenacious, bold individuals ready to transform healthcare. At Vital, your talent will make a difference as we work to ensure everyone has access to care when and where they need it.\n\nVital Biosciences Inc. is an equal opportunity employer and values diversity in the workplace. We are therefore happy to accommodate any individual needs in keeping with the Ontario Human Rights Code and the Accessibility for Ontarians with Disabilities Act. If you require accommodation in order to participate in our hiring process, please contact us to make your needs known in advance\n\nAs part of our recruitment process, we may use automated or AI-supported tools to assist with application review and screening. These tools are used to support, not replace, human decision-making. Final hiring decisions are always made by our hiring team.\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nBiotechnology Research",
-      "work_mode": "On-site",
-      "work_mode_evidence": "description",
-      "geo_category": "GTA",
-      "geo_label": "GTA",
-      "geo_city": "Oakville",
-      "geo_province": "ON",
-      "geo_lat": 43.4675,
-      "geo_lon": -79.6877,
-      "geo_distance_km": 35.6,
-      "geo_rank": 100356,
-      "geo_source": "posting-city",
-      "geo_confidence": "medium",
-      "geo_detail": "",
-      "geo_version": 1
-    }
-  ]
+  "new_jobs": []
 }
