@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 13:32 UTC",
+  "updated_at": "2026-12-07 13:57 UTC",
   "jobs": [
     {
       "company": "C.A.T. North America Inc.",
@@ -58436,7 +58436,7 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "ZipRecruiter",
-      "work_mode": "On-site",
+      "work_mode": "Hybrid",
       "work_mode_evidence": "description",
       "geo_category": "Canada (unspecified)",
       "geo_label": "Canada (unspecified)",
@@ -157811,5 +157811,6 @@
         "https://www.linkedin.com/jobs/view/4472241241/"
       ]
     }
-  ]
+  ],
+  "total": 5309
 }
