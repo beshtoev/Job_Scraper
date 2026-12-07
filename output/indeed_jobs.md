@@ -1,16 +1,20 @@
 # 🟦 Indeed — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-07 18:02 UTC*
+*Last updated: 2026-12-07 20:04 UTC*
 
-**2 new role(s)** since last run · 2 total in last 24h
+**3 new role(s)** since last run · 5 total in last 24h
 
-### [Finance Director](https://ca.indeed.com/viewjob?jk=4aff0194000e98f3) — Parklane Mechanical Acoustics
-- 📍 **Location:** Oakville, ON, CA
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-07
-
-### [Director - FPM Reporting](https://ca.indeed.com/viewjob?jk=f776b56338f1b508) — BMO Financial Group
+### [VP, Sales & Growth, Canada](https://ca.indeed.com/viewjob?jk=4925f7b23bc1a872) — NowVertical
 - 📍 **Location:** Toronto, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-07
+
+### [Director, Solutions Engineering](https://ca.indeed.com/viewjob?jk=3d7ce3b58bc55be9) — Scotiabank
+- 📍 **Location:** Toronto, ON, CA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-07
+
+### [SVP Commercial, Canada](https://ca.indeed.com/viewjob?jk=7e29acd0508aadf0) — NowVertical
+- 📍 **Location:** Toronto, ON, CA
+- **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-07
