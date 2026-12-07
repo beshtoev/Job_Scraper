@@ -490,3 +490,37 @@ def test_freshteam_spells_out_canada_so_ca_is_not_california(monkeypatch):
     jobs = P.fetch_freshteam({"company": "Acme", "ats": "freshteam", "slug": "acme"})
     assert [j["location"] for j in jobs] == ["Toronto, Canada", "Austin, TX, US"]
     assert S.is_target_location(jobs[0]["location"])
+
+
+def test_radancy_pages_rows_and_opens_only_passing_job_pages(monkeypatch):
+    import portal_scraper as P
+    row = ('<li><button data-job-id="{id}">Save</button>'
+           '<a href="/en/job/{city}/x/2649/{id}" data-job-id="{id}"><h2>{title}</h2>'
+           '<span class="job-location"><strong>Location: </strong>{loc}</span></a></li>')
+    pages = {
+        1: '<section data-total-pages="2">' + row.format(id=1, city="toronto", title="Director, Finance", loc="Toronto, Canada")
+           + row.format(id=2, city="paris", title="Director, Finance", loc="Paris, France") + '</section>',
+        2: '<section data-total-pages="2">' + row.format(id=3, city="toronto", title="Lab Technician", loc="Toronto, Canada")
+           + row.format(id=1, city="toronto", title="Director, Finance", loc="Toronto, Canada") + '</section>',
+    }
+    calls = []
+
+    def fake_json(url, payload=None, headers=None):
+        page = int(re.search(r"CurrentPage=(\d+)", url).group(1))
+        assert "OrganizationIds=2649" in url and url.startswith("https://jobs.example.com/en/search-jobs/results?")
+        return {"results": pages[page]}
+
+    def fake_text(url):
+        calls.append(url)
+        return '<script type="application/ld+json">{"description": "<p>Lead FP&amp;A</p>", "datePosted": "2026-12-01"}</script>'
+
+    import re
+    monkeypatch.setattr(P, "http_json", fake_json)
+    monkeypatch.setattr(P, "http_text", fake_text)
+    jobs = P.fetch_radancy({"company": "Acme", "ats": "radancy", "slug": "2649",
+                            "careers_url": "https://jobs.example.com/en/search-jobs"})
+    assert [(j["title"], j["location"]) for j in jobs] == [
+        ("Director, Finance", "Toronto, Canada"), ("Director, Finance", "Paris, France"), ("Lab Technician", "Toronto, Canada")]
+    assert jobs[0]["url"] == "https://jobs.example.com/en/job/toronto/x/2649/1"
+    assert calls == ["https://jobs.example.com/en/job/toronto/x/2649/1"]
+    assert "Lead FP&A" in jobs[0]["description"] and jobs[0]["date_posted"] == "2026-12-01"

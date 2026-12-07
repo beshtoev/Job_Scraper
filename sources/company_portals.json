@@ -55,8 +55,8 @@
   ],
   "counts": {
     "companies": 422,
-    "pollable": 293,
-    "unresolved": 129
+    "pollable": 294,
+    "unresolved": 128
   },
   "companies": [
     {
@@ -3931,15 +3931,15 @@
     {
       "company": "Sanofi",
       "archetype": "D",
-      "ats": "",
-      "slug": "",
-      "careers_url": "",
+      "ats": "radancy",
+      "slug": "2649",
+      "careers_url": "https://jobs.sanofi.com/en/search-jobs",
       "source": "seed:european-pharma",
       "include": [],
       "exclude": [],
       "searches": [],
-      "enabled": false,
-      "resolution_status": "unresolved"
+      "enabled": true,
+      "resolution_status": "resolved"
     },
     {
       "company": "Scale AI",
