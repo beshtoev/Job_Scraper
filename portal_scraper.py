@@ -206,11 +206,20 @@ def fetch_workable(entry: dict) -> list[dict]:
 
 
 def fetch_smartrecruiters(entry: dict) -> list[dict]:
-    data = http_json(f"https://api.smartrecruiters.com/v1/companies/{entry['slug']}/postings?limit=100")
-    if not isinstance(data, dict) or not isinstance(data.get("content"), list):
-        raise SourceFailure("missing content array")
+    # The API returns at most 100 postings a call; page with offset up to totalFound (Dexterra
+    # has ~480, of which only the first 100 were read before 2026-12-07).
+    items, offset, total = [], 0, None
+    while offset < 3000:
+        data = http_json(f"https://api.smartrecruiters.com/v1/companies/{entry['slug']}/postings?limit=100&offset={offset}")
+        if not isinstance(data, dict) or not isinstance(data.get("content"), list):
+            raise SourceFailure("missing content array")
+        items.extend(data["content"])
+        total = data.get("totalFound") if isinstance(data.get("totalFound"), int) else len(items)
+        offset += 100
+        if not data["content"] or offset >= total:
+            break
     out = []
-    for item in data["content"]:
+    for item in items:
         loc = item.get("location") or {}
         title = item.get("name", "")
         description = ""

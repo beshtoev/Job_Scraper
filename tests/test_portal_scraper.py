@@ -524,3 +524,21 @@ def test_radancy_pages_rows_and_opens_only_passing_job_pages(monkeypatch):
     assert jobs[0]["url"] == "https://jobs.example.com/en/job/toronto/x/2649/1"
     assert calls == ["https://jobs.example.com/en/job/toronto/x/2649/1"]
     assert "Lead FP&A" in jobs[0]["description"] and jobs[0]["date_posted"] == "2026-12-01"
+
+
+def test_smartrecruiters_pages_past_first_100(monkeypatch):
+    import portal_scraper as P
+    import re
+    urls = []
+
+    def fake_json(url, payload=None, headers=None):
+        urls.append(url)
+        offset = int(re.search(r"offset=(\d+)", url).group(1))
+        n = min(100, 230 - offset)
+        return {"totalFound": 230, "content": [
+            {"id": str(offset + i), "name": "Lab Tech", "location": {"city": "Toronto", "country": "ca"}} for i in range(n)]}
+
+    monkeypatch.setattr(P, "http_json", fake_json)
+    jobs = P.fetch_smartrecruiters({"company": "Acme", "ats": "smartrecruiters", "slug": "Acme"})
+    assert len(jobs) == 230 and len({j["url"] for j in jobs}) == 230
+    assert [re.search(r"offset=(\d+)", u).group(1) for u in urls] == ["0", "100", "200"]
