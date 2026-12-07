@@ -1,5 +1,5 @@
 # 🟩 Glassdoor — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-06 22:46 UTC*
+*Last updated: 2026-12-07 00:00 UTC*
 
 **0 new role(s)** since last run · 16 total in last 24h
 
