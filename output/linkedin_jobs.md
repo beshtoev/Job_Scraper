@@ -1,12 +1,13 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-07 12:49 UTC*
+*Last updated: 2026-12-07 13:27 UTC*
 
-**2 new role(s)** since last run · 2 total in last 1h
+**2 new role(s)** since last run · 3 total in last 1h
 
-### [Director of Finance, CPA](https://www.linkedin.com/jobs/view/4499250248/) — JobsMedia.io
-- 📍 **Location:** Montreal, Quebec, Canada
+### [Account Director](https://www.linkedin.com/jobs/view/4452707669/) — Via
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 💰 **Salary:** $160,000-$200,000
 - 🕒 **Posted:** 2026-12-07
 
-### [Expert Opportunity - VP of Business Operations ($80/hr, up to $1,600/week)](https://www.linkedin.com/jobs/view/4442703366/) — Begun
-- 📍 **Location:** Canada
+### [Directeur de la tarification / Pricing Director](https://www.linkedin.com/jobs/view/4496472130/) — C.A.T. North America Inc.
+- 📍 **Location:** Greater Toronto Area, Canada
 - 🕒 **Posted:** 2026-12-07
