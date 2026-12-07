@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-07 05:30 UTC",
+  "updated_at": "2026-12-07 05:51 UTC",
   "jobs": [
+    {
+      "company": "Simplycan",
+      "title": "Head of Web Development & Digital Marketing",
+      "location": "North Vancouver, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010346643209",
+      "date_posted": "2026-12-07",
+      "description": "Front-end and back-end development. This opportunity will initially be project-based, with the potential to evolve into a long-term role with greater…",
+      "salary": "$75k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-07T05:51:21Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Canada (unspecified)",
+      "geo_label": "Canada (unspecified)",
+      "geo_city": "North Vancouver",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 599999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "",
+      "geo_version": 1
+    },
     {
       "company": "Walmart Global Tech",
       "title": "(CAN) Senior Director, Digital Strategy and Media",
@@ -6972,14 +6999,14 @@
       "first_seen": "2026-12-04T20:44:50Z",
       "work_mode": "Remote",
       "work_mode_evidence": "title/location",
-      "geo_category": "Canada Remote",
-      "geo_label": "Canada Remote (ON)",
+      "geo_category": "GTA",
+      "geo_label": "GTA",
       "geo_city": "Vaughan",
       "geo_province": "ON",
       "geo_lat": 43.8372,
       "geo_lon": -79.5083,
       "geo_distance_km": 17.0,
-      "geo_rank": 300170,
+      "geo_rank": 100170,
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
@@ -157460,5 +157487,6 @@
       "geo_detail": "",
       "geo_version": 1
     }
-  ]
+  ],
+  "total": 5299
 }
