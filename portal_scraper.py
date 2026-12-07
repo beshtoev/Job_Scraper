@@ -1518,6 +1518,74 @@ def fetch_successfactors(entry: dict) -> list[dict]:
     return out
 
 
+
+_RADANCY_ITEM = re.compile(r"<a\s+href=\"(/[^\"]*/job/[^\"]+)\"[^>]*data-job-id=\"(\d+)\"[^>]*>(.*?)</a>", re.I | re.S)
+_RADANCY_TITLE = re.compile(r"<h2[^>]*>(.*?)</h2>", re.I | re.S)
+_RADANCY_LOC = re.compile(r"class=\"job-location\"[^>]*>(.*?)</span>", re.I | re.S)
+_RADANCY_LDJSON = re.compile(r"<script type=\"application/ld\+json\">(.*?)</script>", re.I | re.S)
+
+
+def _radancy_detail(url: str) -> tuple[str, str]:
+    """Description and datePosted from a Radancy job page's JSON-LD; blanks on failure."""
+    try:
+        node = json.loads(_RADANCY_LDJSON.search(http_text(url)).group(1))
+    except (SourceFailure, AttributeError, ValueError):
+        return "", ""
+    return strip_html(node.get("description", "")), str(node.get("datePosted") or "")
+
+
+def _radancy_place_ok(location: str) -> bool:
+    try:
+        import scrape_jobs
+        return scrape_jobs.is_target_location(location)
+    except (ImportError, SystemExit):
+        return True
+
+
+def fetch_radancy(entry: dict) -> list[dict]:
+    """Radancy (TalentBrew) career sites, e.g. jobs.sanofi.com/en/search-jobs. The search page
+    loads its rows from <site>/<lang>/search-jobs/results, which returns JSON whose "results"
+    is the HTML list, 100 rows a page. slug is the Radancy organization id (data-org-id).
+    Added 2026-12-07 for Sanofi."""
+    m = re.match(r"(https?://[^/]+)(/[a-z]{2}(?:-[a-z]{2})?)?/", entry.get("careers_url", "") + "/", re.I)
+    if not m:
+        raise SourceFailure("careers_url is not a Radancy site")
+    base, lang = m.group(1), m.group(2) or ""
+    out, seen, page, pages = [], set(), 1, 1
+    while page <= pages and page <= 40:
+        query = urllib.parse.urlencode({
+            "ActiveFacetID": 0, "CurrentPage": page, "RecordsPerPage": 100, "Distance": 50,
+            "RadiusUnitType": 0, "ShowRadius": "False", "IsPagination": "True" if page > 1 else "False",
+            "FacetType": 0, "SearchResultsModuleName": "Search Results",
+            "SearchFiltersModuleName": "Search Filters", "SortCriteria": 0, "SortDirection": 0,
+            "SearchType": 5, "OrganizationIds": entry.get("slug", "")})
+        data = http_json(f"{base}{lang}/search-jobs/results?{query}",
+                         headers={"X-Requested-With": "XMLHttpRequest"})
+        html_rows = data.get("results") if isinstance(data, dict) else None
+        if not isinstance(html_rows, str):
+            raise SourceFailure("missing results HTML")
+        total = re.search(r"data-total-pages=\"(\d+)\"", html_rows)
+        pages = int(total.group(1)) if total else pages
+        for href, job_id, body in _RADANCY_ITEM.findall(html_rows):
+            if job_id in seen:
+                continue
+            seen.add(job_id)
+            title_m, loc_m = _RADANCY_TITLE.search(body), _RADANCY_LOC.search(body)
+            title = strip_html(title_m.group(1)) if title_m else ""
+            location = re.sub(r"^\s*Location:\s*", "", strip_html(loc_m.group(1)) if loc_m else "", flags=re.I)
+            url = base + href
+            # Big global boards (Sanofi: 1,000+ rows): open the job page only for rows that could pass.
+            wanted = _title_relevant(title) and _radancy_place_ok(location)
+            description, date_posted = _radancy_detail(url) if wanted else ("", "")
+            out.append(posting(entry, title=title, url=url, location=location, req_id=job_id,
+                               date_posted=date_posted, description=description,
+                               remote=True if "remote" in location.lower() else None))
+        page += 1
+    if not out:
+        raise SourceFailure("no Radancy rows parsed")
+    return out
+
+
 FETCHERS = {
     "greenhouse": fetch_greenhouse,
     "ashby": fetch_ashby,
@@ -1551,6 +1619,7 @@ FETCHERS = {
     "pinpoint": fetch_pinpoint,
     "clearcompany": fetch_clearcompany,
     "j2w": fetch_successfactors,
+    "radancy": fetch_radancy,
 }
 
 
