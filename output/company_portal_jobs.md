@@ -1,44 +1,40 @@
 # Company Portals — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-07 08:22 UTC*
+*Last updated: 2026-12-07 11:32 UTC*
 
-**9 new role(s)** since last run · 1388 total in current portal openings
+**8 new role(s)** since last run · 1387 total in current portal openings
 
-### [Assistant Head of Delegation – Eurovision Song Contest](https://jobs.lever.co/jobgether/c6dba283-362c-4bc5-95b0-b4cfa2d8673c) — Jobgether
+### [Chief of Staff to the Managing Director](https://jobs.lever.co/jobgether/7ca84c65-dd9d-46ff-b620-836cae950a2b) — Jobgether
 - 📍 **Location:** Canada
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-07
 
-### [Director of Content](https://jobs.lever.co/jobgether/a77f87a1-9fa6-4dab-b186-6172051abef0) — Jobgether
+### [Director, Security Operations](https://jobs.lever.co/jobgether/3059f150-f8ec-4a10-a358-0cd37fc20cde) — Jobgether
 - 📍 **Location:** Canada
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-07
 
-### [Director, Product – Drones and Devices](https://job-boards.greenhouse.io/versaterm/jobs/5503188008) — Versaterm
-- 📍 **Location:** Ottawa, Ontario, Canada
-- 🕒 **Posted:** 2026-12-04
+### [Senior Director, Total Rewards](https://jobs.lever.co/jobgether/98b3294b-54a1-48dd-b5f6-2957849ac0d8) — Jobgether
+- 📍 **Location:** Canada
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-07
 
-### [Director, Product – Drones and Devices](https://job-boards.greenhouse.io/versaterm/jobs/5503161008) — Versaterm
-- 📍 **Location:** U.S. (Remote)
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-04
+### [Director of Manufacturing](https://jobs.workable.com/view/ohVLqKbYcbYo3uRM8wpKLU/director-of-manufacturing-in-georgetown-at-brc-group-inc.) — BRC Group Inc.
+- 📍 **Location:** Georgetown, Ontario, Canada
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-03
 
-### [Director, Product – Drones and Devices](https://job-boards.greenhouse.io/versaterm/jobs/5503187008) — Versaterm
-- 📍 **Location:** Canada (Remote)
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-04
-
-### [Director of Content](https://jobs.workable.com/view/jLtqLPGMM9G1kCzBUNNo2S/remote-director-of-content-in-toronto-at-from-day-one%2C-inc.) — From Day One, Inc.
-- 📍 **Location:** Toronto, Ontario, Canada
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-04
-
-### [Director, Tilrekimig Global HCP Lead - Severe Asthma](https://builtintoronto.com/job/director-tilrekimig-global-hcp-lead-severe-asthma/12932359) — Pfizer
+### [Associate Director, Scientific Services (RID00254)](https://builtintoronto.com/job/associate-director-scientific-services-rid00254/12933884) — Red Nucleus
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-07
 
-### [Senior Director, Digital Science - R&D](https://builtintoronto.com/job/senior-director-digital-science-r-d/12932249) — CSL
+### [Director, Scientific Services (RID00206)](https://builtintoronto.com/job/director-scientific-services-rid00206/12933889) — Red Nucleus
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-07
 
-### [Senior Account Director (6 month FTC)](https://builtintoronto.com/job/senior-account-director-personalized-content-team-contract/3754430) — DEPTÂ
+### [Regional Director / Office Leader - Interior Architecture & Design](https://builtintoronto.com/job/regional-director-office-leader-interior-architecture-design/12932918) — Ware Malcomb
 - 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Regional Director / Office Leader - Architecture & Design](https://builtintoronto.com/job/regional-director-office-leader-architecture-design/12932791) — Ware Malcomb
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-07
