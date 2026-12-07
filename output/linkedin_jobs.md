@@ -1,57 +1,57 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-07 20:03 UTC*
+*Last updated: 2026-12-07 20:59 UTC*
 
-**12 new role(s)** since last run · 40 total in last 1h
+**13 new role(s)** since last run · 40 total in last 1h
 
-### [Senior Director, Enterprise Data Management](https://www.linkedin.com/jobs/view/4466099724/) — Versapay
-- 📍 **Location:** Canada
-- 💰 **Salary:** $190,000.00/yr - CA$230,000.00/yr
-- 🕒 **Posted:** 2026-12-07
-
-### [Senior Director, Oncology Clinical Intelligence & Evidence](https://www.linkedin.com/jobs/view/4498490408/) — AstraZeneca
-- 📍 **Location:** Mississauga, Ontario, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Director, Global GTM Operation](https://www.linkedin.com/jobs/view/4489781838/) — EZRA
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $140,000 - $160,000
-- 🕒 **Posted:** 2026-12-07
-
-### [Vice President, Marketing](https://www.linkedin.com/jobs/view/4491659151/) — WOW 1 DAY PAINTING
-- 📍 **Location:** Vancouver, British Columbia, Canada
-- 💰 **Salary:** $160,000-190,000
-- 🕒 **Posted:** 2026-12-07
-
-### [Director, Club Operations](https://www.linkedin.com/jobs/view/4496480507/) — CAA Club Group
-- 📍 **Location:** Vaughan, Ontario, Canada
-- 💰 **Salary:** $124,600.00/yr - CA$166,100.00/yr
-- 🕒 **Posted:** 2026-12-07
-
-### [Director, Corporate Services](https://www.linkedin.com/jobs/view/4498617949/) — Ontario Public Service Leadership | Leadership dans la fonction publique de l’Ontario
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $160,317.00/yr - CA$201,962.00/yr
-- 🕒 **Posted:** 2026-12-07
-
-### [Associate Director, Sales Support Enablement](https://www.linkedin.com/jobs/view/4499272912/) — BMO
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Director, AI Solutions Architect](https://www.linkedin.com/jobs/view/4439343644/) — Brookfield
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Director of Finance](https://www.linkedin.com/jobs/view/4498617986/) — GJV Group
+### [Director, Board of Directors (Finance)](https://www.linkedin.com/jobs/view/4499414602/) — Cuso International
 - 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-07
 
-### [Director of Accounting](https://www.linkedin.com/jobs/view/4498627594/) — Winchesters
+### [Director of Operations](https://www.linkedin.com/jobs/view/4498640200/) — Vireo Video
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Executive Director](https://www.linkedin.com/jobs/view/4496464744/) — Food For The Poor
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-07
 
-### [Sr Director/Director, Strategy & Delivery (Oncology)](https://www.linkedin.com/jobs/view/4498294951/) — Syneos Health
-- 📍 **Location:** Ontario, Canada
+### [Director, National Client Group - Healthcare](https://www.linkedin.com/jobs/view/4496803414/) — National Bank of Canada
+- 📍 **Location:** Montreal, Quebec, Canada
 - 🕒 **Posted:** 2026-12-07
 
-### [Director, Project & Commercial Development](https://www.linkedin.com/jobs/view/4492857112/) — pH7 Technologies
+### [Chief Revenue Officer](https://www.linkedin.com/jobs/view/4455428228/) — Breakthrough Academy
 - 📍 **Location:** Vancouver, British Columbia, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Chief of Staff (Remote)](https://www.linkedin.com/jobs/view/4499277017/) — Crewlia
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Director, Building Operations and Technical Services](https://www.linkedin.com/jobs/view/4498481434/) — Innovation Saskatchewan
+- 📍 **Location:** Saskatoon, Saskatchewan, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [VP, Client Partnerships](https://www.linkedin.com/jobs/view/4496468892/) — Raymond James Ltd.
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [SVP Commercial, Canada](https://www.linkedin.com/jobs/view/4499400960/) — NowVertical NA & EMEA
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Director, Distribution & Activation](https://www.linkedin.com/jobs/view/4483746251/) — Meridian Credit Union
+- 📍 **Location:** St Catharines, Ontario, Canada
+- 💰 **Salary:** $123,400.00 to $155,000.00
+- 🕒 **Posted:** 2026-12-07
+
+### [Vice President Operations](https://www.linkedin.com/jobs/view/4487951403/) — Napoleon
+- 📍 **Location:** Barrie, Ontario, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Director of Operations](https://www.linkedin.com/jobs/view/4496470502/) — Duke
+- 📍 **Location:** Montreal, Quebec, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Director of Finance (SaaS)](https://www.linkedin.com/jobs/view/4499423570/) — Connexall
+- 📍 **Location:** North York, Ontario, Canada
 - 🕒 **Posted:** 2026-12-07
