@@ -1,37 +1,90 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-08 18:17 UTC*
+*Last updated: 2026-12-08 19:12 UTC*
 
-**8 new role(s)** since last run · 15 total in last 1h
+**20 new role(s)** since last run · 30 total in last 1h
 
-### [Vice President, PI Change, Enablement and Operational Effectiveness](https://www.linkedin.com/jobs/view/4499019578/) — Aviva Canada
-- 📍 **Location:** Markham, Ontario, Canada
+### [Director, AI Technology Delivery](https://www.linkedin.com/jobs/view/4471134149/) — BMO
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $140,000.00 - $240,000.00
 - 🕒 **Posted:** 2026-12-08
 
-### [Executive Director, Global Markets Resource Optimization](https://www.linkedin.com/jobs/view/4500029255/) — CIBC
+### [Director, Innovation](https://www.linkedin.com/jobs/view/4497857444/) — CIRO / OCRI
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $150,000 - $165,000
+- 🕒 **Posted:** 2026-12-08
+
+### [Head of Business Development, AI Search (AEO and GEO) (Remote, Saskatoon)](https://www.linkedin.com/jobs/view/4500025991/) — Blacksmith Agency
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Head of Business Development, AI Search (AEO and GEO) (Remote, Red Deer)](https://www.linkedin.com/jobs/view/4500040328/) — Blacksmith Agency
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [VP of Business Development, AI Search (AEO and GEO) (Remote, Calgary)](https://www.linkedin.com/jobs/view/4500037322/) — Blacksmith Agency
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Regional Sales Director, AI Search (AEO and GEO) (Remote, Calgary)](https://www.linkedin.com/jobs/view/4500039346/) — Blacksmith Agency
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Director of Business Development, AI Search (AEO and GEO) (Remote, Saint John)](https://www.linkedin.com/jobs/view/4500034435/) — Blacksmith Agency
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Director of Business Development, AI Search (AEO and GEO) (Remote, Laval)](https://www.linkedin.com/jobs/view/4500028818/) — Blacksmith Agency
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Regional Sales Director, AI Search (AEO and GEO) (Remote, Edmonton)](https://www.linkedin.com/jobs/view/4500039360/) — Blacksmith Agency
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [VP of Business Development, AI Search (AEO and GEO) (Remote, London)](https://www.linkedin.com/jobs/view/4500040287/) — Blacksmith Agency
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Regional Sales Director, AI Search (AEO and GEO) (Remote, Moncton)](https://www.linkedin.com/jobs/view/4500044131/) — Blacksmith Agency
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Regional Sales Director, AI Search (AEO and GEO) (Remote, Barrie)](https://www.linkedin.com/jobs/view/4500045069/) — Blacksmith Agency
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [VP of Business Development, AI Search (AEO and GEO) (Remote, Guelph)](https://www.linkedin.com/jobs/view/4500034448/) — Blacksmith Agency
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Director of Solution Architecture](https://www.linkedin.com/jobs/view/4490912431/) — PwC Canada
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $196,000 - $246,000
+- 🕒 **Posted:** 2026-12-08
+
+### [Product Owner - CaaS - Associate Director](https://www.linkedin.com/jobs/view/4491145499/) — EY
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $162,900 to $293,100
+- 🕒 **Posted:** 2026-12-08
+
+### [Senior Director, Infrastructure Operations](https://www.linkedin.com/jobs/view/4500024958/) — JD Power
+- 📍 **Location:** Canada
+- 💰 **Salary:** $210,000 - $250,000 USD
+- 🕒 **Posted:** 2026-12-08
+
+### [Assistant Vice President, Data Transformation](https://www.linkedin.com/jobs/view/4497468697/) — The Citco Group Limited
+- 📍 **Location:** Nova Scotia, Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [AVP/ VP, Delivery Lead](https://www.linkedin.com/jobs/view/4496498516/) — Chubb
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Vice President, PI Change, Enablement and Operational Effectiveness](https://www.linkedin.com/jobs/view/4499033072/) — Aviva Canada
+### [Director, Executive and Internal Communications](https://www.linkedin.com/jobs/view/4490183548/) — Deloitte
 - 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $140,000 - $260,000,
 - 🕒 **Posted:** 2026-12-08
 
-### [Director, Data Architecture & Information Management](https://www.linkedin.com/jobs/view/4442118411/) — Momentum Financial Services Group
+### [Director, Value Realization Office (Security)](https://www.linkedin.com/jobs/view/4499021995/) — Sunlife
 - 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-08
-
-### [Director - Mobile Engineering, Wealth Technology](https://www.linkedin.com/jobs/view/4499012536/) — Scotiabank
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-08
-
-### [Director, AI Continuous Monitoring, Reporting and Assurance](https://www.linkedin.com/jobs/view/4499014750/) — Manulife
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-08
-
-### [Director of Sales (Technology), Permanent, Hybrid](https://www.linkedin.com/jobs/view/4499010503/) — VTRAC Consulting Corporation (WBE)
-- 📍 **Location:** Greater Toronto Area, Canada
-- 💰 **Salary:** $125,000.00/yr - CA$145,000.00/yr
-- 🕒 **Posted:** 2026-12-08
-
-### [Vice President, Patient Care](https://www.linkedin.com/jobs/view/4489258416/) — Waterloo Regional Health Network (WRHN)
-- 📍 **Location:** Kitchener, Ontario, Canada
 - 🕒 **Posted:** 2026-12-08
