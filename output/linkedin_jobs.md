@@ -1,13 +1,16 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-08 03:01 UTC*
+*Last updated: 2026-12-08 03:58 UTC*
 
-**2 new role(s)** since last run · 3 total in last 1h
+**3 new role(s)** since last run · 3 total in last 1h
 
-### [Head of Verticals, Client Partners](https://www.linkedin.com/jobs/view/4499487312/) — StackAdapt
-- 📍 **Location:** Canada
-- 💰 **Salary:** $212,000 USD - $291,500 USD
+### [Human Resources Director](https://www.linkedin.com/jobs/view/4498678495/) — Haystack
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Head of PCI DSS Advisory | Dec. 6, 2026](https://www.linkedin.com/jobs/view/4498032935/) — OBRYN GUARD Inc.
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Director Total Rewards](https://www.linkedin.com/jobs/view/4498681328/) — Haystack
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Director, Data Science](https://www.linkedin.com/jobs/view/4496835484/) — Jobgether
+- 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-08

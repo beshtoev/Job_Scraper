@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-08 03:03 UTC",
+  "updated_at": "2026-12-08 03:58 UTC",
   "jobs": [
+    {
+      "company": "Jobgether",
+      "title": "Director, Data Science",
+      "location": "Canada",
+      "url": "https://www.linkedin.com/jobs/view/4496835484/",
+      "date_posted": "2026-12-08",
+      "salary": "",
+      "ats": "LinkedIn",
+      "first_seen": "2026-12-08T03:58:18Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Canada (unspecified)",
+      "geo_label": "Canada (unspecified)",
+      "geo_city": "",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 599999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "only country stated",
+      "geo_version": 1
+    },
     {
       "company": "Finlink Group",
       "title": "Finance Director",
@@ -5984,7 +6008,8 @@
       "geo_detail": "only country stated",
       "geo_version": 1,
       "duplicate_urls": [
-        "https://www.linkedin.com/jobs/view/4497793567/"
+        "https://www.linkedin.com/jobs/view/4497793567/",
+        "https://www.linkedin.com/jobs/view/4498681328/"
       ]
     },
     {
@@ -77317,7 +77342,8 @@
         "https://www.linkedin.com/jobs/view/4495610667/",
         "https://www.linkedin.com/jobs/view/4496911026/",
         "https://www.linkedin.com/jobs/view/4497774432/",
-        "https://www.linkedin.com/jobs/view/4497789605/"
+        "https://www.linkedin.com/jobs/view/4497789605/",
+        "https://www.linkedin.com/jobs/view/4498678495/"
       ]
     },
     {
