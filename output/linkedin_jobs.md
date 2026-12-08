@@ -1,21 +1,23 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-08 13:29 UTC*
+*Last updated: 2026-12-08 14:02 UTC*
 
-**4 new role(s)** since last run · 5 total in last 1h
+**4 new role(s)** since last run · 8 total in last 1h
 
-### [Vice President, Client Services](https://www.linkedin.com/jobs/view/4489850076/) — BGIS
-- 📍 **Location:** Montreal, Quebec, Canada
+### [Director, IT Infrastructure and Operations](https://www.linkedin.com/jobs/view/4498679950/) — Manitoba Hydro
+- 📍 **Location:** Winnipeg, Manitoba, Canada
+- 💰 **Salary:** $182,951.60-$228,743.58 Annually
 - 🕒 **Posted:** 2026-12-08
 
-### [VICE PRESIDENT OF HUMAN RESOURCES](https://www.linkedin.com/jobs/view/4497533009/) — NPAworldwide
-- 📍 **Location:** Innisfil, Ontario, Canada
-- 🕒 **Posted:** 2026-12-08
-
-### [Director of Delivery](https://www.linkedin.com/jobs/view/4497348744/) — Space Dinosaurs
+### [Director, People & Culture](https://www.linkedin.com/jobs/view/4499850996/) — Lavender
 - 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Chief Executive Officer](https://www.linkedin.com/jobs/view/4483269300/) — MNP Executive Search & Professional Recruitment
-- 📍 **Location:** Hay River, Northwest Territories, Canada
-- 💰 **Salary:** $180-220,000/annum
+### [Process Improvement Leader, Data Analytics](https://www.linkedin.com/jobs/view/4499872695/) — Engage Recruitment
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $120,000.00/yr - CA$150,000.00/yr
+- 🕒 **Posted:** 2026-12-08
+
+### [Director, Information Technology](https://www.linkedin.com/jobs/view/4499423438/) — Workplace Safety & Prevention Services
+- 📍 **Location:** Greater Toronto Area, Canada
+- 💰 **Salary:** $133,000.00/yr - CA$158,000.00/yr
 - 🕒 **Posted:** 2026-12-08
