@@ -1,54 +1,37 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-08 00:10 UTC*
+*Last updated: 2026-12-08 00:54 UTC*
 
-**12 new role(s)** since last run · 23 total in last 1h
+**8 new role(s)** since last run · 28 total in last 1h
 
-### [Director of Operations](https://www.linkedin.com/jobs/view/4498640200/) — Vireo Video
+### [Director, Scarborough Institute for Technology in Education (SITE)](https://www.linkedin.com/jobs/view/4498826562/) — Scarborough Health Network
+- 📍 **Location:** Scarborough, Ontario, Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Vice President, Payments](https://www.linkedin.com/jobs/view/4498668372/) — KEV Group
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Vice-Provost (Library and Museums) and Chief Librarian](https://www.linkedin.com/jobs/view/4499461565/) — University of Alberta
+- 📍 **Location:** Edmonton, Alberta, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Chief Executive Officer](https://www.linkedin.com/jobs/view/4498644532/) — German-Canadian Benevolent Society of BC
 - 📍 **Location:** Vancouver, British Columbia, Canada
-- 💰 **Salary:** $110,000 to $130,000
+- 💰 **Salary:** $175k–$200k/yr
 - 🕒 **Posted:** 2026-12-07
 
-### [Directeur·rice principal·e, Opérations |Director of Operations](https://www.linkedin.com/jobs/view/4499446700/) — Keurig Dr Pepper Canada
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Associate Director, Entrepreneurship](https://www.linkedin.com/jobs/view/4498652726/) — Okanagan College
-- 📍 **Location:** Kelowna, British Columbia, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Director, Business Management & Governance](https://www.linkedin.com/jobs/view/4498653717/) — LCBO
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Director, IT Project Management](https://www.linkedin.com/jobs/view/4499471252/) — CIBC
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [VP, Enterprise Data](https://www.linkedin.com/jobs/view/4497375875/) — Beem Credit Union
-- 📍 **Location:** Burnaby, British Columbia, Canada
-- 💰 **Salary:** $204,300 - $224,700
-- 🕒 **Posted:** 2026-12-07
-
-### [Data Strategy & Data Enabled Solutions - Associate Director - Toronto](https://www.linkedin.com/jobs/view/4496815509/) — EY
-- 📍 **Location:** London, Ontario, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Director, Business Effectiveness](https://www.linkedin.com/jobs/view/4499479046/) — CIBC
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Director, Data Science](https://www.linkedin.com/jobs/view/4498642760/) — MoneyGram
+### [Chief of Staff](https://www.linkedin.com/jobs/view/4499420607/) — K&K Global Talent Solutions INC.
 - 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-07
 
-### [AVP, People & Communications Technology Delivery & AI Enablement](https://www.linkedin.com/jobs/view/4498666174/) — Manulife
-- 📍 **Location:** Waterloo, Ontario, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Managing Director, Workforce Solutions, ATB Client Care Contact Centre](https://www.linkedin.com/jobs/view/4496794258/) — ATB Financial
-- 📍 **Location:** Calgary, Alberta, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Director, Client Experience Design](https://www.linkedin.com/jobs/view/4499454590/) — BMO
+### [Vice President, Loan Portfolio Management – Credit & Margin Lending](https://www.linkedin.com/jobs/view/4499439155/) — RBC
 - 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Managed Solutions Director](https://www.linkedin.com/jobs/view/4499464275/) — ATB Financial
+- 📍 **Location:** Alberta, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Vice President, Partnerships - Personal Insurance](https://www.linkedin.com/jobs/view/4498653750/) — Aviva Canada
+- 📍 **Location:** Markham, Ontario, Canada
 - 🕒 **Posted:** 2026-12-07
