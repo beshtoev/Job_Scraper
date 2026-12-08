@@ -1,44 +1,54 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-07 23:16 UTC*
+*Last updated: 2026-12-08 00:10 UTC*
 
-**10 new role(s)** since last run · 16 total in last 1h
+**12 new role(s)** since last run · 23 total in last 1h
 
-### [Director, Solutions Engineering](https://www.linkedin.com/jobs/view/4498646670/) — Scotiabank
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Director of Operations](https://www.linkedin.com/jobs/view/4498640200/) — Vireo Video
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 💰 **Salary:** $110,000 to $130,000
 - 🕒 **Posted:** 2026-12-07
 
-### [Director, Solutions Engineering](https://www.linkedin.com/jobs/view/4498653434/) — Scotiabank
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Global Alliance Director](https://www.linkedin.com/jobs/view/4499448315/) — Pigment
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Data Strategy & Data Enabled Solutions - Associate Director - Toronto](https://www.linkedin.com/jobs/view/4496807884/) — EY
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Director, Global HR Operations](https://www.linkedin.com/jobs/view/4498649685/) — Scotiabank
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Country Head of Commercial Finance](https://www.linkedin.com/jobs/view/4496801999/) — DLL
-- 📍 **Location:** Burlington, Ontario, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Director of Financial Reporting](https://www.linkedin.com/jobs/view/4498644380/) — Canadian Accounting Consultants [CPA Recruitment]
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Executive Director, Capital Planning](https://www.linkedin.com/jobs/view/4498658308/) — Government of Alberta
-- 📍 **Location:** Edmonton, Alberta, Canada
-- 🕒 **Posted:** 2026-12-07
-
-### [Senior Director, Global Strategic Planning](https://www.linkedin.com/jobs/view/4496818362/) — WSP in Canada
+### [Directeur·rice principal·e, Opérations |Director of Operations](https://www.linkedin.com/jobs/view/4499446700/) — Keurig Dr Pepper Canada
 - 📍 **Location:** Montreal, Quebec, Canada
 - 🕒 **Posted:** 2026-12-07
 
-### [Chief Executive Officer](https://www.linkedin.com/jobs/view/4498644532/) — German-Canadian Benevolent Society of BC
-- 📍 **Location:** Vancouver, British Columbia, Canada
+### [Associate Director, Entrepreneurship](https://www.linkedin.com/jobs/view/4498652726/) — Okanagan College
+- 📍 **Location:** Kelowna, British Columbia, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Director, Business Management & Governance](https://www.linkedin.com/jobs/view/4498653717/) — LCBO
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Director, IT Project Management](https://www.linkedin.com/jobs/view/4499471252/) — CIBC
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [VP, Enterprise Data](https://www.linkedin.com/jobs/view/4497375875/) — Beem Credit Union
+- 📍 **Location:** Burnaby, British Columbia, Canada
+- 💰 **Salary:** $204,300 - $224,700
+- 🕒 **Posted:** 2026-12-07
+
+### [Data Strategy & Data Enabled Solutions - Associate Director - Toronto](https://www.linkedin.com/jobs/view/4496815509/) — EY
+- 📍 **Location:** London, Ontario, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Director, Business Effectiveness](https://www.linkedin.com/jobs/view/4499479046/) — CIBC
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Director, Data Science](https://www.linkedin.com/jobs/view/4498642760/) — MoneyGram
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [AVP, People & Communications Technology Delivery & AI Enablement](https://www.linkedin.com/jobs/view/4498666174/) — Manulife
+- 📍 **Location:** Waterloo, Ontario, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Managing Director, Workforce Solutions, ATB Client Care Contact Centre](https://www.linkedin.com/jobs/view/4496794258/) — ATB Financial
+- 📍 **Location:** Calgary, Alberta, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Director, Client Experience Design](https://www.linkedin.com/jobs/view/4499454590/) — BMO
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-07
