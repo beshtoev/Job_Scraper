@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 21:15 UTC",
+  "updated_at": "2026-12-08 21:16 UTC",
   "jobs": [
     {
       "company": "Citi",
@@ -95,20 +95,26 @@
       "salary_currency": "CAD",
       "ats": "Glassdoor",
       "first_seen": "2026-12-08T21:15:04Z",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "Toronto",
-      "geo_label": "Toronto",
+      "work_mode": "Remote",
+      "work_mode_evidence": "title/location",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (ON)",
       "geo_city": "Toronto",
       "geo_province": "ON",
       "geo_lat": 43.6532,
       "geo_lon": -79.3832,
       "geo_distance_km": 6.1,
-      "geo_rank": 61,
+      "geo_rank": 300061,
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "direct_url": "https://grnh.se/cvn3banh4us",
+      "is_remote": true,
+      "work_arrangement": "Remote in-state eligible",
+      "duplicate_urls": [
+        "https://ca.indeed.com/viewjob?jk=9c6c08bde6b1eabd"
+      ]
     },
     {
       "company": "CEM Benchmarking Inc.",
@@ -135,7 +141,13 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "direct_url": "https://ats.rippling.com/cem-benchmarking/jobs/d26f0bd5-cd7f-4485-890d-f1e9686bb401?jobSite=Indeed",
+      "job_type": "fulltime",
+      "work_arrangement": "On-site",
+      "duplicate_urls": [
+        "https://ca.indeed.com/viewjob?jk=6191c9c1178d7ddf"
+      ]
     },
     {
       "company": "Burly Boyz Moving & Storage",
@@ -1994,8 +2006,11 @@
       "geo_version": 1,
       "description": "Date: Dec 8, 2026\n\nLocation:\n\nPickering, ON, CA\n\nType of Position: Permanent\n\nType Of Position\n\nNumber of Positions: 1\n\nSalary Min: $141,917.00\n\nSalary Max: $177,396.00\n\nDescription\n\nDo you want to be part of a team helping to strengthen every community across Ontario? Are you interested in seeing the importance of your work firsthand?\n\nBecome a Director, AI Governance & Ethics\nwith MPAC\n\nThe Municipal Property Assessment Corporation (MPAC) is made up of a team of experts who understand local communities and assess every property in Ontario. What we do provides the very foundation that municipalities use to base the property taxes needed to pay for the services we use every day.\n\nEquity, Diversity, Inclusion and Anti-Racism\n\nMPAC is committed to Equity, Diversity, Inclusion and Anti-Racism. We are taking important steps towards ensuring that all voices are respected, valued and being heard. MPAC is dedicated to fostering an environment where employees can bring their full, unique and authentic selves and are inspired to do their best work.\n\nJob Description\n\nWhat makes you great for the role\n\nYou are a strategic leader who can enable responsible AI innovation while establishing the governance, ethics and risk practices needed to sustain public trust. You bring deep expertise in AI governance and enterprise risk, with the ability to translate complex regulatory, ethical and technology considerations into practical direction and provide trusted advice to senior leaders.\n\nWe have\n\nA team of highly skilled, dedicated and collaborative staff\nLeadership that supports you\nAn enterprise that embraces change\nA work environment that has flexible work locations (including hybrid), hours of work and overall employee wellness support\n\nYou have\n\nMinimum 10 years of progressive experience in governance, risk, compliance, legal, technology, data or digital transformation, including at least 5 years leading enterprise programs\nUniversity Degree in law, public administration, business, computer science, data science, information systems, risk, privacy, ethics or a related discipline; or an equivalent combination of education and experience\nFamiliarity with the lifecycle of large, medium and small language models, agentic AI, and data residency and sovereignty considerations\nDemonstrated experience implementing or operating an AI governance, responsible AI, model risk, privacy, technology risk or comparable enterprise control program\nStrong knowledge of NIST Artificial Intelligence Risk Management Framework and ISO/IEC 42001; AI management systems, audit and assurance practices, control documentation and evidence management\nStrong knowledge of AI ethics and responsible AI principles, lifecycle governance, third-party risk, privacy, cybersecurity and data governance\nExperience managing cross-functional work and advising and presenting to executives, Board committees and Boards\nWillingness to travel occasionally to head office, field offices, and corporate events across Ontario as needed\n\nNice to have\n\nRelevant professional certification in ISO, privacy, risk, audit, cybersecurity, data governance, law or project/change management\n\nWhat You Will Do\n\nLead and continuously improve MPAC’s enterprise AI governance model, policies, frameworks, decision rights, controls and escalation pathways\nProvide functional leadership for the Artificial Intelligence Management System (AIMS) and lead ISO/IEC 42001 certification readiness, achievement and maintenance\nProvide trusted AI advice to senior leadership and the Board on responsible adoption, investment, organizational readiness, ethics, regulatory requirements and emerging risks\nOversee MPAC’s enterprise AI inventory, registry, lifecycle governance and risk posture, including controls for agentic AI and unapproved AI use\nEstablish ethical AI principles and impact-assessment requirements addressing fairness, bias, accessibility, explainability, privacy, human oversight, contestability and public trust\nChampion responsible innovation and support the evaluation and scaling of AI opportunities aligned with organizational priorities\nLead, coach and develop branch staff while supporting workforce readiness, financial planning, vendor oversight and organizational AI literacy\n\nAdditional Information\n\nRequisition ID: 3276\nExisting Vacancy: No\nJob Type: Non-Union Staff\nClosing Date: December 21, 2026\n\nReady to apply?\n\nPlease note, only applications submitted through the Applicant Tracking System will be accepted.\n\nSuccessful candidates will be required to undergo a background verification with Mintz Global Screening. By applying to this job posting, you are providing your consent to MPAC to share your name, email address and phone number with Mintz, to conduct the criminal and driver abstract check and for Mintz to disclose the results to MPAC, should you be the successful incumbent.\n\nMPAC is committed to fostering an inclusive, accessible environment where all employees and members of the public feel valued, respected and supported. We are dedicated to building a workforce that reflect the diversity of the public and communities we serve.\n\nPersons with disability who need accommodation in the application process or those needing job postings in an alternative format may email their request to careers@mpac.ca.\n\nWe may use technology and automated tools to support recruitment and selection processes. All artificial intelligence (AI) outputs are reviewed and validated by our recruitment team\n\nWe thank all applicants for their interest, however, only those selected for further consideration will be contacted.\n\nPlease note that MPAC prohibits employees from holding a current/valid real estate license and successful applicants must at least suspend their real estate licenses during their period of employment at MPAC as outlined in our Employee Code of Conduct.\n\nJob advertisements for positions that have been designated bilingual will be posted in both English and French on our website. Positions that are not designated bilingual are not translated and are only posted in English on the English version of our website.\n\nStay Connected\n\nMPAC on LinkedIn\n\nMPAC on Twitter\n\nMPAC on Youtube\n\nMPAC on Facebook\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nGovernment Administration",
       "duplicate_urls": [
+        "https://ca.indeed.com/viewjob?jk=6669f7df4f692929",
         "https://www.glassdoor.ca/job-listing/j?jl=1010348488624"
-      ]
+      ],
+      "direct_url": "https://careers.mpac.ca/job/Pickering-Director%2C-AI-Governance-&-Ethics-ON/1291834947/",
+      "work_arrangement": "On-site"
     },
     {
       "company": "CPP Investments | Investissements RPC",
@@ -4163,16 +4178,16 @@
       "salary_currency": "CAD",
       "ats": "Glassdoor",
       "first_seen": "2026-12-07T23:26:59Z",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "Other Canada",
-      "geo_label": "Other Canada (QC)",
+      "work_mode": "Remote",
+      "work_mode_evidence": "title/location",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (QC)",
       "geo_city": "",
       "geo_province": "QC",
       "geo_lat": null,
       "geo_lon": null,
       "geo_distance_km": null,
-      "geo_rank": 499999,
+      "geo_rank": 399999,
       "geo_source": "inferred",
       "geo_confidence": "low",
       "geo_detail": "only province QC stated",
