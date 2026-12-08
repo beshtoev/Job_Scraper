@@ -1,43 +1,37 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-08 17:38 UTC*
+*Last updated: 2026-12-08 18:17 UTC*
 
-**9 new role(s)** since last run · 11 total in last 1h
+**8 new role(s)** since last run · 15 total in last 1h
 
-### [Director of Technical Transformation](https://www.linkedin.com/jobs/view/4499008675/) — Kellton
-- 📍 **Location:** Ottawa, Ontario, Canada
-- 💰 **Salary:** $75.00/hr - CA$100.00/hr
+### [Vice President, PI Change, Enablement and Operational Effectiveness](https://www.linkedin.com/jobs/view/4499019578/) — Aviva Canada
+- 📍 **Location:** Markham, Ontario, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Director Back Office Development](https://www.linkedin.com/jobs/view/4498695913/) — Empire Life
-- 📍 **Location:** Ontario, Canada
-- 🕒 **Posted:** 2026-12-08
-
-### [VP, Product and UX](https://www.linkedin.com/jobs/view/4499899569/) — Aha!
-- 📍 **Location:** Canada
-- 💰 **Salary:** $245,000-$320,000,
-- 🕒 **Posted:** 2026-12-08
-
-### [SVP, Engagement Director, Medical Communications (Client Services)](https://www.linkedin.com/jobs/view/4499008899/) — Klick
+### [Executive Director, Global Markets Resource Optimization](https://www.linkedin.com/jobs/view/4500029255/) — CIBC
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Director, Business Finance](https://www.linkedin.com/jobs/view/4499021365/) — Toronto Pearson International Airport
+### [Vice President, PI Change, Enablement and Operational Effectiveness](https://www.linkedin.com/jobs/view/4499033072/) — Aviva Canada
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Director, AI Governance & Ethics](https://www.linkedin.com/jobs/view/4497472069/) — Municipal Property Assessment Corporation
-- 📍 **Location:** Pickering, Ontario, Canada
-- 🕒 **Posted:** 2026-12-08
-
-### [Director, Innovation](https://www.linkedin.com/jobs/view/4497845982/) — CIRO / OCRI
-- 📍 **Location:** Calgary, Alberta, Canada
-- 💰 **Salary:** $150,000 - $165,000
-- 🕒 **Posted:** 2026-12-08
-
-### [DIRECTOR OF INFORMATION TECHNOLOGY](https://www.linkedin.com/jobs/view/4500027081/) — Lacroix Médecine Privée
-- 📍 **Location:** Québec, Quebec, Canada
-- 🕒 **Posted:** 2026-12-08
-
-### [Director, Tax](https://www.linkedin.com/jobs/view/4497464367/) — CPP Investments | Investissements RPC
+### [Director, Data Architecture & Information Management](https://www.linkedin.com/jobs/view/4442118411/) — Momentum Financial Services Group
 - 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Director - Mobile Engineering, Wealth Technology](https://www.linkedin.com/jobs/view/4499012536/) — Scotiabank
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Director, AI Continuous Monitoring, Reporting and Assurance](https://www.linkedin.com/jobs/view/4499014750/) — Manulife
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Director of Sales (Technology), Permanent, Hybrid](https://www.linkedin.com/jobs/view/4499010503/) — VTRAC Consulting Corporation (WBE)
+- 📍 **Location:** Greater Toronto Area, Canada
+- 💰 **Salary:** $125,000.00/yr - CA$145,000.00/yr
+- 🕒 **Posted:** 2026-12-08
+
+### [Vice President, Patient Care](https://www.linkedin.com/jobs/view/4489258416/) — Waterloo Regional Health Network (WRHN)
+- 📍 **Location:** Kitchener, Ontario, Canada
 - 🕒 **Posted:** 2026-12-08
