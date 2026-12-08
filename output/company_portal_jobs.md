@@ -1,76 +1,76 @@
 # Company Portals — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-08 18:29 UTC*
+*Last updated: 2026-12-08 22:00 UTC*
 
-**18 new role(s)** since last run · 1392 total in current portal openings
+**18 new role(s)** since last run · 1396 total in current portal openings
 
-### [Chief of Staff to the CEO](https://jobs.gem.com/axonify/am9icG9zdDoydZsB_53N4nBF6U87-AHS) — Axonify
-- 📍 **Location:** United States - Remote; Canada - Remote
+### [Director of Engineering, Agentic Engineering](https://jobs.ashbyhq.com/1password/8008a0c9-890f-44c0-b9a7-3ef5ed26b522) — 1Password
+- 📍 **Location:** Remote (United States | Canada)
 - **Work mode:** Remote in-state eligible
-
-### [Director Advisor Sales](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Director-Advisor-Sales_R260031310) — BMO
-- 📍 **Location:** Toronto, ON, CAN
 - 🕒 **Posted:** 2026-12-08
 
-### [Vice President & Market Leader, BMO Private Wealth](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Calgary-AB-CAN/Vice-President---Market-Leader--BMO-Private-Wealth_R260031919) — BMO
-- 📍 **Location:** Calgary, AB, CAN
+### [Director, Business Advisory & Succession Planning](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Vancouver-BC-CAN/Director--Business-Advisory---Succession-Planning_R260028909-1) — BMO
+- 📍 **Location:** Vancouver, BC, CAN
 - 🕒 **Posted:** 2026-12-08
 
-### [Vice President, AI Strategy & Product Management](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Vice-President--AI-Strategy---Product-Management_R260028933-1) — BMO
-- 📍 **Location:** Toronto, ON, CAN
-- 🕒 **Posted:** 2026-12-01
-
-### [Director, Institutional Sales & Service](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Calgary-AB-CAN/Director--Institutional-Sales---Service_R260032222) — BMO
-- 📍 **Location:** Calgary, AB, CAN; Winnipeg, MB, CAN
-- 🕒 **Posted:** 2026-12-08
-
-### [Director, Institutional Sales & Service](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Director--Institutional-Sales---Service_R260032227) — BMO
-- 📍 **Location:** Toronto, ON, CAN
-- 🕒 **Posted:** 2026-12-08
-
-### [Executive Director, Global Markets Resource Optimization](https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Executive-Director--Global-Markets-Resource-Optimization_2613021) — CIBC
+### [Director, Enterprise Business Architecture](https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Director--Enterprise-Business-Architecture_2625233-1) — CIBC
 - 📍 **Location:** Toronto, ON
 - 🕒 **Posted:** 2026-12-08
 
-### [Director of Transportation, Ontario](https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/CAN-ON-Mississauga/Director-of-Transportation--Ontario_JR0158541) — Mckesson
-- 📍 **Location:** CAN, ON, Mississauga; CAN, ON, Milton
+### [Kinvia Board Director](https://kinvia.bamboohr.com/careers/75) — Kinvia
+- 📍 **Location:** Canada
+
+### [Director, AI Product & Workflow Transformation](https://careersen-mackenzieinvestments.icims.com/jobs/6711/director%2c-ai-product-%26-workflow-transformation/job) — Mackenzie Investments
+- 📍 **Location:** Greater Toronto Area, ON, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Senior Director, Earned Media and Strategic Communications](https://job-boards.greenhouse.io/national/jobs/5316335007) — National Bank of Canada
-- 📍 **Location:** Ottawa, Ontario, Canada; Toronto, Ontario, Canada
+### [Director, Process Engineering](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Director--Process-Engineering_R-0000188436-1) — RBC
+- 📍 **Location:** TORONTO, Ontario, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Medical Director Oncology](https://jobs.sanofi.com/en/job/toronto/medical-director-oncology/2649/46620890688) — Sanofi
-- 📍 **Location:** Toronto, Canada
-- 🕒 **Posted:** 2026-11-04
-
-### [Real Assets Infrastructure Strategy and Project Finance, Director](https://jobs-ca.pwc.com/ca/en/job/773209WD) — PwC Canada
-- 📍 **Location:** Calgary, Alberta, Canada
-- **Work mode:** On-site
+### [AVP, Business Lead, Insurance Solutions Operations](https://sunlife.wd3.myworkdayjobs.com/en-US/Experienced-Jobs/job/Toronto-Ontario/AVP--Business-Lead--Insurance-Solutions-Operations_JR00130783) — Sun Life
+- 📍 **Location:** Toronto, Ontario; Waterloo, Ontario
 - 🕒 **Posted:** 2026-12-08
 
-### [Sales Director - CRM Sales](https://builtintoronto.com/job/sales-director-crm-sales/12978355) — ServiceNow
+### [AVP, Regulatory Affairs & AI Governance](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/AVP--Regulatory-Affairs---AI-Governance_R_1504658) — TD
+- 📍 **Location:** Toronto, Ontario
+- 🕒 **Posted:** 2026-12-03
+
+### [Senior Client Executive - Real Estate Banking - Managing Director](https://builtintoronto.com/job/senior-client-executive-real-estate-banking-managing-director/12990152) — JPMorganChase
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Associate Director, Slot Games Product Development](https://builtintoronto.com/job/associate-director-slot-games-product-development/12340011) — DraftKings
+### [Director, Business Development - Nuclear and Environment](https://builtintoronto.com/job/director-business-development-nuclear-and-environment/13000555) — Egis
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Associate Director - Corporate Occupier](https://builtintoronto.com/job/associate-director-corporate-occupier/12982507) — Turner & Townsend
+### [Director, Client Coverage, Canada](https://builtintoronto.com/job/director-client-coverage-canada/12999375) — CEM Benchmarking Inc.
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Director, Nuclear Quality](https://builtintoronto.com/job/director-nuclear-quality/12980794) — FlatironDragados
+### [100 - Head Office - Director, Programs](https://builtintoronto.com/job/100-head-office-director-programs/12022707) — Family Day Care Services
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Vice President, Compliance, Privacy and Bank of Canada Affairs](https://builtintoronto.com/job/vice-president-compliance-privacy-and-bank-canada-affairs/12982848) — Payments Canada
+### [Director, Invesetment](https://builtintoronto.com/job/director-invesetment/12994691) — WPP
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Vice President - Fund Accounting, Real Assets](https://builtintoronto.com/job/vice-president-fund-accounting-real-assets/12976660) — The Citco Group Limited
+### [Project Director- Nuclear - Canada Central](https://builtintoronto.com/job/project-director-nuclear-canada-central/12994175) — GHD
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Party Chief](https://builtintoronto.com/job/party-chief/12012624) — DEME Group
+### [Director Spoke Technology](https://builtintoronto.com/job/director-spoke-technology/12992475) — Cyclic Materials
 - 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [REMOTE: Sales Director](https://builtintoronto.com/job/remote-sales-director/12996856) — Marrina Decisions
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Vice President, Delivery & Transformation Office](https://builtintoronto.com/job/vice-president-delivery-transformation-office/12998054) — Sporting Life
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Head of Risk](https://builtintoronto.com/job/head-risk/12994587) — Veem
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-08
