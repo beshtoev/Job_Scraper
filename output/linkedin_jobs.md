@@ -1,36 +1,45 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-08 14:47 UTC*
+*Last updated: 2026-12-08 15:33 UTC*
 
-**7 new role(s)** since last run · 9 total in last 1h
+**9 new role(s)** since last run · 18 total in last 1h
 
-### [Director Data Engineering & Analytics](https://www.linkedin.com/jobs/view/4490910058/) — Pomerleau
-- 📍 **Location:** Montreal, Quebec, Canada
+### [Director, IT Infrastructure and Operations](https://www.linkedin.com/jobs/view/4498679950/) — Manitoba Hydro
+- 📍 **Location:** Winnipeg, Manitoba, Canada
+- 💰 **Salary:** $182,951.60-$228,743.58 Annually
 - 🕒 **Posted:** 2026-12-08
 
-### [Director, Data Analytics](https://www.linkedin.com/jobs/view/4492168329/) — Movable Ink
-- 📍 **Location:** Calgary, Alberta, Canada
-- 💰 **Salary:** $225,000-$290,000/year
+### [Senior Director Operations Engineering](https://www.linkedin.com/jobs/view/4483287815/) — Scotiabank
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Director, Data Analytics](https://www.linkedin.com/jobs/view/4492159655/) — Movable Ink
+### [Vice-President, Global Sales & Marketing](https://www.linkedin.com/jobs/view/4499892247/) — NDI (Northern Digital Inc.)
+- 📍 **Location:** Waterloo, Ontario, Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Program Director](https://www.linkedin.com/jobs/view/4496617573/) — Insight Global
+- 📍 **Location:** Canada
+- 💰 **Salary:** $80.00/hr - CA$100.00/hr
+- 🕒 **Posted:** 2026-12-08
+
+### [Director, Marketing Planning, Loyalty and Partnerships [12 Month Contract]](https://www.linkedin.com/jobs/view/4489799230/) — Scotiabank
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Associate Director, People Systems and Operations](https://www.linkedin.com/jobs/view/4496955911/) — Movable Ink
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $165,000 - $185,000 per year
+- 🕒 **Posted:** 2026-12-08
+
+### [Director, Strategic Business Development & Enterprise Sales](https://www.linkedin.com/jobs/view/4483576624/) — Objectway
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $180,000.00/yr - CA$200,000.00/yr
+- 🕒 **Posted:** 2026-12-08
+
+### [Compliance Advisory Associate Director](https://www.linkedin.com/jobs/view/4498893561/) — Amgen
+- 📍 **Location:** Mississauga, Ontario, Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Head of Content Design](https://www.linkedin.com/jobs/view/4490150499/) — Asana
 - 📍 **Location:** Vancouver, British Columbia, Canada
-- 💰 **Salary:** $225,000-$290,000/year
-- 🕒 **Posted:** 2026-12-08
-
-### [Director, Data Solutions Architect](https://www.linkedin.com/jobs/view/4439360043/) — Brookfield
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $150,000 - $185,000
-- 🕒 **Posted:** 2026-12-08
-
-### [Director, Data Analytics](https://www.linkedin.com/jobs/view/4492165408/) — Movable Ink
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $225,000-$290,000/year
-- 🕒 **Posted:** 2026-12-08
-
-### [Business Segment Director](https://www.linkedin.com/jobs/view/4497439626/) — STELIA Aerospace North America
-- 📍 **Location:** Lunenburg, Nova Scotia, Canada
-- 🕒 **Posted:** 2026-12-08
-
-### [Director Solution Engineering,  HR Technology](https://www.linkedin.com/jobs/view/4490105101/) — Scotiabank
-- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $180,000-$205,000
 - 🕒 **Posted:** 2026-12-08
