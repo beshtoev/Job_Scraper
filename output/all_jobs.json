@@ -1,6 +1,277 @@
 {
-  "updated_at": "2026-12-08 14:02 UTC",
+  "updated_at": "2026-12-08 14:10 UTC",
   "jobs": [
+    {
+      "company": "Sea To Sky Community Services Society",
+      "title": "Director of Development & External Relations",
+      "location": "Squamish, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010348007281",
+      "date_posted": "2026-12-08",
+      "description": "Programs and services in community living (helping people with developmental disabilities),.  Born out of a need in the community to provide programming at a…",
+      "salary": "$94k–$120k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-08T14:10:59Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Canada (unspecified)",
+      "geo_label": "Canada (unspecified)",
+      "geo_city": "Squamish",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 599999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Western University",
+      "title": "Senior Director, Human Resource Operations, Safety and Well-being",
+      "location": "London, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010347600961",
+      "date_posted": "2026-12-08",
+      "description": "A university degree in human resources, business, health and safety, public administration or a related field; a graduate degree is an asset.",
+      "salary": "$200k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-08T14:10:59Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Ontario",
+      "geo_label": "Ontario",
+      "geo_city": "London",
+      "geo_province": "ON",
+      "geo_lat": 42.9849,
+      "geo_lon": -81.2453,
+      "geo_distance_km": 169.8,
+      "geo_rank": 201698,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Royal Bank of Canada",
+      "title": "Associate Director, Wholesale Financial Control",
+      "location": "Toronto, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010347674683",
+      "date_posted": "2026-12-08",
+      "description": "Review the monthly Global Attestation review program to ensure proper financial controls supporting external financial results are in place.",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-08T14:10:59Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "York University",
+      "title": "Administrative Assistant to the Director",
+      "location": "Toronto, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010347665484",
+      "date_posted": "2026-12-08",
+      "description": "Experience with academic processes including faculty hiring and providing administrative support to committees, planning and coordinating meetings, including…",
+      "salary": "$70k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-08T14:10:59Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "WSP",
+      "title": "Senior Director, Global Strategic Planning",
+      "location": "Montreal, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010347505639",
+      "date_posted": "2026-12-08",
+      "description": "Design and introduce an annual planning process with growth leaders and global functions, ensuring their plans are aligned with the three-year strategy and…",
+      "salary": "$208k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-08T14:10:59Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Other Canada",
+      "geo_label": "Other Canada (QC)",
+      "geo_city": "Montreal",
+      "geo_province": "QC",
+      "geo_lat": 45.5019,
+      "geo_lon": -73.5674,
+      "geo_distance_km": 502.6,
+      "geo_rank": 405026,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "MIC Medical Imaging",
+      "title": "Director of Finance & Analytics",
+      "location": "Edmonton, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010347879505",
+      "date_posted": "2026-12-08",
+      "description": "Recognition events including an annual staff holiday party, site celebrations, and social events for staff and their families.",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-08T14:10:59Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Other Canada",
+      "geo_label": "Other Canada (AB)",
+      "geo_city": "Edmonton",
+      "geo_province": "AB",
+      "geo_lat": 53.5461,
+      "geo_lon": -113.4938,
+      "geo_distance_km": 2701.3,
+      "geo_rank": 427013,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Gordian",
+      "title": "Sales Director",
+      "location": "Remote, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010347799942",
+      "date_posted": "2026-12-08",
+      "description": "This individual will be responsible for selling to new customers in the commercial space as well as expanding and retaining the current base of enterprise…",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "work_arrangement": "Remote in-state eligible",
+      "first_seen": "2026-12-08T14:10:59Z",
+      "work_mode": "Remote",
+      "work_mode_evidence": "title/location",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (Canada-wide)",
+      "geo_city": "",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 399999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "only country stated",
+      "geo_version": 1
+    },
+    {
+      "company": "School District #39 (Vancouver)",
+      "title": "Director of Communications",
+      "location": "Vancouver, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010347424597",
+      "date_posted": "2026-12-08",
+      "description": "Bachelor’s degree in communications, public relations, public administration or a related discipline, or an equivalent combination of professional development…",
+      "salary": "$173k–$193k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-08T14:10:59Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Other Canada",
+      "geo_label": "Other Canada (BC)",
+      "geo_city": "Vancouver",
+      "geo_province": "BC",
+      "geo_lat": 49.2827,
+      "geo_lon": -123.1207,
+      "geo_distance_km": 3355.3,
+      "geo_rank": 433553,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Casey's Creative Kitchens",
+      "title": "Director of Finance",
+      "location": "Saint Thomas, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010347643262",
+      "date_posted": "2026-12-08",
+      "description": "Monitoring cash flow and working capital with an understanding of project-based business cycles.  Post-secondary education in Finance, Accounting, or a related…",
+      "salary": "$100k–$140k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-08T14:10:59Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Canada (unspecified)",
+      "geo_label": "Canada (unspecified)",
+      "geo_city": "Saint Thomas",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 599999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "St. Joseph's Healthcare Hamilton",
+      "title": "Director Clinical Programs - Post Acute Care",
+      "location": "Hamilton, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010347768576",
+      "date_posted": "2026-12-08",
+      "description": "Remains current on local and provincial developments to focus on collaboration and integration with community partners.",
+      "salary": "$94.32–$109.35/hr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-08T14:10:59Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Ontario",
+      "geo_label": "Ontario",
+      "geo_city": "Hamilton",
+      "geo_province": "ON",
+      "geo_lat": 43.2557,
+      "geo_lon": -79.8711,
+      "geo_distance_km": 63.2,
+      "geo_rank": 200632,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
     {
       "company": "Engage Recruitment",
       "title": "Process Improvement Leader, Data Analytics",
@@ -101,7 +372,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010347825189"
+      ]
     },
     {
       "company": "Royal Bank of Canada",
@@ -630,7 +904,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010347642423"
+      ]
     },
     {
       "company": "Manulife",
@@ -700,7 +977,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010347610853"
+      ]
     },
     {
       "company": "OpenText",
@@ -775,6 +1055,7 @@
       "first_seen": "2026-12-08T04:07:11Z",
       "duplicate_urls": [
         "https://builtintoronto.com/job/director-product-design/12948680",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010347640350",
         "https://www.linkedin.com/jobs/view/4496847304/"
       ],
       "work_mode": "Remote",
@@ -911,7 +1192,9 @@
       "ats": "Indeed",
       "first_seen": "2026-12-08T03:03:21Z",
       "duplicate_urls": [
-        "https://ca.indeed.com/viewjob?jk=d7a074510787ff49"
+        "https://ca.indeed.com/viewjob?jk=d7a074510787ff49",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010347610856",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010347610857"
       ],
       "work_mode": "On-site",
       "work_mode_evidence": "description",
@@ -1252,7 +1535,8 @@
       "is_remote": true,
       "work_arrangement": "Remote in-state eligible",
       "duplicate_urls": [
-        "https://ca.indeed.com/viewjob?jk=50ea68b8845fa154"
+        "https://ca.indeed.com/viewjob?jk=50ea68b8845fa154",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010347426966"
       ]
     },
     {
@@ -1261,27 +1545,30 @@
       "location": "Canada",
       "url": "https://www.linkedin.com/jobs/view/4498642760/",
       "date_posted": "2026-12-07",
-      "salary": "",
+      "salary": "$170k–$300k/yr",
       "ats": "LinkedIn",
       "first_seen": "2026-12-08T00:10:52Z",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "Canada (unspecified)",
-      "geo_label": "Canada (unspecified)",
+      "work_mode": "Remote",
+      "work_mode_evidence": "title/location",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (Canada-wide)",
       "geo_city": "",
       "geo_province": "",
       "geo_lat": null,
       "geo_lon": null,
       "geo_distance_km": null,
-      "geo_rank": 599999,
+      "geo_rank": 399999,
       "geo_source": "inferred",
       "geo_confidence": "low",
       "geo_detail": "only country stated",
       "geo_version": 1,
       "direct_url": "https://builtintoronto.com/job/director-data-science/12944493",
       "duplicate_urls": [
-        "https://builtintoronto.com/job/director-data-science/12944493"
-      ]
+        "https://builtintoronto.com/job/director-data-science/12944493",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010347895247"
+      ],
+      "description": "You can present model results, trade-offs, and recommendations to senior leaders and non-technical stakeholders in a clear, concise way, and tie technical work…",
+      "work_arrangement": "Remote in-state eligible"
     },
     {
       "company": "BMO",
@@ -1865,7 +2152,8 @@
       "direct_url": "https://jobs.scotiabank.com/job/Toronto-Director%2C-Global-HR-Operations-ON-M1L-4S2/608747617/",
       "work_arrangement": "On-site",
       "duplicate_urls": [
-        "https://ca.indeed.com/viewjob?jk=8d068ac34fb0b6a0"
+        "https://ca.indeed.com/viewjob?jk=8d068ac34fb0b6a0",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010347523388"
       ]
     },
     {
@@ -2094,7 +2382,8 @@
       "work_arrangement": "On-site",
       "duplicate_urls": [
         "https://ca.indeed.com/viewjob?jk=46ad813d87d1c302",
-        "https://jobs.lever.co/nacsworld/3f28c9fa-f708-4946-98a6-d825ddcd2eb0"
+        "https://jobs.lever.co/nacsworld/3f28c9fa-f708-4946-98a6-d825ddcd2eb0",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010347461594"
       ]
     },
     {
@@ -2185,6 +2474,7 @@
       "geo_detail": "",
       "geo_version": 1,
       "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010347427023",
         "https://www.linkedin.com/jobs/view/4499471252/"
       ]
     },
@@ -24916,7 +25206,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010347882437"
+      ]
     },
     {
       "company": "Manulife",
@@ -117903,7 +118196,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010347581523"
+      ]
     },
     {
       "company": "University of Toronto",
