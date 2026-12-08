@@ -1,39 +1,38 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-08 09:13 UTC*
+*Last updated: 2026-12-08 09:37 UTC*
 
-**8 new role(s)** since last run · 8 total in last 1h
+**8 new role(s)** since last run · 15 total in last 1h
 
-### [Business Unit Head- Socify.ai](https://www.linkedin.com/jobs/view/4499486933/) — TAC Security
+### [Vice President, Client Success Strategy & Programs](https://www.linkedin.com/jobs/view/4496844078/) — OpenText
+- 📍 **Location:** Richmond Hill, Ontario, Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Vice President, Client Success Strategy & Programs](https://www.linkedin.com/jobs/view/4496829776/) — OpenText
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Director, Sales GTM Business Partner (Growth, Productivity & AI Transformation)](https://www.linkedin.com/jobs/view/4499818019/) — Life360
-- 📍 **Location:** Canada
-- 💰 **Salary:** $156,000 to $231,000 USD
+### [Vice President, Client Success Strategy & Programs](https://www.linkedin.com/jobs/view/4496838346/) — OpenText
+- 📍 **Location:** Greater Toronto Area, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Vice President Human Resources](https://www.linkedin.com/jobs/view/4499493434/) — Haystack
-- 📍 **Location:** Ontario, Canada
+### [Director, Large Reactor Deployment](https://www.linkedin.com/jobs/view/4490938954/) — SaskPower
+- 📍 **Location:** Regina, Saskatchewan, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Chief Administrative Officer](https://www.linkedin.com/jobs/view/4496877462/) — St’át’imc Government Services
-- 📍 **Location:** British Columbia, Canada
-- 💰 **Salary:** $120,000.00/yr - CA$160,000.00/yr
+### [Chief of Staff - Office of the President](https://www.linkedin.com/jobs/view/4496864360/) — General Motors
+- 📍 **Location:** Oshawa, Ontario, Canada
+- 💰 **Salary:** $139,000 to $188,700
 - 🕒 **Posted:** 2026-12-08
 
-### [Regional Director](https://www.linkedin.com/jobs/view/4496836748/) — Torus Talent
-- 📍 **Location:** Vancouver, British Columbia, Canada
-- 💰 **Salary:** $130,000.00/yr - CA$200,000.00/yr
+### [Chief of Staff - Office of the President](https://www.linkedin.com/jobs/view/4496863496/) — General Motors
+- 📍 **Location:** Markham, Ontario, Canada
+- 💰 **Salary:** $139,000 to $188,700
 - 🕒 **Posted:** 2026-12-08
 
-### [Head of Strategic Accounts & Commercial Partnerships](https://www.linkedin.com/jobs/view/4466269532/) — Biocon Biologics
-- 📍 **Location:** Ontario, Canada
+### [Managed Solutions Director](https://www.linkedin.com/jobs/view/4499464275/) — ATB Financial
+- 📍 **Location:** Alberta, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Deputy Director, Capacity Development and Implementation Bureau](https://www.linkedin.com/jobs/view/4496023192/) — International Civil Aviation Organization
+### [Head of Tax Canada](https://www.linkedin.com/jobs/view/4496848427/) — BNP Paribas
 - 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-12-08
-
-### [Vice President, Client Integration](https://www.linkedin.com/jobs/view/4499821222/) — The Citco Group Limited
-- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-08
