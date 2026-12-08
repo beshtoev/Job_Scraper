@@ -1,6 +1,87 @@
 {
-  "updated_at": "2026-12-08 15:32 UTC",
+  "updated_at": "2026-12-08 15:45 UTC",
   "jobs": [
+    {
+      "company": "North York General Hospital",
+      "title": "Director, Research and Centre for Workplace Health, FT (J1226-0153)",
+      "location": "Toronto, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010348042378",
+      "date_posted": "2026-12-08",
+      "description": "Lead program evaluation and impact measurement to demonstrate research outcomes, knowledge translation, innovation, and organizational impact.",
+      "salary": "$168k–$202k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-08T15:45:02Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Turner & Townsend",
+      "title": "Associate Director - Corporate Occupier",
+      "location": "Toronto, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010348031355",
+      "date_posted": "2026-12-08",
+      "description": "Supporting business development initiatives through networking, client relationship management, proposal development, and participation in pursuits.",
+      "salary": "$135k–$175k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-08T15:45:02Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "R.M. of Reynolds",
+      "title": "Chief Administrative Officer (CAO)",
+      "location": "Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010348052601",
+      "date_posted": "2026-12-08",
+      "description": "A valid Class 5 driver's licence.  A degree, diploma or certificate in public administration, business administration, municipal administration, finance,…",
+      "salary": "$40–$50/hr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-08T15:45:02Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Canada (unspecified)",
+      "geo_label": "Canada (unspecified)",
+      "geo_city": "",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 599999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "only country stated",
+      "geo_version": 1
+    },
     {
       "company": "NDI (Northern Digital Inc.)",
       "title": "Vice-President, Global Sales & Marketing",
@@ -511,7 +592,8 @@
       "geo_detail": "",
       "geo_version": 1,
       "duplicate_urls": [
-        "https://www.glassdoor.ca/job-listing/j?jl=1010347825189"
+        "https://www.glassdoor.ca/job-listing/j?jl=1010347825189",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010347825193"
       ]
     },
     {
@@ -1379,7 +1461,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010347610855"
+      ]
     },
     {
       "company": "OBRYN GUARD Inc.",
@@ -1702,6 +1787,7 @@
       "direct_url": "https://builtintoronto.com/job/director-data-science/12944493",
       "duplicate_urls": [
         "https://builtintoronto.com/job/director-data-science/12944493",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010347895246",
         "https://www.glassdoor.ca/job-listing/j?jl=1010347895247"
       ],
       "description": "You can present model results, trade-offs, and recommendations to senior leaders and non-technical stakeholders in a clear, concise way, and tie technical work…",
@@ -133723,6 +133809,7 @@
       "duplicate_urls": [
         "https://builtintoronto.com/job/regional-director-dental-clinic-support/12804073",
         "https://www.glassdoor.ca/job-listing/j?jl=1010338703501",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010347885042",
         "https://www.linkedin.com/jobs/view/4494277822/",
         "https://www.linkedin.com/jobs/view/4495726744/"
       ],
