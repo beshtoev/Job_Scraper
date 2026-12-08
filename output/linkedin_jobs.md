@@ -1,17 +1,26 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-08 21:52 UTC*
+*Last updated: 2026-12-08 22:14 UTC*
 
-**3 new role(s)** since last run · 8 total in last 1h
+**5 new role(s)** since last run · 8 total in last 1h
 
-### [Head of Managed IT and Cybersecurity Services](https://www.linkedin.com/jobs/view/4499036892/) — Orchestrator
-- 📍 **Location:** Calgary, Alberta, Canada
+### [Director, Distribution & Activation](https://www.linkedin.com/jobs/view/4483746251/) — Meridian Credit Union
+- 📍 **Location:** St Catharines, Ontario, Canada
+- 💰 **Salary:** $123,400.00 to $155,000.00
 - 🕒 **Posted:** 2026-12-08
 
-### [Vice President, OEM Business Unit](https://www.linkedin.com/jobs/view/4500065404/) — NovAtel
-- 📍 **Location:** Calgary, Alberta, Canada
+### [Executive Director](https://www.linkedin.com/jobs/view/4499044542/) — Réseau ACCESS Network
+- 📍 **Location:** Sudbury, Ontario, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Director of Accounting](https://www.linkedin.com/jobs/view/4484598564/) — BlueCat
-- 📍 **Location:** Canada
-- 💰 **Salary:** $172,000 - $188,000
+### [Director, Enterprise Internal Audit](https://www.linkedin.com/jobs/view/4497483463/) — Rich Products Corporation
+- 📍 **Location:** Woodbridge, Ontario, Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Vice President – AI Infrastructure](https://www.linkedin.com/jobs/view/4495962835/) — Pearse Partners
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Director, Invesetment](https://www.linkedin.com/jobs/view/4497473923/) — WPP Media
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $65,000 - $115,000
 - 🕒 **Posted:** 2026-12-08
