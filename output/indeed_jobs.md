@@ -1,33 +1,26 @@
 # 🟦 Indeed — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-08 00:56 UTC*
+*Last updated: 2026-12-08 03:03 UTC*
 
-**5 new role(s)** since last run · 15 total in last 24h
+**4 new role(s)** since last run · 19 total in last 24h
 
-### [Vice President, Payments](https://ca.indeed.com/viewjob?jk=97ae7de5312f3a1c) — KEV Group
+### [Director, Global HR Operations](https://ca.indeed.com/viewjob?jk=8d068ac34fb0b6a0) — Scotiabank
+- 📍 **Location:** Toronto, ON, CA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-07
+
+### [Finance Director](https://ca.indeed.com/viewjob?jk=5528336369e6b3a0) — Finlink Group
 - 📍 **Location:** Toronto, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-07
 
-### [Director, Business Effectiveness](https://ca.indeed.com/viewjob?jk=50ea68b8845fa154) — CIBC
-- 📍 **Location:** Toronto, ON, CA
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-07
-
-### [Director of Finance](https://ca.indeed.com/viewjob?jk=46ad813d87d1c302) — North America Construction (1993) Ltd
-- 📍 **Location:** Morriston, ON, CA
+### [Finance Director](https://ca.indeed.com/viewjob?jk=3d3bf119b742612b) — Finlink Group
+- 📍 **Location:** Vaughan, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-07
 
-### [Accounting Director](https://ca.indeed.com/viewjob?jk=9e3829af2e8992d4) — L'Occitane
-- 📍 **Location:** Toronto, ON, CA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-07
-
-### [Associate Director, Sales Support Enablement](https://ca.indeed.com/viewjob?jk=a3ce4bf539bde5fa) — BMO Financial Group
+### [Finance Director](https://ca.indeed.com/viewjob?jk=d7a074510787ff49) — Finlink Group
 - 📍 **Location:** Toronto, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
