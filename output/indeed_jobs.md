@@ -1,28 +1,49 @@
 # 🟦 Indeed — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-08 16:54 UTC*
+*Last updated: 2026-12-08 19:14 UTC*
 
-**4 new role(s)** since last run · 24 total in last 24h
+**8 new role(s)** since last run · 28 total in last 24h
 
-### [SVP, Engagement Director, Medical Communications (Client Services)](https://ca.indeed.com/viewjob?jk=111957846c38bcae) — Klick Health
+### [Director Spoke Technology](https://ca.indeed.com/viewjob?jk=1cd68ce1ece233e7) — Cyclic Materials Inc.
 - 📍 **Location:** Toronto, ON, CA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-08
+
+### [Vice President, Delivery & Transformation Office](https://ca.indeed.com/viewjob?jk=4448492c456a950d) — Sporting Life
+- 📍 **Location:** Vaughan, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-08
 
-### [Finance Director](https://ca.indeed.com/viewjob?jk=d7a074510787ff49) — Finlink Group
+### [Vice President, Delivery & Transformation Office](https://ca.indeed.com/viewjob?jk=8dbfd9600ce61249) — Golf Town
+- 📍 **Location:** Vaughan, ON, CA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-08
+
+### [Vice President, Delivery & Transformation Office](https://ca.indeed.com/viewjob?jk=08fc692d285469a9) — Team Town Sports
+- 📍 **Location:** Vaughan, ON, CA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-08
+
+### [Vice President, Delivery & Transformation Office](https://ca.indeed.com/viewjob?jk=21bfa1f0963d8fd2) — Sporting Life Group
+- 📍 **Location:** Vaughan, ON, CA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-08
+
+### [Director, Enterprise Internal Audit](https://ca.indeed.com/viewjob?jk=777379197b222862) — Rich Products
+- 📍 **Location:** Woodbridge, ON, CA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-08
+
+### [Director, Investments](https://ca.indeed.com/viewjob?jk=152035cb9ac60772) — Allied Properties REIT
 - 📍 **Location:** Toronto, ON, CA
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-07
+- 🕒 **Posted:** 2026-12-08
 
-### [AVP, People & Communications Technology Delivery & AI Enablement](https://ca.indeed.com/viewjob?jk=352d537600d418cb) — Manulife
-- 📍 **Location:** Waterloo, ON, CA
+### [Finance Director](https://ca.indeed.com/viewjob?jk=3d3bf119b742612b) — Finlink Group
+- 📍 **Location:** Vaughan, ON, CA
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-06
-
-### [Head of AI & Manufacturing Portfolio Sales](https://ca.indeed.com/viewjob?jk=bcb9506f72f52070) — Siemens
-- 📍 **Location:** Quebec City, QC, CA
-- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-07
