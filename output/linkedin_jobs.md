@@ -1,23 +1,36 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-08 14:02 UTC*
+*Last updated: 2026-12-08 14:47 UTC*
 
-**4 new role(s)** since last run · 8 total in last 1h
+**7 new role(s)** since last run · 9 total in last 1h
 
-### [Director, IT Infrastructure and Operations](https://www.linkedin.com/jobs/view/4498679950/) — Manitoba Hydro
-- 📍 **Location:** Winnipeg, Manitoba, Canada
-- 💰 **Salary:** $182,951.60-$228,743.58 Annually
+### [Director Data Engineering & Analytics](https://www.linkedin.com/jobs/view/4490910058/) — Pomerleau
+- 📍 **Location:** Montreal, Quebec, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [Director, People & Culture](https://www.linkedin.com/jobs/view/4499850996/) — Lavender
-- 📍 **Location:** Canada
+### [Director, Data Analytics](https://www.linkedin.com/jobs/view/4492168329/) — Movable Ink
+- 📍 **Location:** Calgary, Alberta, Canada
+- 💰 **Salary:** $225,000-$290,000/year
 - 🕒 **Posted:** 2026-12-08
 
-### [Process Improvement Leader, Data Analytics](https://www.linkedin.com/jobs/view/4499872695/) — Engage Recruitment
+### [Director, Data Analytics](https://www.linkedin.com/jobs/view/4492159655/) — Movable Ink
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 💰 **Salary:** $225,000-$290,000/year
+- 🕒 **Posted:** 2026-12-08
+
+### [Director, Data Solutions Architect](https://www.linkedin.com/jobs/view/4439360043/) — Brookfield
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $120,000.00/yr - CA$150,000.00/yr
+- 💰 **Salary:** $150,000 - $185,000
 - 🕒 **Posted:** 2026-12-08
 
-### [Director, Information Technology](https://www.linkedin.com/jobs/view/4499423438/) — Workplace Safety & Prevention Services
-- 📍 **Location:** Greater Toronto Area, Canada
-- 💰 **Salary:** $133,000.00/yr - CA$158,000.00/yr
+### [Director, Data Analytics](https://www.linkedin.com/jobs/view/4492165408/) — Movable Ink
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $225,000-$290,000/year
+- 🕒 **Posted:** 2026-12-08
+
+### [Business Segment Director](https://www.linkedin.com/jobs/view/4497439626/) — STELIA Aerospace North America
+- 📍 **Location:** Lunenburg, Nova Scotia, Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Director Solution Engineering,  HR Technology](https://www.linkedin.com/jobs/view/4490105101/) — Scotiabank
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-08
