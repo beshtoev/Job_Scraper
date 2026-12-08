@@ -1,30 +1,21 @@
 # Company Portals — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-08 07:53 UTC*
+*Last updated: 2026-12-08 11:19 UTC*
 
-**6 new role(s)** since last run · 1383 total in current portal openings
+**4 new role(s)** since last run · 1383 total in current portal openings
 
-### [Senior Director - Chief Developer and AI Adoption](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Senior-Director---Chief-Developer-and-AI-Adoption_R-0000188623-1) — RBC
-- 📍 **Location:** TORONTO, Ontario, Canada
-- 🕒 **Posted:** 2026-12-01
-
-### [Directeur Customer Success / Director of Customer Success](https://jobs.workable.com/view/12xjHNvUScr52hgJiAepAe/directeur-customer-success-%2F-director-of-customer-success-in-montreal-at-botpress-technologies-inc.) — Botpress Technologies Inc.
-- 📍 **Location:** Montreal, Quebec, Canada
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-06-09
-
-### [Regional Sales Director - Radiology IT](https://jobs.workable.com/view/n1sAvky7Tgh1gm9XFrjx5a/remote-regional-sales-director---radiology-it-in-canada-at-jacobian) — Jacobian
+### [Director of Engineering, Infrastructure & Security](https://jobs.lever.co/jobgether/9bb3ebc6-665d-4c8f-b636-832c582a2063) — Jobgether
 - 📍 **Location:** Canada
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-06-10
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-08
 
-### [Sales Director](https://builtintoronto.com/job/sales-director/12954338) — Fortive
+### [Lead Art Director/ Directeur(-trice) artistique principal(e) - Volta](https://jobs.workable.com/view/qTDE4bQhQXdu5Va2oWDQ54/hybrid-lead-art-director%2F-directeur(-trice)-artistique-principal(e)---volta-in-qu%C3%A9bec-city-at-keywords-studios) — Keywords Studios
+- 📍 **Location:** Québec City, Quebec, Canada
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-06-08
+
+### [Vice President, Strategy, Personal Banking](https://builtintoronto.com/job/vice-president-strategy-personal-banking/12958073) — EQ Bank | Equitable Bank
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [AVP/ VP, Delivery Lead](https://builtintoronto.com/job/avp-vp-delivery-lead/12954550) — Chubb
+### [VP of Engineering (Remote, Worldwide)](https://builtintoronto.com/job/vp-engineering/11822485) — SiteZeus
 - 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-08
-
-### [Vice President, Payments](https://builtintoronto.com/job/vice-president-payments/12954016) — KEV Group
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-08
