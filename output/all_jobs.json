@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 05:34 UTC",
+  "updated_at": "2026-12-08 06:12 UTC",
   "jobs": [
     {
       "company": "Hydro One",
@@ -241,7 +241,8 @@
       "work_arrangement": "Remote in-state eligible",
       "first_seen": "2026-12-08T04:07:11Z",
       "duplicate_urls": [
-        "https://builtintoronto.com/job/director-sales-gtm-business-partner-growth-productivity-ai-transformation/12949143"
+        "https://builtintoronto.com/job/director-sales-gtm-business-partner-growth-productivity-ai-transformation/12949143",
+        "https://www.linkedin.com/jobs/view/4499818019/"
       ],
       "work_mode": "Remote",
       "work_mode_evidence": "title/location",
@@ -256,7 +257,8 @@
       "geo_source": "inferred",
       "geo_confidence": "low",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "salary": "$156,000 to $231,000 USD"
     },
     {
       "company": "Jobgether",
@@ -62294,7 +62296,7 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "ZipRecruiter",
-      "work_mode": "On-site",
+      "work_mode": "Hybrid",
       "work_mode_evidence": "description",
       "geo_category": "Canada (unspecified)",
       "geo_label": "Canada (unspecified)",
