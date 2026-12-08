@@ -1,38 +1,22 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-08 09:37 UTC*
+*Last updated: 2026-12-08 10:15 UTC*
 
-**8 new role(s)** since last run · 15 total in last 1h
+**4 new role(s)** since last run · 5 total in last 1h
 
-### [Vice President, Client Success Strategy & Programs](https://www.linkedin.com/jobs/view/4496844078/) — OpenText
-- 📍 **Location:** Richmond Hill, Ontario, Canada
-- 🕒 **Posted:** 2026-12-08
-
-### [Vice President, Client Success Strategy & Programs](https://www.linkedin.com/jobs/view/4496829776/) — OpenText
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-08
-
-### [Vice President, Client Success Strategy & Programs](https://www.linkedin.com/jobs/view/4496838346/) — OpenText
-- 📍 **Location:** Greater Toronto Area, Canada
-- 🕒 **Posted:** 2026-12-08
-
-### [Director, Large Reactor Deployment](https://www.linkedin.com/jobs/view/4490938954/) — SaskPower
-- 📍 **Location:** Regina, Saskatchewan, Canada
-- 🕒 **Posted:** 2026-12-08
-
-### [Chief of Staff - Office of the President](https://www.linkedin.com/jobs/view/4496864360/) — General Motors
-- 📍 **Location:** Oshawa, Ontario, Canada
-- 💰 **Salary:** $139,000 to $188,700
-- 🕒 **Posted:** 2026-12-08
-
-### [Chief of Staff - Office of the President](https://www.linkedin.com/jobs/view/4496863496/) — General Motors
-- 📍 **Location:** Markham, Ontario, Canada
-- 💰 **Salary:** $139,000 to $188,700
-- 🕒 **Posted:** 2026-12-08
-
-### [Managed Solutions Director](https://www.linkedin.com/jobs/view/4499464275/) — ATB Financial
-- 📍 **Location:** Alberta, Canada
-- 🕒 **Posted:** 2026-12-08
-
-### [Head of Tax Canada](https://www.linkedin.com/jobs/view/4496848427/) — BNP Paribas
+### [Financial Director, Cadence Design Joint Venture](https://www.linkedin.com/jobs/view/4497275442/) — AtkinsRéalis
 - 📍 **Location:** Montreal, Quebec, Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Director, Performance](https://www.linkedin.com/jobs/view/4490162302/) — PHD
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $90,000 - $100,000
+- 🕒 **Posted:** 2026-12-08
+
+### [Chief Courts Information Officer](https://www.linkedin.com/jobs/view/4456289878/) — Affinity
+- 📍 **Location:** Winnipeg, Manitoba, Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Director, Partner Retention](https://www.linkedin.com/jobs/view/4490954186/) — Xero
+- 📍 **Location:** Calgary, Alberta, Canada
+- 💰 **Salary:** $136,000 to $175,000
 - 🕒 **Posted:** 2026-12-08
