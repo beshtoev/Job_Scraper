@@ -1,6 +1,8 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-08 07:43 UTC*
+*Last updated: 2026-12-08 08:29 UTC*
 
-**0 new role(s)** since last run · 8 total in last 1h
+**1 new role(s)** since last run · 1 total in last 1h
 
-No new roles since the last run.
+### [AVP, Risk Assurance & Oversight - Global Risk](https://www.linkedin.com/jobs/view/4499820117/) — Manulife
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-08
