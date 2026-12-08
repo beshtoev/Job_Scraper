@@ -1,46 +1,40 @@
 # Company Portals — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-07 21:47 UTC*
+*Last updated: 2026-12-08 01:05 UTC*
 
-**10 new role(s)** since last run · 1402 total in current portal openings
+**9 new role(s)** since last run · 1382 total in current portal openings
 
-### [Director, IT Project Management](https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Director--IT-Project-Management_2625373) — CIBC
-- 📍 **Location:** Toronto, ON
+### [Director, Client Experience Design](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Director--Client-Experience-Design_R260026139) — BMO
+- 📍 **Location:** Toronto, ON, CAN
 - 🕒 **Posted:** 2026-12-07
 
-### [Director, Retail Search](https://interpublic.wd5.myworkdayjobs.com/en-US/OMC/job/Toronto-Ontario-Canada/Director--Retail-Search_R17131) — Interpublic
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Director, Digital Investing Product Management](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Director--Digital-Investing-Product-Management_R260026126) — BMO
+- 📍 **Location:** Toronto, ON, CAN
 - 🕒 **Posted:** 2026-12-07
 
-### [AVP, People & Communications Technology Delivery & AI Enablement](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Waterloo-Ontario/AVP--People---Communications-Technology-Delivery---AI-Enablement_JR26120028) — Manulife
-- 📍 **Location:** Waterloo, Ontario; Toronto, Ontario; USA, Massachusetts, Boston, 197 Clarendon Street
-- 🕒 **Posted:** 2026-12-07
-
-### [Director, Specialist Sales, Canada](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/1-Toronto-Street/Director--Specialist-Sales--Canada_R-294384) — Mastercard
-- 📍 **Location:** 1 Toronto Street
-- 🕒 **Posted:** 2026-12-07
-
-### [AVP for Credit Risk Analytics](https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/Toronto-ON/AVP-for-Credit-Risk-Analytics_10081228-WD) — Mufgub
-- 📍 **Location:** Toronto, ON
-- 🕒 **Posted:** 2026-12-07
-
-### [Payments and Open Banking Consulting, Director](https://jobs-ca.pwc.com/ca/en/job/707141WD) — PwC Canada
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Director of Finance](https://jobs.lever.co/nacsworld/3f28c9fa-f708-4946-98a6-d825ddcd2eb0) — NAC Constructors (North America Construction)
+- 📍 **Location:** Morriston, ON
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-07
 
-### [Sr. Director Clinics & Specialized Nursing Services](https://myhrabc.wd5.myworkdayjobs.com/en-US/Global/job/Oakville-ON/Sr-Director-Clinics---Specialized-Nursing-Services_R2618592) — Cencora
-- 📍 **Location:** Oakville, ON
-- 🕒 **Posted:** 2026-12-07
+### [Global Alliance Director](https://builtintoronto.com/job/global-alliance-director/12947492) — Pigment
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-08
 
-### [Directeur Pharmacométricien (Director Pharmacometrician)](https://jobs.workable.com/view/9LfxsqDVFeFeyMuQppWLod/remote-directeur-pharmacom%C3%A9tricien-(director-pharmacometrician)-in-montreal-at-allucent) — Allucent
-- 📍 **Location:** Montreal, Quebec, Canada
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-07
+### [Associate Director, Paid Media](https://builtintoronto.com/job/associate-director-paid-media/12947332) — Northern
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-08
 
-### [Accounting Director](https://builtintoronto.com/job/accounting-director/12940833) — L'Occitane En Provence
+### [Director, Indigenous Strategies](https://builtintoronto.com/job/director-indigenous-strategies/12946281) — Chandos Construction
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-07
 
-### [Director, Security Operations - Remote Canada](https://builtintoronto.com/job/director-security-operations-remote-canada/12940739) — Ontinue
+### [Director of Engineering, Infrastructure & Security](https://builtintoronto.com/job/director-engineering-infrastructure-security/12945580) — Censys
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-07
+
+### [Director, Data Science](https://builtintoronto.com/job/director-data-science/12944493) — MoneyGram International
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-07
+
+### [Chief Financial Officer](https://builtintoronto.com/job/chief-financial-officer/12135962) — Jim Peplinski Capital
+- 📍 **Location:** Toronto, Ontario, Canada
