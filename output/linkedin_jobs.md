@@ -1,39 +1,36 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-09 20:51 UTC*
+*Last updated: 2026-12-09 21:32 UTC*
 
-**8 new role(s)** since last run · 21 total in last 1h
+**7 new role(s)** since last run · 10 total in last 1h
 
-### [AVP, Technology, Financial Operations](https://www.linkedin.com/jobs/view/4500432384/) — TD
+### [Strategic Technology Account Director – 5G, Cloud & AI](https://www.linkedin.com/jobs/view/4500454592/) — Templeton & Partners - Innovative & Inclusive Hiring Solutions
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $160,000 - $200,000
+- 💰 **Salary:** $160,000.00/yr - CA$250,000.00/yr
 - 🕒 **Posted:** 2026-12-09
 
-### [Vice President, Artificial Intelligence (VP of AI)](https://www.linkedin.com/jobs/view/4500462249/) — MTY Food Group
-- 📍 **Location:** Quebec, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Associate Director, Marketing](https://www.linkedin.com/jobs/view/4491725499/) — ALK
-- 📍 **Location:** Mississauga, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Director of Finance And Accounting](https://www.linkedin.com/jobs/view/4499399692/) — Specialized Recruiting Group -London, Ontario
-- 📍 **Location:** St Marys, Ontario, Canada
-- 💰 **Salary:** $130,000.00/yr - CA$150,000.00/yr
-- 🕒 **Posted:** 2026-12-09
-
-### [Director, Liquidity Management Framework](https://www.linkedin.com/jobs/view/4500423833/) — CIBC
+### [Vice President, Financial Planning & Analysis](https://www.linkedin.com/jobs/view/4459235443/) — O2E Brands
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Director of Operations](https://www.linkedin.com/jobs/view/4499373870/) — Town of Maple Creek
-- 📍 **Location:** Maple Creek, Saskatchewan, Canada
-- 💰 **Salary:** $67,697.00 - $94,979.00
+### [Vice President, Marketing](https://www.linkedin.com/jobs/view/4491659151/) — WOW 1 DAY PAINTING
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 💰 **Salary:** $160,000-190,000
 - 🕒 **Posted:** 2026-12-09
 
-### [Project Director-WPC Project](https://www.linkedin.com/jobs/view/4499601642/) — Yukon Energy Corporation
-- 📍 **Location:** Whitehorse, Yukon Territory, Canada
+### [Vice President of Marketing And Business Development](https://www.linkedin.com/jobs/view/4490518174/) — Agentis Capital
+- 📍 **Location:** Vancouver, British Columbia, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Senior Vice President](https://www.linkedin.com/jobs/view/4497998914/) — WSS Associates
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Account Director, North America](https://www.linkedin.com/jobs/view/4499396986/) — Highwood Emissions Management
+- 📍 **Location:** Calgary, Alberta, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Director, Managed Services](https://www.linkedin.com/jobs/view/4499612468/) — Microserve
+- 📍 **Location:** Canada
+- 💰 **Salary:** $120,000.00/yr - CA$150,000.00/yr
+- 🕒 **Posted:** 2026-12-09
+
+### [National Sales Director](https://www.linkedin.com/jobs/view/4499616166/) — Luminary People Collective
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 💰 **Salary:** $120,000.00/yr - CA$150,000.00/yr
 - 🕒 **Posted:** 2026-12-09
