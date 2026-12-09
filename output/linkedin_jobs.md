@@ -1,8 +1,6 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-09 07:53 UTC*
+*Last updated: 2026-12-09 08:28 UTC*
 
-**1 new role(s)** since last run · 1 total in last 1h
+**0 new role(s)** since last run · 1 total in last 1h
 
-### [Head of Operations](https://www.linkedin.com/jobs/view/4499316466/) — The Fidget Game
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-09
+No new roles since the last run.
