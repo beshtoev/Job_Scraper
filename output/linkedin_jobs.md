@@ -1,21 +1,26 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-09 12:26 UTC*
+*Last updated: 2026-12-09 13:07 UTC*
 
-**4 new role(s)** since last run · 11 total in last 1h
+**5 new role(s)** since last run · 8 total in last 1h
 
-### [Director – Data, Analytics & AI (BFSI)](https://www.linkedin.com/jobs/view/4499345551/) — N2P Systems
+### [Senior Director, Data Architecture & Engineering](https://www.linkedin.com/jobs/view/4484241769/) — RBC
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Senior Director, Growth and Franchise Value](https://www.linkedin.com/jobs/view/4491753063/) — EQ Bank
+### [Vice-président adjoint, comptabilité et administration des fonds/ Private Markets, AVP](https://www.linkedin.com/jobs/view/4491816132/) — State Street
+- 📍 **Location:** Montreal, Quebec, Canada
+- 💰 **Salary:** $91,000 - $140,500
+- 🕒 **Posted:** 2026-12-09
+
+### [Senior Director - Relief](https://www.linkedin.com/jobs/view/4491750999/) — Canadian Red Cross
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Director, Capital Markets Operational Risk Controls and Governance](https://www.linkedin.com/jobs/view/4491738830/) — RBC
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Senior Advisor & Executive Director, Strategic Initiatives and Portfolio Coordination](https://www.linkedin.com/jobs/view/4499321924/) — Brock University
-- 📍 **Location:** St. Catharines, Ontario, Canada
-- 💰 **Salary:** $120,000-$170,000
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Director, Business Flex](https://www.linkedin.com/jobs/view/4497938810/) — National Bank of Canada
-- 📍 **Location:** Edmonton, Alberta, Canada
+### [Program Director](https://www.linkedin.com/jobs/view/4500065678/) — ServiceNow
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $100,000 - $200,000,
 - 🕒 **Posted:** 2026-12-09
