@@ -1,82 +1,90 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-09 16:36 UTC*
+*Last updated: 2026-12-09 17:29 UTC*
 
-**18 new role(s)** since last run · 28 total in last 1h
+**20 new role(s)** since last run · 44 total in last 1h
 
-### [Director, ERP](https://www.linkedin.com/jobs/view/4490476799/) — Davie
-- 📍 **Location:** Lévis, Quebec, Canada
+### [Director, Financial Policy, Operations, Grants and Contracts](https://www.linkedin.com/jobs/view/4499381302/) — Government of Alberta
+- 📍 **Location:** Edmonton, Alberta, Canada
+- 💰 **Salary:** $5,139.30 - $6,526.16
 - 🕒 **Posted:** 2026-12-09
 
-### [SVP, Product](https://www.linkedin.com/jobs/view/4467421709/) — Toptal
+### [Executive Director](https://www.linkedin.com/jobs/view/4497503323/) — New Brunswick Aboriginal Peoples Council
+- 📍 **Location:** Fredericton, New Brunswick, Canada
+- 💰 **Salary:** $85k/yr
+- 🕒 **Posted:** 2026-12-09
+
+### [Vice President of Commercial Sales](https://www.linkedin.com/jobs/view/4500400496/) — Humani HR
+- 📍 **Location:** Brantford, Ontario, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Director, Defense Portfolio Strategy-EN](https://www.linkedin.com/jobs/view/4481472573/) — CAE
+- 📍 **Location:** Montreal, Quebec, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [President & CEO / Thompson Okanagan Tourism Association](https://www.linkedin.com/jobs/view/4500419136/) — Chemistry Consulting Group
+- 📍 **Location:** Kelowna, British Columbia, Canada
+- 💰 **Salary:** $120,000 - $150,000
+- 🕒 **Posted:** 2026-12-09
+
+### [Director Intermodal & Automotive Operations](https://www.linkedin.com/jobs/view/4483742877/) — CPKC
+- 📍 **Location:** Pitt Meadows, British Columbia, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Director, CanopyStyle](https://www.linkedin.com/jobs/view/4499065310/) — Canopy
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Director of Sales & Marketing](https://www.linkedin.com/jobs/view/4491034017/) — Delta Hotels and Resorts®
+- 📍 **Location:** Sherbrooke, Quebec, Canada
+- 💰 **Salary:** $87,000-$113,000 Annually
+- 🕒 **Posted:** 2026-12-09
+
+### [VP Canada, LATAM Commercial](https://www.linkedin.com/jobs/view/4500421515/) — Light & Wonder - iGaming
+- 📍 **Location:** Montreal, Quebec, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Head of Wealth Oversight (CFA)](https://www.linkedin.com/jobs/view/4499364489/) — Mayfair
 - 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Sr. Director, AI Engineering | IFX](https://www.linkedin.com/jobs/view/4500419219/) — Capital One
+### [Senior Vice President, Fund Accounting – Private Assets](https://www.linkedin.com/jobs/view/4500428135/) — Kassen Recruitment
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Lead Java Back - End Engineer - Vice President](https://www.linkedin.com/jobs/view/4491835413/) — Citi
-- 📍 **Location:** Mississauga, Ontario, Canada
-- 💰 **Salary:** $120,800.00 - $170,800.00
-- 🕒 **Posted:** 2026-12-09
-
-### [Assistant Director, Finance and Business Support](https://www.linkedin.com/jobs/view/4475878867/) — Fairmont Hotels & Resorts
-- 📍 **Location:** Lake Louise, Alberta, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Director, Treasury and Investment Services](https://www.linkedin.com/jobs/view/4497980745/) — Toronto Metropolitan University
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Director, Portfolio Operations](https://www.linkedin.com/jobs/view/4499366478/) — Gilmore Partners
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Director of Business Operations](https://www.linkedin.com/jobs/view/4500293730/) — HOT FROST HEAT PUMPS
-- 📍 **Location:** Mount Pearl, Newfoundland and Labrador, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Director, Capital Markets](https://www.linkedin.com/jobs/view/4491751777/) — Brookfield
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $165,000 - $185,000
-- 🕒 **Posted:** 2026-12-09
-
-### [Vice-président adjoint, comptabilité et administration des fonds/ Private Markets, AVP](https://www.linkedin.com/jobs/view/4491816132/) — State Street
-- 📍 **Location:** Montreal, Quebec, Canada
-- 💰 **Salary:** $91,000 - $140,500
-- 🕒 **Posted:** 2026-12-09
-
-### [Director, Operational Support](https://www.linkedin.com/jobs/view/4500406692/) — Dexterra Group
-- 📍 **Location:** Calgary, Alberta, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Director, Project Controls](https://www.linkedin.com/jobs/view/4401450925/) — Aecon Group Inc.
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [VP & GM, Electrical Division](https://www.linkedin.com/jobs/view/4487928664/) — ROBINSON
-- 📍 **Location:** Winnipeg, Manitoba, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Director of Operations](https://www.linkedin.com/jobs/view/4499355869/) — AppleOne Employment Services
-- 📍 **Location:** Mississauga, Ontario, Canada
-- 💰 **Salary:** $140,000.00/yr - CA$150,000.00/yr
-- 🕒 **Posted:** 2026-12-09
-
-### [Regional Director](https://www.linkedin.com/jobs/view/4497982011/) — Flux Talent Partners
-- 📍 **Location:** Vaudreuil-Dorion, Quebec, Canada
-- 💰 **Salary:** $115 to $120k
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Director, US Operations and Growth](https://www.linkedin.com/jobs/view/4497992124/) — MEDFAR
+### [Director of AI Delivery](https://www.linkedin.com/jobs/view/4483765519/) — nesto
 - 📍 **Location:** Montreal, Quebec, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Director of Business Development](https://www.linkedin.com/jobs/view/4491444388/) — MNP Executive Search & Professional Recruitment
-- 📍 **Location:** Fort McMurray, Alberta, Canada
+### [Associate Director, Process Engineering](https://www.linkedin.com/jobs/view/4481832000/) — OMERS
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $122,000.00 - $188,000.00 per year
 - 🕒 **Posted:** 2026-12-09
 
-### [Director, Global Supply Strategic Portfolio](https://www.linkedin.com/jobs/view/4490836259/) — Arc'teryx Equipment
-- 📍 **Location:** North Vancouver, British Columbia, Canada
-- 💰 **Salary:** USD$173,000 - USD$211,000
+### [Director of Product Management, Financial Simulation and Modeling](https://www.linkedin.com/jobs/view/4417254135/) — SandboxAQ
+- 📍 **Location:** Canada
+- 💰 **Salary:** $136,000.00/yr - CA$240,000.00/yr
+- 🕒 **Posted:** 2026-12-09
+
+### [Senior Director, Taxation & Treasury](https://www.linkedin.com/jobs/view/4484075934/) — Canadian Standards Association
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Chief of Staff](https://www.linkedin.com/jobs/view/4499367775/) — UHN Foundation
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Market Vice President, Commercial Banking - Edmonton](https://www.linkedin.com/jobs/view/4483252668/) — Scotiabank
+- 📍 **Location:** Edmonton, Alberta, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Chief of Staff (Remote)](https://www.linkedin.com/jobs/view/4500293842/) — Crewlia
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Managing Director, Interest Rates](https://www.linkedin.com/jobs/view/4464441054/) — HOOPP (Healthcare of Ontario Pension Plan)
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Vice President, Global Investment Banking (Syndicated & Leveraged Finance)](https://www.linkedin.com/jobs/view/4484248410/) — RBC
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
