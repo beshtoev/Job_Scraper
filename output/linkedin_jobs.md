@@ -1,26 +1,30 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-09 13:07 UTC*
+*Last updated: 2026-12-09 14:04 UTC*
 
-**5 new role(s)** since last run · 8 total in last 1h
+**6 new role(s)** since last run · 10 total in last 1h
 
-### [Senior Director, Data Architecture & Engineering](https://www.linkedin.com/jobs/view/4484241769/) — RBC
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Director, Global Supply Strategic Portfolio](https://www.linkedin.com/jobs/view/4490836259/) — Arc'teryx Equipment
+- 📍 **Location:** North Vancouver, British Columbia, Canada
+- 💰 **Salary:** USD$173,000 - USD$211,000
 - 🕒 **Posted:** 2026-12-09
 
-### [Vice-président adjoint, comptabilité et administration des fonds/ Private Markets, AVP](https://www.linkedin.com/jobs/view/4491816132/) — State Street
+### [Regional Director](https://www.linkedin.com/jobs/view/4497982011/) — Flux Talent Partners
+- 📍 **Location:** Vaudreuil-Dorion, Quebec, Canada
+- 💰 **Salary:** $115 to $120k
+- 🕒 **Posted:** 2026-12-09
+
+### [Director of Business Development](https://www.linkedin.com/jobs/view/4491444388/) — MNP Executive Search & Professional Recruitment
+- 📍 **Location:** Fort McMurray, Alberta, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Director of AI Delivery](https://www.linkedin.com/jobs/view/4483765519/) — nesto
 - 📍 **Location:** Montreal, Quebec, Canada
-- 💰 **Salary:** $91,000 - $140,500
 - 🕒 **Posted:** 2026-12-09
 
-### [Senior Director - Relief](https://www.linkedin.com/jobs/view/4491750999/) — Canadian Red Cross
-- 📍 **Location:** Canada
+### [Director, CanopyStyle](https://www.linkedin.com/jobs/view/4499065310/) — Canopy
+- 📍 **Location:** Vancouver, British Columbia, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Director, Capital Markets Operational Risk Controls and Governance](https://www.linkedin.com/jobs/view/4491738830/) — RBC
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Program Director](https://www.linkedin.com/jobs/view/4500065678/) — ServiceNow
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $100,000 - $200,000,
+### [Director, Air Domain](https://www.linkedin.com/jobs/view/4491496005/) — AtkinsRéalis
+- 📍 **Location:** Ottawa, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
