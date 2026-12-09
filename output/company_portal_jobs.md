@@ -1,77 +1,120 @@
 # Company Portals — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-09 07:18 UTC*
+*Last updated: 2026-12-09 10:51 UTC*
 
-**18 new role(s)** since last run · 1401 total in current portal openings
+**29 new role(s)** since last run · 1428 total in current portal openings
 
-### [Regional Director, IPC Wealth, East Region](https://jobs.canadalife.com/job/Halifax-Regional-Director%2C-IPC-Wealth%2C-East-Region-Nova/1464484133/) — Canada Life
-- 📍 **Location:** Halifax, Nova Scotia, CA
-- 🕒 **Posted:** 2026-12-09
-
-### [Director of Engineering, Agentic Engineering](https://jobs.lever.co/jobgether/642b28c6-7ea6-4d72-bb21-7fdade0c3a26) — Jobgether
-- 📍 **Location:** Canada
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [Kinvia Board Director](https://jobs.lever.co/jobgether/c80e3d92-8f63-4720-bdab-0cbb9760e211) — Jobgether
-- 📍 **Location:** Canada
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [Planning Director (Lead) – Nuclear Projects](https://builtintoronto.com/job/planning-director-lead-nuclear-projects/13032284) — Turner & Townsend
+### [Director, People Business Partner](https://builtintoronto.com/job/director-people-business-partner/13045315) — Opendoor
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Director, Risk Management - Nuclear Projects](https://builtintoronto.com/job/director-risk-management-nuclear-projects/13032233) — Turner & Townsend
+### [Program Director](https://builtintoronto.com/job/program-director/13041932) — ServiceNow
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Director, Business Development - Project Logistics](https://builtintoronto.com/job/director-business-development-project-logistics/13031982) — Hellmann Worldwide Logistics
+### [Project Director - Civil](https://builtintoronto.com/job/project-director-civil/13051346) — EBC Inc.
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Senior Art Director – eCommerce Photography](https://builtintoronto.com/job/senior-art-director-ecommerce-photography/13035228) — PUMA Group
+### [Director, Value Realization Office (Security)](https://builtintoronto.com/job/director-value-realization-office-security/13046371) — Sun Life Financial, Inc.
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Art Director – eCommerce Photography](https://builtintoronto.com/job/art-director-ecommerce-photography/13035129) — PUMA Group
+### [Director, Strategy & Enablement, SLGI](https://builtintoronto.com/job/director-strategy-enablement-slgi/13046314) — Sun Life Financial, Inc.
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Director of Customer Success](https://builtintoronto.com/job/director-customer-success/13029999) — Rwazi
+### [Director, Strategic Initiatives (Distribution Growth)](https://builtintoronto.com/job/director-strategic-initiatives-distribution-growth/13046329) — Sun Life Financial, Inc.
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Director of Marketing](https://builtintoronto.com/job/director-marketing/13029995) — Rwazi
+### [Director, Operational Control and Operational Risk](https://builtintoronto.com/job/director-operational-control-and-operational-risk/13045161) — Desjardins
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Sales Director](https://builtintoronto.com/job/sales-director/13029949) — Rwazi
+### [Director, Business Management & Governance](https://builtintoronto.com/job/director-business-management-governance/13043995) — LCBO
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Director of Business Development, Government Programs](https://builtintoronto.com/job/director-business-development-government-programs/13029947) — Rwazi
+### [Director, Customer Success](https://builtintoronto.com/job/director-customer-success/13043802) — 7shifts
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Vice President, PI Change, Enablement and Operational Effectiveness](https://builtintoronto.com/job/vice-president-pi-change-enablement-and-operational-effectiveness/13032927) — Aviva plc
+### [Sr Director, Customer Success](https://builtintoronto.com/job/sr-director-customer-success/13043059) — Genesys
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Vice President, Partnerships - Personal Insurance](https://builtintoronto.com/job/vice-president-partnerships-personal-insurance/13032911) — Aviva plc
+### [Directeur(trice) principal, Solutions aux patients, Canada /Senior Director Patient Solutions, Canada](https://builtintoronto.com/job/directeur-trice-principal-solutions-aux-patients-canada-senior-director-patient-solutions-canada/13041210) — Inizio
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [VP of Engineering, Data Labs](https://builtintoronto.com/job/vp-engineering-data-labs/13025269) — Invisible Technologies
+### [Director, Business Effectiveness](https://builtintoronto.com/job/director-business-effectiveness/13040987) — CIBC
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Senior Java Architect - Vice President](https://builtintoronto.com/job/senior-java-architect-vice-president/12047449) — Citigroup
-- 📍 **Location:** Toronto, Ontario, Canada
-
-### [Head of Enterprise Sales](https://builtintoronto.com/job/head-enterprise-sales/13032014) — AfterShip
+### [Director, IT Project Management](https://builtintoronto.com/job/director-it-project-management/13040986) — CIBC
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Head of Supply and Delivery](https://builtintoronto.com/job/head-supply-and-delivery/13029940) — Rwazi
+### [Executive Director, Global Markets Resource Optimization](https://builtintoronto.com/job/executive-director-global-markets-resource-optimization/11972936) — CIBC
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Director, Enterprise Business Architecture](https://builtintoronto.com/job/director-enterprise-business-architecture/13040938) — CIBC
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Director of Development and Fundraising](https://builtintoronto.com/job/director-development-and-fundraising/13038120) — The Pod Group
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Director, Internal Audit](https://builtintoronto.com/job/director-internal-audit/12914477) — Sun Life Financial, Inc.
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-05
+
+### [Medical and Laboratory Director](https://builtintoronto.com/job/medical-and-laboratory-director/13043640) — Vitalant
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Director, FP&A](https://builtintoronto.com/job/director-fp/13041984) — Mobility Global
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Associate Director, R&D Project Management - Resource and Schedule Lead](https://builtintoronto.com/job/associate-director-r-d-project-management-resource-and-schedule-lead/13039376) — CSL
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Associate Director, Patient Engagement](https://builtintoronto.com/job/associate-director-patient-engagement/13039285) — CSL
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Director, Senior Global Regulatory Lead](https://builtintoronto.com/job/director-senior-global-regulatory-lead/13038909) — CSL
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Senior Director of Product - Strategy and Growth](https://builtintoronto.com/job/senior-director-product-strategy-and-growth/11710165) — Fortive
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Senior Software Engineer - Ultra Low Latency Risk Engine Developer - Vice President](https://builtintoronto.com/job/senior-software-engineer-ultra-low-latency-risk-engine-developer-vice-president/13038608) — Citi
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Head of Engineering](https://builtintoronto.com/job/head-engineering/13041647) — Calliere
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Chief Financial Officer](https://builtintoronto.com/job/chief-financial-officer/13038082) — The Pod Group
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Chief Financial Officer (Not-For-Profit)](https://builtintoronto.com/job/chief-financial-officer-not-profit/13038078) — The Pod Group
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Chief of Staff](https://builtintoronto.com/job/chief-staff/13042740) — Augur
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Technical Associate, Office of the Chief Scientist](https://builtintoronto.com/job/technical-associate-office-chief-scientist/13038313) — Emerald AI
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
