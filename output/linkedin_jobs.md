@@ -1,28 +1,23 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-09 10:41 UTC*
+*Last updated: 2026-12-09 11:27 UTC*
 
-**6 new role(s)** since last run · 10 total in last 1h
+**4 new role(s)** since last run · 9 total in last 1h
 
-### [Senior Director, Enterprise Architecture - Corporate Technology Services](https://www.linkedin.com/jobs/view/4491789612/) — Colliers
-- 📍 **Location:** Vancouver, British Columbia, Canada
+### [Director, Enterprise Risk Management](https://www.linkedin.com/jobs/view/4482239836/) — goeasy Ltd.
+- 📍 **Location:** Mississauga, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Senior Director, Enterprise Architecture - Corporate Technology Services](https://www.linkedin.com/jobs/view/4491788669/) — Colliers
+### [Senior Advisor & Executive Director, Strategic Initiatives and Portfolio Coordination](https://www.linkedin.com/jobs/view/4499321924/) — Brock University
+- 📍 **Location:** St. Catharines, Ontario, Canada
+- 💰 **Salary:** $120,000-$170,000
+- 🕒 **Posted:** 2026-12-09
+
+### [Director, Demand Generation](https://www.linkedin.com/jobs/view/4474291746/) — Flywheel
 - 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $130,000 - $150,000
 - 🕒 **Posted:** 2026-12-09
 
-### [AVP & Regional Lead, Western Canada Advisory Group](https://www.linkedin.com/jobs/view/4497933970/) — National Bank of Canada
-- 📍 **Location:** Calgary, Alberta, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Associate Director – Commodity Local Market Risk](https://www.linkedin.com/jobs/view/4500250439/) — RBC
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Vice-President, Revenue Operations](https://www.linkedin.com/jobs/view/4497952393/) — Miratech
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Director, Business Flex](https://www.linkedin.com/jobs/view/4497938810/) — National Bank of Canada
-- 📍 **Location:** Edmonton, Alberta, Canada
+### [Demand Marketing Director](https://www.linkedin.com/jobs/view/4491436862/) — Ericsson
+- 📍 **Location:** Mississauga, Ontario, Canada
+- 💰 **Salary:** $150k–$170k/yr
 - 🕒 **Posted:** 2026-12-09
