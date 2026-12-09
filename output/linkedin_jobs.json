@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-09 03:19 UTC",
+  "scraped_at": "2026-12-09 04:08 UTC",
   "total": 1,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Jobgether",
@@ -28,30 +28,5 @@
       "geo_version": 1
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Jobgether",
-      "title": "Director, FP&A",
-      "location": "Canada",
-      "url": "https://www.linkedin.com/jobs/view/4499081624/",
-      "date_posted": "2026-12-09",
-      "salary": "",
-      "ats": "LinkedIn",
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Director, FP&A based in Canada.\n\nThe Director, FP&A will lead financial planning and analysis activities, supporting strategic decision-making and business performance across the Sales Solutions organization. This role oversees budgeting, forecasting, financial modeling, and performance reporting while ensuring the accuracy and reliability of financial data. Working closely with department leaders and business stakeholders, you will identify key business drivers, evaluate financial performance, and provide actionable recommendations. You will also contribute to the development of sales incentive structures and assess the financial impact of commercial initiatives. This position offers the opportunity to influence business strategy, improve financial processes, and lead a team in a data-driven environment. Remote candidates may be considered, with opportunities to work across different locations in Canada and the United States.\n\nAccountabilities\n\nLead and support the annual operating plan, budgeting, and monthly financial reforecasting processes for the Sales Solutions business unit.\nOversee the development, maintenance, and continuous improvement of budgeting, forecasting, operating plan, and financial modeling tools.\nReview and help design sales commission structures, customer incentives, and salesperson compensation plans.\nManage sales commission plans and ensure the accuracy of commission calculations and related financial processes.\nPartner with department leaders and business units to understand key business drivers, assess operational requirements, and influence financial performance.\nDevelop and monitor key performance indicators (KPIs), identifying trends, analyzing variances, and delivering clear weekly and monthly reports.\nPrepare ad hoc financial analyses and develop models to support strategic initiatives and business decisions.\nEvaluate business processes and identify opportunities to improve efficiency and return on investment (ROI), particularly across marketing programs, pricing strategies, and new initiatives.\nAnalyze large datasets, complex financial information, and business reports to provide timely, accurate recommendations to management.\nMaintain high standards of financial data quality, ensuring the accuracy and consistency of inputs used in financial planning and decision-making.\nLead and support team members while promoting collaboration, accountability, and continuous improvement.\n\nRequirements\n\nBachelor's degree in Accounting, Finance, or a related field.\nAt least 8 years of professional experience in Financial Planning and Analysis (FP&A).\nDemonstrated people management experience, with strong leadership, interpersonal, and team development skills.\nAdvanced proficiency in Microsoft Excel and PowerPoint.\nStrong knowledge of financial reporting, accounting principles, budgeting, and forecasting.\nExtensive experience in financial modeling and analytical problem-solving.\nAbility to work with, manage, and interpret large datasets and complex financial information.\nFamiliarity with Salesforce or other Customer Relationship Management (CRM) platforms is strongly preferred.\nExperience with Oracle Fusion is an advantage.\nStrong critical thinking and problem-solving abilities, with the capacity to translate financial insights into actionable business recommendations.\nExceptional attention to detail while maintaining a strategic, big-picture perspective.\nProactive and curious mindset, with the ability to identify improvement opportunities and take initiative.\nExcellent communication and stakeholder management skills, particularly when working with cross-functional teams and senior leadership.\n\nBenefits\n\nCompetitive annual base salary:\nCAD 126,000–176,000 for Canada-based candidates.\nUSD 173,000–208,000 for eligible US-based candidates.\n\nAdditional incentive compensation opportunities, where applicable.\nComprehensive health and wellness benefits for employees and eligible dependents.\nRetirement savings programs, including company matching contributions where available.\nRemote work opportunities, with the role available in Canada and the United States.\nOpportunities to contribute to strategic business decisions and drive organizational performance.\n\nHow Jobgether Works\n\nWe use an AI-powered matching process\nto ensure your application is reviewed quickly, objectively, and fairly against the role's core requirements. Our system identifies the top-fitting candidates, and this shortlist is then shared directly with the hiring company. The final decision and next steps (interviews, assessments) are managed by their internal team.\n\nWe appreciate your interest and wish you the best!\n\nWhy Apply Through Jobgether?\n\nData Privacy Notice:\nBy submitting your application, you acknowledge that Jobgether will process your personal data to evaluate your candidacy and share relevant information with the hiring employer. This processing is based on legitimate interest and pre-contractual measures under applicable data protection laws (including GDPR). You may exercise your rights (access, rectification, erasure, objection) at any time.\n\nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nInternet Marketplace Platforms",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "Canada (unspecified)",
-      "geo_label": "Canada (unspecified)",
-      "geo_city": "",
-      "geo_province": "",
-      "geo_lat": null,
-      "geo_lon": null,
-      "geo_distance_km": null,
-      "geo_rank": 599999,
-      "geo_source": "inferred",
-      "geo_confidence": "low",
-      "geo_detail": "only country stated",
-      "geo_version": 1
-    }
-  ]
+  "new_jobs": []
 }
