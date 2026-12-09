@@ -163,6 +163,7 @@
       -106.6271029
     ],
     "2025 great place, montreal, qc, canada": null,
+    "2025 great place, ottawa, on, canada": null,
     "2025 great place, toronto, on, canada": null,
     "2025 victoria ave, regina, canada": [
       50.4468387,
@@ -1276,6 +1277,10 @@
     "st john’s, nl, canada": [
       47.5646794,
       -52.7066964
+    ],
+    "st marys, on, canada": [
+      43.2570855,
+      -81.1408629
     ],
     "st thomas, on, canada": [
       42.779022,

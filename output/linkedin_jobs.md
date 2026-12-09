@@ -1,56 +1,39 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-09 20:22 UTC*
+*Last updated: 2026-12-09 20:51 UTC*
 
-**13 new role(s)** since last run · 37 total in last 1h
+**8 new role(s)** since last run · 21 total in last 1h
 
-### [Director of New Business, AI Search (AEO and GEO) (Remote, Gatineau)](https://www.linkedin.com/jobs/view/4500443358/) — Blacksmith Agency
-- 📍 **Location:** Canada
+### [AVP, Technology, Financial Operations](https://www.linkedin.com/jobs/view/4500432384/) — TD
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $160,000 - $200,000
 - 🕒 **Posted:** 2026-12-09
 
-### [Head of Sales, AI Search (AEO and GEO) (Remote, Brampton)](https://www.linkedin.com/jobs/view/4500432717/) — Blacksmith Agency
-- 📍 **Location:** Canada
+### [Vice President, Artificial Intelligence (VP of AI)](https://www.linkedin.com/jobs/view/4500462249/) — MTY Food Group
+- 📍 **Location:** Quebec, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Director of Sales, AI Search (AEO and GEO) (Remote, Windsor)](https://www.linkedin.com/jobs/view/4500437700/) — Blacksmith Agency
-- 📍 **Location:** Canada
+### [Associate Director, Marketing](https://www.linkedin.com/jobs/view/4491725499/) — ALK
+- 📍 **Location:** Mississauga, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Director of Sales, AI Search (AEO and GEO) (Remote, Gatineau)](https://www.linkedin.com/jobs/view/4500448028/) — Blacksmith Agency
-- 📍 **Location:** Canada
+### [Director of Finance And Accounting](https://www.linkedin.com/jobs/view/4499399692/) — Specialized Recruiting Group -London, Ontario
+- 📍 **Location:** St Marys, Ontario, Canada
+- 💰 **Salary:** $130,000.00/yr - CA$150,000.00/yr
 - 🕒 **Posted:** 2026-12-09
 
-### [VP of Sales, AI Search (AEO and GEO) (Remote, Burnaby)](https://www.linkedin.com/jobs/view/4500443274/) — Blacksmith Agency
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Head of Sales, AI Search (AEO and GEO) (Remote, Markham)](https://www.linkedin.com/jobs/view/4500448025/) — Blacksmith Agency
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Director of Sales, AI Search (AEO and GEO) (Remote, Mississauga)](https://www.linkedin.com/jobs/view/4500446073/) — Blacksmith Agency
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Director of Sales, AI Search (AEO and GEO) (Remote, Markham)](https://www.linkedin.com/jobs/view/4500445241/) — Blacksmith Agency
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Directeur.rice principal.e, Plateforme et sécurité – Senior Director, Platform and Security](https://www.linkedin.com/jobs/view/4500438331/) — NorthStar Earth & Space
-- 📍 **Location:** Montréal-Ouest, Quebec, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [VP, Head of DevSecOps](https://www.linkedin.com/jobs/view/4499396005/) — Sitetracker
+### [Director, Liquidity Management Framework](https://www.linkedin.com/jobs/view/4500423833/) — CIBC
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Finance Director](https://www.linkedin.com/jobs/view/4500463123/) — Dexter
-- 📍 **Location:** Ingersoll, Ontario, Canada
+### [Director of Operations](https://www.linkedin.com/jobs/view/4499373870/) — Town of Maple Creek
+- 📍 **Location:** Maple Creek, Saskatchewan, Canada
+- 💰 **Salary:** $67,697.00 - $94,979.00
 - 🕒 **Posted:** 2026-12-09
 
-### [Director of Traffic Services](https://www.linkedin.com/jobs/view/4497877642/) — The Universal Group
-- 📍 **Location:** Rocky View County, Alberta, Canada
+### [Project Director-WPC Project](https://www.linkedin.com/jobs/view/4499601642/) — Yukon Energy Corporation
+- 📍 **Location:** Whitehorse, Yukon Territory, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Director of Revenue](https://www.linkedin.com/jobs/view/4498321394/) — Andaz Ottawa ByWard Market
-- 📍 **Location:** Ottawa, Ontario, Canada
+### [Senior Vice President](https://www.linkedin.com/jobs/view/4497998914/) — WSS Associates
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
