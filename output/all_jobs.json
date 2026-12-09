@@ -1,6 +1,276 @@
 {
-  "updated_at": "2026-12-09 22:54 UTC",
+  "updated_at": "2026-12-09 23:14 UTC",
   "jobs": [
+    {
+      "company": "TVO Ontario Educational Comms. Authority",
+      "title": "Director, Marketing",
+      "location": "Toronto, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010349632736",
+      "date_posted": "2026-12-09",
+      "description": "Agency experience, particularly in integrated strategy, creative development and senior client leadership, is highly valued.",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-09T23:14:41Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "TD Bank",
+      "title": "AVP, Technology, Financial Operations",
+      "location": "Toronto, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010349484634",
+      "date_posted": "2026-12-09",
+      "description": "Bachelor’s degree in Business, Finance, Accounting, Economics, Technology, Engineering, Procurement, or a related field, or equivalent relevant experience.",
+      "salary": "$160k–$200k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-09T23:14:41Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Sobeys",
+      "title": "Vice President, Retail Operations - Farm Boy",
+      "location": "Mississauga, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010349798072",
+      "date_posted": "2026-12-09",
+      "description": "Valid driver's license and availability to travel regularly throughout Ontario, including between stores and Home Office locations.",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-09T23:14:41Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "GTA",
+      "geo_label": "GTA",
+      "geo_city": "Mississauga",
+      "geo_province": "ON",
+      "geo_lat": 43.589,
+      "geo_lon": -79.6441,
+      "geo_distance_km": 23.9,
+      "geo_rank": 100239,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Kemptville District Hospital",
+      "title": "Vice President and Chief Financial Officer",
+      "location": "Kemptville, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010349692586",
+      "date_posted": "2026-12-09",
+      "description": "Post-secondary degree in accounting, finance, business administration, or a related discipline.  A relevant master’s degree in health, business, or public…",
+      "salary": "$193k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-09T23:14:41Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Canada (unspecified)",
+      "geo_label": "Canada (unspecified)",
+      "geo_city": "Kemptville",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 599999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Cozey",
+      "title": "Vice-President, Engineering",
+      "location": "Mont-Royal, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010349744209",
+      "date_posted": "2026-12-09",
+      "description": "Set the engineering foundations and standards for architecture, automated testing, CI/CD, observability, and security, enabling engineers and AI agents to…",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-09T23:14:41Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Canada (unspecified)",
+      "geo_label": "Canada (unspecified)",
+      "geo_city": "Mont-Royal",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 599999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Government of the Northwest Territories",
+      "title": "Vice President Corporate Services & Administration",
+      "location": "Fort Smith, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010349474632",
+      "date_posted": "2026-12-09",
+      "description": "Completion of an MBA, or equivalent graduate degree, and 10 years¿ experience in one or more post-secondary organizations that includes strategic leadership…",
+      "salary": "$148k–$211k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-09T23:14:41Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Canada (unspecified)",
+      "geo_label": "Canada (unspecified)",
+      "geo_city": "Fort Smith",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 599999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Dyson",
+      "title": "Head of Direct, Canada",
+      "location": "Toronto, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010221025684",
+      "date_posted": "2026-12-09",
+      "description": "Partner with Marketing and Category teams to develop go-to-market plans, media strategies, and customer acquisition initiatives that support business objectives…",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-09T23:14:41Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Quince",
+      "title": "Head of Merchandising, Home Canada",
+      "location": "Toronto, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010349850530",
+      "date_posted": "2026-12-09",
+      "description": "Bachelor's degree in Business, Marketing, or related field (or equivalent experience).  You will work alongside talented colleagues, tackle meaningful challenges…",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-09T23:14:41Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Podean",
+      "title": "SVP, Marketplace Media",
+      "location": "Toronto, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010349865408",
+      "date_posted": "2026-12-09",
+      "description": "15+ years of agency experience in digital media, with deep, hands-on command of Amazon Ads and marketplace media, plus broader performance media across search,…",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-09T23:14:41Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Real Chemistry",
+      "title": "Medical Director (Publications)",
+      "location": "Toronto, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010349854595",
+      "date_posted": "2026-12-09",
+      "description": "Degree in life sciences, medicine, pharmacy, public health, or related discipline required; advanced degree such as PhD, PharmD, MD, MPH, MSc, or equivalent…",
+      "salary": "$130k–$150k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-09T23:14:41Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
     {
       "company": "Sonnet Insurance",
       "title": "Team Leader, Digital Contact Centre",
@@ -110,7 +380,7 @@
       "company_url": "https://ca.indeed.com/cmp/Edgecom-Energy-Inc.",
       "date_posted": "2026-12-09",
       "description": "**Who Are We?**\n---------------\n\n\nEdgecom Energy is a clean\\-tech software company that helps large energy users across North America lower their energy costs and emissions by connecting energy assets to energy markets. Our customers include data centres, industrial facilities and chemical processing plants, some of the biggest energy consumers in the world.\n\n  \n\nWe specialize in demand response and distributed energy resource (DER) management, and we build software that helps facility teams make real\\-time decisions about complex energy systems. We're also a Certified B Corporation, so we're held to high standards for social and environmental performance, accountability and transparency.\n\n  \n\nWe recently closed an $8M Series A led by BDC, and we're using it to bring our solutions to new markets. To get there, we need people who care about sustainability and want to use technology to support a transition to a net\\-zero world.\n\n  \n\nYou'll join a team of problem\\-solvers who are changing how businesses manage energy, and you'll be able to see the impact of your work in the savings and emission cuts our customers achieve.\n\n**About This Role**\n-------------------\n\n\nWe're looking for a Director of Go\\-To\\-Market (GTM) to build the marketing function that helps large energy users across Ontario and the US find us, trust us and choose us to cut their costs and emissions.\n\n  \n\nYou'll report to our VP of Sales and work closely with the managers who run our core, enterprise and partnerships sales teams, our Business Development team, and our Product and Energy Markets teams. You'll build and manage a small marketing team, starting with a Product Marketing Specialist and a Demand Generation Specialist we're hiring now, alongside our current growth marketing team.\n\n  \n\nYour job is to own marketing's contribution to revenue. You'll set the marketing plan with the VP of Sales, shape how we position our energy market programs, software and battery storage for each audience, and build the programs that bring qualified pipeline to our sales team. You'll do some of the work yourself at first, and grow the team as the results come in.\n\n  \n\nSince our Series A, we're selling in more markets and to larger customers than ever, including our first push into the US through PJM. Marketing has run lean until now, and we need someone to turn it into a function that sales can plan around.\n\n\nThis posting is for a new role on our team.\n\n**Responsibilities**\n--------------------\n\n### **Setting the plan**\n\n* With the VP of Sales, you'll set marketing's goals, budget and pipeline targets, tied to the sales plan for each market and segment.\n* You'll choose where we invest, from paid and email programs to events and content, and move money toward what works.\n\n### **Shaping how we tell our story**\n\n* You'll shape our positioning and messaging for each audience we sell to, from facility managers at mid\\-size manufacturers to enterprise energy teams at data centres.\n* Working with Product Marketing, you'll make sure our sales team has the decks, case studies and talk tracks it needs.\n* You'll look after our brand and website so they reflect who we are as we enter new markets.\n\n### **Building pipeline with sales**\n\n* You'll run demand generation programs that bring qualified leads to our BDRs and AEs, and agree with sales on what counts as a qualified lead and how it's handed off.\n* You'll report on marketing\\-sourced and marketing\\-influenced pipeline every month, and change course when the numbers say to.\n\n### **Growing the team**\n\n* You'll hire, coach and develop the marketing team, set clear goals for each person, and help each of them grow in their role.\n\n**Success Looks Like**\n----------------------\n\n\nOur sales team can only plan around marketing if marketing delivers pipeline it can count on, so we'll measure your success by the revenue your programs help create and how predictably they create it.\n\n**Overall, we'll measure**\n\n* Marketing\\-sourced and marketing\\-influenced pipeline and closed revenue, against plan\n* Cost to acquire a customer, by channel and segment\n* Growth in awareness in our target markets, especially our newer US markets\n\n**To get there, we'll look at**\n\n* Qualified leads and the rate they turn into meetings and opportunities\n* Return on spend for each channel and program\n* How often our sales team uses the content and tools marketing builds, and what they say about it\n* The team you build: hiring, clear goals, and how each person grows\n\n**What We're Looking For**\n--------------------------\n\n\nWe're looking for someone with:\n\n**Must\\-haves**\n\n* Curiosity about energy markets and excitement about our mission.\n* 7\\-10\\+ years experience owning the entire B2B marketing function for a complex, considered purchase, ideally in SaaS, industrial technology or energy, where you were accountable for pipeline and revenue alongside sales.\n* A record of building a marketing function from an early stage that has helped an organization scale its revenue performance during various stages of funding and market coverage. This work includes setting the plan, hiring the first people and putting the processes in place.\n* Experience managing and developing marketers, and setting goals that tie each person's work to company targets.\n* Hands\\-on experience with demand generation and positioning, so you can do the work yourself while the team grows.\n* Comfort working with data from your CRM and marketing tools (for example, HubSpot) to see what's working and where to invest next.\n* Experience marketing to technical buyers, such as engineers, facility managers or operations managers.\n\n**Nice\\-to\\-haves**\n\n* Experience marketing in the energy, cleantech or industrial sector.\n* Experience launching in a new market or region, such as entering the US from Canada.\n* Experience with account\\-based marketing for enterprise accounts.\n\n**We Offer**\n------------\n\n* **Meaningful work with a purpos**e: reducing costs and emissions and sav",
-      "salary": "",
+      "salary": "$140k–$160k/yr",
       "salary_source": "",
       "salary_currency": "",
       "job_type": "fulltime",
@@ -132,7 +402,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010349729869"
+      ]
     },
     {
       "company": "Sunlife",
@@ -1149,6 +1422,7 @@
       "geo_version": 1,
       "duplicate_urls": [
         "https://builtintoronto.com/job/vp-head-devsecops/13065512",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010349513831",
         "https://www.linkedin.com/jobs/view/4499396005/"
       ]
     },
@@ -1227,7 +1501,7 @@
       "company_url": "https://ca.indeed.com/cmp/Narvar",
       "date_posted": "2026-11-17",
       "description": "**Director, Global People Operations**\n======================================\n\n\n\nHuman Resources\n\n\n\nRemote – Austin, TX or Toronto, ON\n\n\n\nNarvar is growing! We are hiring a Director, Global People Operations to lead HR and People Operations across North America and India. You will own the function, the systems, and the team that keep a fast\\-scaling, multi\\-country workforce running.\n\n\n\nYou'll deploy People Operations strategy, lead the team that runs day\\-to\\-day service delivery, and partner with senior leadership on the org and talent questions that matter at a company level. You'll lead a distributed team of 3 supporting US, Canada, UK, Japan and India based employees.\n\n\n**What you'll own:**\n--------------------\n\n\n### **1\\. Lead the Global People Operations function and team**\n\n\n* Work with the Exec Team to set the strategy and operating standards for People Operations across North America and India, and build a function that scales with the business.\n* Manage, coach, and develop a distributed team of three across multiple time zones and regions. Own hiring, leveling, and succession within People Operations, and raise the bar on how the team delivers in both regions.\n\n### **2\\. Own service delivery across North America and India**\n\n\n* Be accountable for People Ops service delivery across regions (HRIS and people systems, onboarding and offboarding, and the full employee lifecycle), with your team running day\\-to\\-day execution.\n* Set consistent, documented processes that work the same way in all regions, and keep policy, documentation, and records accurate and accessible.\n* Modernize the function by bringing AI and automation to employee data, reporting, and routine operations to reduce manual work and improve accuracy.\n\n### **3\\. Own multi\\-region compliance, risk, and employee relations**\n\n\n* Be accountable for statutory and employment\\-law compliance in India (Shops \\& Establishments Act, POSH Act, Provident Fund, ESI, Gratuity, Professional Tax, and state\\-specific regulations) and across North America (US and Canadian federal, state, and provincial employment law).\n* Partner with legal, payroll, and external consultants in each region, own relationships with statutory bodies and auditors, and oversee POSH Internal Committee responsibilities.\n* Serve as the senior escalation point for employee relations and workplace investigations, ensuring fair, timely, and locally compliant resolution.\n\n### **4\\. Partner with leadership on org and talent strategy**\n\n\n* Act as a strategic people partner to senior and functional leadership, advising on org design, workforce planning, and talent strategy at a company level.\n* Guide leadership effectiveness and organizational health, and support reorgs and scale\\-ups as a change partner.\n* Bring people data and analytics (attrition, engagement, span/layer, representation) to leadership as insight\\-led recommendations, not just administrative support.\n\n### **5\\. Own compensation, performance, and people programs**\n\n\n* Own the design and governance of compensation across regions, including annual reviews, equity refresh cycles, and market benchmarking (including India\\-market benchmarking against local tech and GCC employers).\n* Own the frameworks for performance, leveling, and engagement, and set the cadence the team runs them on.\n* Oversee global mobility initiatives and partner with external legal counsel to manage immigration processes and compliance efficiently.\n* Shape and localize global people programs, including engagement surveys, career frameworks, recognition, and total rewards.\n\n**What success looks like in your first year:**\n-----------------------------------------------\n\n\n* The North America and India people teams operate as one function, with consistent, documented processes across regions.\n* Statutory compliance run clean in both regions, with zero major findings.\n* Senior leaders view you as a trusted partner, not only as a transactional HR contact.\n* Clear, consistent frameworks for leveling, performance, and compensation are in place across regions.\n* Engagement and attrition metrics improve year\\-over\\-year.\n\n**What we're looking for:**\n---------------------------\n\n\n* **12–15\\+ years of progressive HR / People Operations experience** in multi\\-country, high\\-growth tech environments.\n* **People leadership:** 7\\+ years managing and developing HR / People Ops teams, ideally across multiple regions and time zones.\n* **Multi\\-region operations ownership:** demonstrated accountability for People Ops (HRIS, compliance, and lifecycle) globally.\n* **Compliance depth across regions:** strong working knowledge of Indian labor law and statutory requirements (including POSH) and North American (US and Canadian) employment law.\n* **Strategic business partnering:** a track record of advising and influencing senior and executive leaders on org design, workforce planning, and talent strategy.\n* **Compensation and performance:** experience owning comp planning, benchmarking, and performance frameworks.\n* **Employee relations judgment:** excellent judgment on investigations, with a bias for fair, timely resolution.\n* **Systems and automation mindset:** comfort modernizing People Ops with HRIS and AI/automation for employee data and reporting.\n* **Education:** bachelor's degree required; MBA or PG in HR or equivalent preferred.\n\n**Preferred qualifications**\n----------------------------\n\n\n* Prior experience in a high\\-growth SaaS, product, or platform technology company.\n* Experience standing up or scaling People Ops in a multi\\-country or GCC setting.\n* Familiarity with people analytics and HR tools (ADP, Lattice, Pave, or equivalent).\n\n**Why Narvar?**\n---------------\n\n\n\nWe're on a mission to simplify the everyday lives of consumers. Post\\-purchase is a critical phase of the customer journey. That's why we created Narvar — a platform focused on driving customer loyalty through seamless post\\-purchase experiences that allow retailers to retain, en",
-      "salary": "",
+      "salary": "$167k–$243k/yr",
       "salary_source": "",
       "salary_currency": "",
       "job_type": "",
@@ -1249,7 +1523,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010349564009"
+      ]
     },
     {
       "company": "Instacart",
@@ -2067,7 +2344,7 @@
       "company_url": "https://ca.indeed.com/cmp/Dll-Group",
       "date_posted": "2026-12-09",
       "description": "As **Head of Sales Support, Canada** , you will lead a high\\-performing team that enables commercial success through effective customer and deal coordination, sales administration, and execution support. Working closely with Sales, Operations, Risk, Finance, Legal, and Commercial Leaders, you will drive process excellence, strengthen collaboration, and enhance the customer and partner experience. Through strong leadership, governance, and continuous improvement, you will help scale DLL's commercial growth by delivering efficient, high\\-quality support services that enable informed decision\\-making and sustainable business success.\n\n\n**Your Mission**\n\n* Lead the Canadian Sales Support function, ensuring efficient and effective support across the commercial sales lifecycle.\n* Serve as the primary operational relationship lead for assigned partners, fostering strong partner and customer experiences.\n* Develop and implement sales support strategies, processes, and service standards that enhance commercial performance.\n* Ensure timely and accurate execution of transactions, documentation, approvals and funding deficiencies\n* Partner with Sales, Operations, Risk, Finance, Legal, and Commercial Execution team to enable seamless deal execution and issue resolution.\n* Champion the adoption of digital tools and capabilities to enhance operational efficiency and customer experience.\n* Translate commercial priorities into effective resource planning, support models, and operational execution plans.\n* Provide operational insights and recommendations to support business performance, growth, and strategic decision\\-making.\n* Foster a culture of collaboration, operational excellence, continuous improvement, and risk\\-aware decision making.\n\n**Skills and Capabilities Required**\n\n* Significant leadership experience in sales support, commercial operations, sales enablement, deal management, business operations, or related functions.\n* Proven experience designing and leading scalable operating models, service standards, governance frameworks, and resource plans that support commercial growth and operational excellence.\n* Strong commercial acumen with expertise in pipeline management, deal execution, sales administration, CRM disciplines, operational controls, and performance management.\n* Demonstrated ability to lead through influence and drive alignment across Sales, Operations, Risk, Finance, Legal, and other business functions to achieve commercial and operational outcomes.\n* Experience managing operational relationships with external partners and customers, ensuring exceptional service delivery, issue resolution, and customer experience.\n* Strong analytical and problem\\-solving capabilities, with a track record of using data, reporting, and operational insights to improve performance, identify bottlenecks, and support strategic decision\\-making.\n* Proven success leading operational transformation initiatives, including process redesign, automation, digital adoption, and continuous improvement at scale.\n* Strong understanding of governance, risk management, controls, and compliance requirements within commercial operations environments.\n* Exceptional project management, organizational, and execution skills, with the ability to manage multiple priorities in a fast\\-paced environment.\n* Experience leading, coaching, and developing high\\-performing teams while fostering a culture of collaboration, accountability, customer\\-centricity, and operational excellence.\n\n**All members enjoy**\n\n* Work\\-Life Balance: Flexible working, including hybrid, designed to support you at every stage of life.\n* Global and Inclusive Culture: A global and inclusive culture where your unique background and perspectives are valued.\n* Two volunteering days: Two working days to contribute to charities and your community.\n* Comprehensive Benefits: Health, wellness, and financial programs and industry leading holiday package.\n* Professional Growth: Access to training, mentorship, tuition reimbursement, and career development programs tailored to your goals.\n* \n\n**Choose Wellbeing**\n\nAt DLL, we recognize that investing in member wellbeing is essential for creating an inclusive and supportive work environment. This not only promotes personal and professional growth but also boosts productivity, engagement, and overall success. We focus on the following:\n\n\n* Supporting Members During Moments That Matter: We provide dedicated support resources to help you navigate significant events in your work, your lifestyle, and your personal moments.\n* Implementing Global Wellbeing Programs: We carefully select and implement programs that enhance our member’s experience.\n* Embedding Wellbeing in Everything We Do: We integrate wellbeing into all our practices and policies to ensure it is a fundamental part of our culture.\n\n**Good to know**\n\nDesired Primary Work Location: Burlington, ON  \n\n\n\nApplicable pay range\n\n\n$141,553\\.00 – $173,009\\.00  \n\n\n\nAdditional factors that may be used to determine your actual pay include your specific skills, years of relevant experience you possess, and other work\\-related qualifications. Many candidates may start in the bottom half of the applicable pay range, especially those with less experience or qualification.  \n\n\n\nThis position is subject to the terms of DLL’s compensation plans and policies. Further, the position includes all other benefits provided to DLL employees, including healthcare benefits, vacation, sick leave, parental leave, possible discretionary bonuses, and all other benefits that are subject to eligibility.  \n\n\n\n* Deadline for application: Wednesday, December 23, 2026\n* The selection process may involve an assessment.\n* DLL's referral program applies\n* \\#LI\\-AK1\n* Applications via email will not be reviewed. Please apply online via our career website.\n* For more information, please contact April Kim, Talent Acquisition Partner, via April.kim@dllgroup.com\n\nDLL appreciates the time you spend applying ",
-      "salary": "",
+      "salary": "$142k–$173k/yr",
       "salary_source": "",
       "salary_currency": "",
       "job_type": "fulltime",
@@ -2089,7 +2366,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010349436687"
+      ]
     },
     {
       "company": "OpenText",
@@ -2133,7 +2413,7 @@
       "company_url": "https://ca.indeed.com/cmp/Bmo-Financial-Group",
       "date_posted": "2026-12-09",
       "description": "Application Deadline:\n\n\n12/29/2026\nAddress:\n\n\n100 King Street West\nJob Family Group:\n\n\nStrategy \\& Change\nLeads the second line Compliance function for Technology, Operations and Corporate Areas (TOCA) and designated enterprise Compliance programs. Accountable for the design, oversight and effectiveness of Compliance programs within the mandate, ensuring alignment with the Enterprise Compliance Program, BMO’s risk appetite and applicable regulatory requirements. Serves as a trusted advisor to senior leaders, providing independent oversight and effective challenge on regulatory compliance risk, while driving consistent, effective and sustainable compliance risk management practices across TOCA and enterprise programs.\n\n\n* Leads the development, implementation and ongoing enhancement of Compliance programs across TOCA and designated enterprise Compliance programs.\n* Provides independent oversight and effective challenge of regulatory compliance risk, ensuring alignment with the Enterprise Compliance Program, BMO’s risk appetite and applicable regulatory requirements.\n* Advises and influences senior leadership on regulatory compliance risk implications associated with strategic initiatives, business decisions and emerging risks.\n* Leads the governance and oversight of key TOCA and designated enterprise Compliance programs, which currently include related\\-party transactions, related and affected parties, Managing Conflicts of Interest, Regulation W and Sensitive Positions.\n* Responsible for reviewing outside business activities for TOCA, adhering to LRC processes. Provides second\\-line oversight for specialized and emerging areas, including accessibility, sustainability and SEMS, adapting programs and governance as regulatory and enterprise requirements evolve.\n* Oversees risk assessments, monitoring and related Compliance oversight activities to assess the design and effectiveness of controls and identify areas requiring enhancement.\n* Ensures timely identification, escalation and resolution of significant Compliance issues, including oversight of remediation and appropriate distribution and escalation of audit findings.\n* Oversees reporting to senior management and governance committees on Compliance risk exposure, emerging risks, significant issues and program effectiveness, including TOCA Operating Group Leader reporting.\n* Drives alignment and consistency across TOCA and enterprise Compliance programs, identifying opportunities to simplify, standardize and strengthen governance, controls and oversight.\n* Leads strategic initiatives to enhance the effectiveness of Compliance programs, including the establishment and maturation of new or evolving enterprise programs within the mandate, and at the direction of the Chief Compliance Officer\n* Builds strong relationships across Compliance, Legal, Risk, Audit, Technology, Operations and other key stakeholders to support effective management of regulatory compliance risk.\n* Leads the evolution of the TOCA Compliance program, including regulatory developments, us of AI, and provides expert advice on the regulatory developments for TOCA, with a deep understanding of areas of overlap of Compliance and other second line oversight partners.\n* Represents TOCA and designated enterprise Compliance programs at senior management committees, governance forums, audits, examinations and other enterprise forums, as required.\n* Within the mandate of this role, promotes and supports the Bank’s risk culture including ensuring employees understand their accountabilities for risk\\-taking activities, promoting an environment of open communication and effective challenge, and establishing the “tone from the top” through leading by example.\n* Fosters an inclusive environment for all employees by eliminating barriers to inclusion.\n* Role models driving simplicity and productivity enhancements for optimization across groups driving continuous improvement on key measures.\n* Activates our winning culture, aligned with Purpose. Ignites engagement by aligning our culture to our strategy and fueling exceptional execution.\n* Develops leaders, plans for succession, and fosters a high\\-performance culture.\n* Drives top talent acquisition and retention, developing organizational capabilities to drive competitive advantage.\n* Leads and mentors a team with diverse risk and business experience, skills, and orientation.\nLeads, promotes, and reinforces the Bank’s Ambition; personally, role models One Bank leadership; drives sustainable improvements in customer loyalty and business growth; adheres and supports enterprise customer experience and brand standards.  \n* \n\n**Qualifications:**\n\n* Undergraduate degree required; advanced degree (e.g., JD/LLB, MBA) considered an asset.\n* Extensive experience (typically 12\\+ years) in Compliance, Risk or related functions within financial services, including senior leadership accountability.\n* Deep knowledge of Canadian banking regulations across retail and commercial banking.\n* Proven ability to engage effectively with regulators and senior executives.\n* Demonstrated leadership capability in building and leading high\\-performing teams at scale.\n* Strong strategic thinking, judgment and decision\\-making skills.\n* Exceptional communication, influence and relationship management capabilities.\nDemonstrated ability to lead change and drive transformation initiatives across complex organizations.  \n* \n\n*Please note the base salary range for this position is CAD $160,000\\.00 to CAD $225,000\\.00\\.*  \n\n\n\n**Salary** **:**\n\n**Pay Type:**\n\nSalaried\nThe above represents BMO Financial Group’s pay range and type.\n\n\nSalaries will vary based on factors such as location, skills, experience, education, and qualifications for the role, and may include a commission structure. Salaries for part\\-time roles will be pro\\-rated based on number of hours regularly worked. For commission roles, the salary listed above represents BMO Financial Group’s expected target fo",
-      "salary": "",
+      "salary": "$160k–$225k/yr",
       "salary_source": "",
       "salary_currency": "",
       "job_type": "fulltime",
@@ -2155,7 +2435,10 @@
       "geo_source": "posting-address",
       "geo_confidence": "high",
       "geo_detail": "100 King Street West",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010349436196"
+      ]
     },
     {
       "company": "BMO",
@@ -2545,6 +2828,7 @@
       "geo_detail": "",
       "geo_version": 1,
       "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010349445426",
         "https://www.linkedin.com/jobs/view/4498304456/"
       ]
     },
@@ -6329,7 +6613,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010349854503"
+      ]
     },
     {
       "company": "1Password",
@@ -21013,7 +21300,7 @@
       "req_id": "",
       "date_posted": "2026-12-04",
       "date_seen": "2026-12-04T21:34:18Z",
-      "description": "",
+      "description": "We believe the marketplace for consumer products is inundated with too many options, and customers find product quality difficult to determine and yet…",
       "is_remote": null,
       "department": "",
       "ats": "Builtin",
@@ -21033,7 +21320,11 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "salary": "$130k–$180k/yr",
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010349850439"
+      ]
     },
     {
       "company": "Supabase",
@@ -92785,6 +93076,7 @@
       "geo_version": 1,
       "salary": "$175,000 - $200,000",
       "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010349836037",
         "https://www.linkedin.com/jobs/view/4491969516/"
       ]
     },
@@ -95944,7 +96236,7 @@
       "req_id": "",
       "date_posted": "2026-11-20",
       "date_seen": "2026-11-20T07:11:39Z",
-      "description": "",
+      "description": "Cut through large amounts of activity and pipeline data to find what is actually driving results, then act on it.  You're fluent in sales data.",
       "is_remote": null,
       "department": "",
       "ats": "Builtin",
@@ -95964,7 +96256,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010349850711"
+      ]
     },
     {
       "company": "Transamerica",
@@ -102292,7 +102587,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010349829233"
+      ]
     },
     {
       "company": "CGI",
@@ -104344,9 +104642,9 @@
       "url": "https://builtintoronto.com/job/associate-director-activation/12085558",
       "direct_url": "https://builtintoronto.com/job/associate-director-activation/12085558",
       "req_id": "",
-      "date_posted": "",
+      "date_posted": "2026-12-09",
       "date_seen": "2026-11-19T00:37:26Z",
-      "description": "",
+      "description": "Our teams develop, execute, and optimize campaigns across paid search, paid social, programmatic display and video, connected TV, audio, digital out-of-home,…",
       "is_remote": null,
       "department": "",
       "ats": "Builtin",
@@ -104366,7 +104664,11 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "salary": "$105k–$118k/yr",
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010349553476"
+      ]
     },
     {
       "company": "American Tall",
@@ -115870,6 +116172,7 @@
       "geo_version": 1,
       "salary": "$243,000—$365,000",
       "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010349821338",
         "https://www.linkedin.com/jobs/view/4438727818/"
       ]
     },
@@ -124839,6 +125142,7 @@
       "geo_version": 1,
       "salary": "$180,000 - $230,000",
       "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010349846699",
         "https://www.linkedin.com/jobs/view/4444387139/"
       ]
     },
@@ -145071,7 +145375,10 @@
       "geo_source": "inferred",
       "geo_confidence": "low",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010349848476"
+      ]
     },
     {
       "company": "Geotab",
@@ -145105,6 +145412,7 @@
       "geo_version": 1,
       "duplicate_urls": [
         "https://builtintoronto.com/job/head-security-centre/12378049",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010349848484",
         "https://www.linkedin.com/jobs/view/4485393487/"
       ]
     },
@@ -145175,6 +145483,7 @@
       "geo_detail": "",
       "geo_version": 1,
       "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010349848482",
         "https://www.linkedin.com/jobs/view/4473549856/",
         "https://www.linkedin.com/jobs/view/4473551829/",
         "https://www.linkedin.com/jobs/view/4473561478/"
@@ -153325,7 +153634,7 @@
       "req_id": "",
       "date_posted": "2026-11-07",
       "date_seen": "2026-11-17T02:24:43Z",
-      "description": "",
+      "description": "Read a technical design, understand the constraint, and decide with engineering where to compromise, where to hold, and where a broader change is worth the cost…",
       "is_remote": null,
       "department": "",
       "ats": "Builtin",
@@ -153345,7 +153654,11 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "salary": "$210k–$250k/yr",
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010349820683"
+      ]
     },
     {
       "company": "CoinMarketCap",
@@ -169408,31 +169721,6 @@
       "geo_lon": -122.849,
       "geo_distance_km": 3336.8,
       "geo_rank": 433368,
-      "geo_source": "posting-city",
-      "geo_confidence": "medium",
-      "geo_detail": "",
-      "geo_version": 1
-    },
-    {
-      "company": "Loblaw Companies Limited",
-      "title": "Director Finance, FP&A, Loblaw Digital & eCommerce",
-      "location": "Toronto, Ontario, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4489141973/",
-      "date_posted": "2026-11-09",
-      "salary": "$120,000.00 - $154,000.00",
-      "ats": "LinkedIn",
-      "description": "At Loblaw Digital, we know that our customers expect the best from us. Whether that means building the best, most innovative online shopping experience, or designing an app that will impact the lives of people across the country, we’re up for the challenge. From our office in Downtown Toronto, we’ve created leading eCommerce experiences in the online grocery shopping, beauty, pharmacy, and apparel spaces, and we’re only just getting started.\n\nWhy is this role important?\n\nDirector, FP&A, Loblaw Digital & eCommerce\n\nAbout Us\n\nAt Loblaw Digital, we know that our customers expect the best from us. Whether that means building the best, most innovative online shopping experiences, or designing an app that will impact the lives of people across the country, we’re up for the challenge. Loblaw Digital is the team responsible for building and operating the online businesses of Canada’s largest and most successful retailer. Based in downtown Toronto, we are an entrepreneurial, fast-paced, and collaborative team working towards transforming the way Canadians shop by creating leading eCommerce experiences in the online grocery shopping, beauty, pharmacy, loyalty, and apparel spaces, and we’re only just getting started! To achieve these goals, we are looking for talented and passionate individuals who want to collaborate and solve challenging problems and make significant and lasting impact on Canadians.\n\nImpact You Will Make\n\nThis position poses a unique chance to shape the future of Loblaw in one of our fastest-growing sectors. As the finance business partner and FP&A leader for Loblaw Digital and eCommerce businesses, you'll be at the helm of our digital journey. You'll also oversee the P&L from Sales to EBIT, placing you in an influential position within our financial structure. This role puts you at the center of monthly business rhythm management and performance reporting alongside Leadership at both Loblaw Digital and Head Office (1PCC). This is your chance to make a significant impact on our future expansion while honing your abilities.\n\nWhat You'll Do\n\nOversee eCommerce operational competencies, including full P&Ls (revenue, contribution margin, EBIT), unit economics modelling, scenario planning and key digital performance metrics\nAct as a trusted financial partner to cross functional leadership teams, leveraging data driven insights to help influence strategic decision marking and drive performance\nManage the consolidation of financial forecasting and results throughout the Loblaw Omnichannel group (Loblaw Digital, Advance, PC Optimum, PC Express, SDM, Joe Fresh)\nContribute to establishing and tracking KPIs while identifying potential risks and opportunities\nGuarantee precise reporting, forecasting and analysis with an emphasis on risk management. This includes scenario planning and investigating diverse issues in detail\nManage our headcount financial forecasts across the omnichannel group\nSpearhead long-term strategic financial forecasting processes\nProvide invaluable insights through detailed analysis and potential business strategies\nThe ideal candidate is proactive with a knack for spotting process enhancements. They should be comfortable taking ownership as well as initiating changes by collaborating effectively with vital stakeholders within the organization\nManage and lead a high performing finance team while supporting rapid, high-volume transactional growth\n\nCore Competencies\n\nA keen learner with a proven track record of succeeding in dynamic, fast-paced work settings.\nA proactive team player capable of expertly handling multiple projects within strict timeframes.\nAble to adapt and contribute effectively in a rapidly growing field with the capacity to construct financial models amidst high ambiguity.\nProven ability to liaise across departments and cultivate robust working relationships.\nHas influence and isn't afraid to challenge existing systems for process simplification.\nPossesses strong sense of responsibility and eye for detail, demonstrating ownership over tasks\nExcellent communicator, adept at both written and verbal expression.\n\nRole Requirements\n\nUniversity degree in Business, Analytics or Finance, ideal candidate will also possess an accounting designation (CPA) or MBA\n7+ years of relevant business experience within a Finance and/or Retail environment\nSuperior communication and analytical skills with the ability to drive useful business insights, ability to think outside the box\nStrong business acumen, with an ability to focus on continuous improvement.\nAdvanced Microsoft Office skills with experience in financial modeling\nIdeal candidate will have exposure to SAP and analytics tools\n\nHow You’ll Succeed\n\nAt Loblaw Digital, we seek great people to continually strengthen our culture. We believe great people model our values, are authentic, build trust and make connections.\n\nWe’re able to keep innovating because our colleagues are passionate about their work and excited about the future of eCommerce.\n\nIf you have big ideas, undeniable enthusiasm, and thrive in a collaborative, creative, and diverse group, we’ll get along just fine.\n\nLooking for a challenge? Good. Love an innovative work environment? Even better.\n\nApply today.\n\nEmployment Type\n\nFull time\n\nType Of Role\n\nRegular\n\nLoblaw Digital recognizes Canada's diversity as a source of national pride and strength. We have made it a priority to reflect our nation’s evolving diversity in the products we sell, the people we hire, and the culture we create in our organization. Accommodation is available upon request for applicants with disabilities in the recruitment and assessment process and when hired.\n\nIn addition, we believe that compliance with laws is about doing the right thing. Upholding the law is part of our Code of Conduct – it reinforces what our customers and stakeholders expect of us.\n\nHiring Range / Échelle Salariale à L’embauche\n\n$120,000.00 - $154,000.00 / 120.000,00$ - 154.000,00$ (per year / par an)\n\nA candidate’s experience and knowledge as well as the geographical region in which the position is located may be factored into the pay a candidate receives for this position. This posting is for an existing vacancy. The Company uses artificial intelligence for the purpose of screening, assessing and/or selecting applicants for this position. / L’expérience et les connaissances d’un candidat ainsi que la région géographique dans laquelle le poste est situé peuvent être prises en compte dans la rémunération qu’un candidat reçoit pour ce poste. Cette offre d’emploi concerne un poste vacant existant. L’entreprise utilise l’intelligence artificielle dans le but de filtrer, d’évaluer et/ou de sélectionner les candidats à ce poste.\n\n#EN\n\n#SS #FINAN #ON\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nRetail",
-      "first_seen": "2026-11-09T22:55:17Z",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "Toronto",
-      "geo_label": "Toronto",
-      "geo_city": "Toronto",
-      "geo_province": "ON",
-      "geo_lat": 43.6532,
-      "geo_lon": -79.3832,
-      "geo_distance_km": 6.1,
-      "geo_rank": 61,
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
