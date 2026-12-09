@@ -1,30 +1,13 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-09 14:04 UTC*
+*Last updated: 2026-12-09 14:49 UTC*
 
-**6 new role(s)** since last run · 10 total in last 1h
+**2 new role(s)** since last run · 9 total in last 1h
 
-### [Director, Global Supply Strategic Portfolio](https://www.linkedin.com/jobs/view/4490836259/) — Arc'teryx Equipment
-- 📍 **Location:** North Vancouver, British Columbia, Canada
-- 💰 **Salary:** USD$173,000 - USD$211,000
+### [VP of Robotics Research (Remote)](https://www.linkedin.com/jobs/view/4500287736/) — Crewlia
+- 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Regional Director](https://www.linkedin.com/jobs/view/4497982011/) — Flux Talent Partners
-- 📍 **Location:** Vaudreuil-Dorion, Quebec, Canada
-- 💰 **Salary:** $115 to $120k
-- 🕒 **Posted:** 2026-12-09
-
-### [Director of Business Development](https://www.linkedin.com/jobs/view/4491444388/) — MNP Executive Search & Professional Recruitment
-- 📍 **Location:** Fort McMurray, Alberta, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Director of AI Delivery](https://www.linkedin.com/jobs/view/4483765519/) — nesto
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Director, CanopyStyle](https://www.linkedin.com/jobs/view/4499065310/) — Canopy
-- 📍 **Location:** Vancouver, British Columbia, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Director, Air Domain](https://www.linkedin.com/jobs/view/4491496005/) — AtkinsRéalis
-- 📍 **Location:** Ottawa, Ontario, Canada
+### [Director, Sales](https://www.linkedin.com/jobs/view/4490828207/) — Camunda
+- 📍 **Location:** Canada
+- 💰 **Salary:** $353,400.00 to $569,800.00
 - 🕒 **Posted:** 2026-12-09
