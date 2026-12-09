@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 06:16 UTC",
+  "updated_at": "2026-12-09 06:54 UTC",
   "jobs": [
     {
       "company": "AXA Partners",
@@ -525,7 +525,10 @@
       "geo_source": "inferred",
       "geo_confidence": "low",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.linkedin.com/jobs/view/4500240126/"
+      ]
     },
     {
       "company": "Jobgether",
@@ -1735,16 +1738,16 @@
       "salary_currency": "CAD",
       "ats": "Glassdoor",
       "first_seen": "2026-12-08T21:15:04Z",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "Toronto",
-      "geo_label": "Toronto",
+      "work_mode": "Remote",
+      "work_mode_evidence": "title/location",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (ON)",
       "geo_city": "Toronto",
       "geo_province": "ON",
       "geo_lat": 43.6532,
       "geo_lon": -79.3832,
       "geo_distance_km": 6.1,
-      "geo_rank": 61,
+      "geo_rank": 300061,
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
@@ -5869,16 +5872,16 @@
       "salary_currency": "CAD",
       "ats": "Glassdoor",
       "first_seen": "2026-12-07T23:26:59Z",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "Other Canada",
-      "geo_label": "Other Canada (QC)",
+      "work_mode": "Remote",
+      "work_mode_evidence": "title/location",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (QC)",
       "geo_city": "",
       "geo_province": "QC",
       "geo_lat": null,
       "geo_lon": null,
       "geo_distance_km": null,
-      "geo_rank": 499999,
+      "geo_rank": 399999,
       "geo_source": "inferred",
       "geo_confidence": "low",
       "geo_detail": "only province QC stated",
@@ -151142,7 +151145,8 @@
         "https://www.linkedin.com/jobs/view/4497787475/",
         "https://www.linkedin.com/jobs/view/4497791888/",
         "https://www.linkedin.com/jobs/view/4498015569/",
-        "https://www.linkedin.com/jobs/view/4498080045/"
+        "https://www.linkedin.com/jobs/view/4498080045/",
+        "https://www.linkedin.com/jobs/view/4499302675/"
       ]
     },
     {
