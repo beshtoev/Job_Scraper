@@ -1,91 +1,60 @@
 # Company Portals — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-10 11:01 UTC*
+*Last updated: 2026-12-10 14:41 UTC*
 
-**21 new role(s)** since last run · 1435 total in current portal openings
+**14 new role(s)** since last run · 1398 total in current portal openings
 
-### [Director, Product Design - E-commerce](https://jobs.lever.co/jobgether/7fb371ad-0eeb-4517-84ed-4ac3e987e13a) — Jobgether
+### [Director, IBP, Demand Planning and Customer Service Excellence](https://mdlz.wd3.myworkdayjobs.com/en-US/External/job/Toronto-Canada/Director--IBP--Demand-Planning-and-Customer-Service-Excellence_R-183081) — Mondelez International
+- 📍 **Location:** Toronto, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Director, Guaranteed Wealth Solutions Transformation](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/CAN-Ontario-Waterloo-500-King-Street-North/Director--Guaranteed-Wealth-Solutions-Transformation_JR26110146-1) — Manulife
+- 📍 **Location:** CAN, Ontario, Waterloo, 500 King Street North; CAN, Ontario, Toronto, 250 Bloor Street East; CAN, Quebec, Montreal, 900 Boulevard de Maisonneuve Ouest; CAN, Nova Scotia, Halifax, 2727 Joseph Howe Drive
+- 🕒 **Posted:** 2026-12-10
+
+### [Senior Director, Software Engineering](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Senior-Director--Software-Engineering_R-0000194220-2) — RBC
+- 📍 **Location:** TORONTO, Ontario, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Managing Director, Investor Development](https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Toronto---100-Adelaide-St-W/Managing-Director--Investor-Development_R-6791) — TMX
+- 📍 **Location:** Toronto - 100 Adelaide St W
+- 🕒 **Posted:** 2026-12-10
+
+### [Managing Director (North America)](https://jobs.workable.com/view/8ysDpe8mg1NtVGsCVvuU86/remote-managing-director-(north-america)-in-canada-at-valsoft-corporation) — Valsoft Corporation
 - 📍 **Location:** Canada
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-10
-
-### [AVP - Focused Sales](https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Remote---Mumbai/AVP---Focused-Sales_19041650) — Transunion
-- 📍 **Location:** Remote - Mumbai
 - **Work mode:** Remote in-state eligible
 - 🕒 **Posted:** 2026-12-10
 
-### [Director of ABM Marketing](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Director-of-ABM-Marketing_JREQ206199) — Thomson Reuters
-- 📍 **Location:** United States of America, Eagan, Minnesota; United States of America, Frisco, Texas; Canada, Toronto, Ontario; United States of America, Ann Arbor, Michigan
-- 🕒 **Posted:** 2026-12-07
-
-### [Director of Business Operations](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Director-of-Business-Operations_JREQ204122) — Thomson Reuters
-- 📍 **Location:** United States of America, Eagan, Minnesota; United States of America, Frisco, Texas; Canada, Toronto, Ontario; United States of America, Ann Arbor, Michigan
-- 🕒 **Posted:** 2026-11-30
-
-### [Senior Director, Product Management – Transactional Use Cases](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-States-of-America-New-York-New-York/Senior-Director--Product-Management---Transactional-Use-Cases_JREQ203716-1) — Thomson Reuters
-- 📍 **Location:** United States of America, New York, New York; United States of America, Frisco, Texas; Canada, Toronto, Ontario; United States of America, Ann Arbor, Michigan; United States of America, Eagan, Minnesota
-- 🕒 **Posted:** 2026-11-30
-
-### [Senior Director, Product Management – In-House Use Cases](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-States-of-America-New-York-New-York/Senior-Director--Product-Management---In-House-Use-Cases_JREQ203715-2) — Thomson Reuters
-- 📍 **Location:** United States of America, New York, New York; United States of America, Frisco, Texas; Canada, Toronto, Ontario; United States of America, Ann Arbor, Michigan; United States of America, Eagan, Minnesota
-- 🕒 **Posted:** 2026-11-30
-
-### [VP of Legal Engineering](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Canada-Toronto-Ontario/VP-of-Legal-Engineering_JREQ205506) — Thomson Reuters
-- 📍 **Location:** Canada, Toronto, Ontario
-- 🕒 **Posted:** 2026-11-30
-
-### [Director, Software Engineering - CoCounsel Legal](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Director--Software-Engineering---CoCounsel-Legal_JREQ205738) — Thomson Reuters
-- 📍 **Location:** United States of America, Eagan, Minnesota; United States of America, Frisco, Texas; United States of America, New York, New York; Canada, Toronto, Ontario
-- 🕒 **Posted:** 2026-11-26
-
-### [Director, Model Inference Engineering](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Director--Model-Inference-Engineering_JREQ205597-6) — Thomson Reuters
-- 📍 **Location:** United States of America, Eagan, Minnesota; United States of America, Frisco, Texas; United States of America, New York, New York; Canada, Toronto, Ontario; United States of America, Ann Arbor, Michigan
-- 🕒 **Posted:** 2026-11-18
-
-### [Director, Engineering, AI](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Director--Engineering--AI_JREQ204639-1) — Thomson Reuters
-- 📍 **Location:** United States of America, Eagan, Minnesota; United States of America, Frisco, Texas; Canada, Toronto, Ontario
-- 🕒 **Posted:** 2026-11-10
-
-### [Director of Product — SafeSend (Gather & Deliver)](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-States-of-America-Frisco-Texas/Director-of-Product---SafeSend--Gather---Deliver-_JREQ204484) — Thomson Reuters
-- 📍 **Location:** United States of America, Frisco, Texas; United States of America, New York, New York; United States of America, Washington, District of Columbia; Canada, Toronto, Ontario; United States of America, Ann Arbor, Michigan; United States of America, Eagan, Minnesota
-- 🕒 **Posted:** 2026-11-10
-
-### [VP, Sales Operations](https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Mississauga-Ontario/VP--Sales-Operations_R2623668) — Medline
-- 📍 **Location:** Mississauga, Ontario
-- 🕒 **Posted:** 2026-11-26
-
-### [Director, Fraud](https://job-boards.greenhouse.io/questrade/jobs/4532134009) — Questrade
+### [Director Customer Operations](https://builtintoronto.com/job/director-customer-operations/11204472) — Ericsson
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [IT Director, Enterprise Applications - Finance](https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Montral-QC/IT-Director--Enterprise-Applications---Finance_JR68757-1) — Saputo
-- 📍 **Location:** Montréal, QC; Georgetown, ON
-- 🕒 **Posted:** 2026-11-27
-
-### [Senior Director, Revenue Management](https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Saint-Laurent-QC/Senior-Director--Revenue-Management_JR67627) — Saputo
-- 📍 **Location:** Saint-Laurent, QC; Vaughan Distribution Centre; Milwaukee, WI; Georgetown, ON
-- 🕒 **Posted:** 2026-10-13
-
-### [Director, Governance & Securities](https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Montral-QC/Director--Governance---Securities_JR68752) — Saputo
-- 📍 **Location:** Montréal, QC
-- 🕒 **Posted:** 2026-12-02
-
-### [Program Director](https://myhrabc.wd5.myworkdayjobs.com/en-US/Global/job/Remote-ON/Program-Director_R2617201) — Cencora
-- 📍 **Location:** Remote, ON; Remote, Quebec
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-02
-
-### [Director, Corporate Development](https://builtintoronto.com/job/director-corporate-development/13092457) — Sun Life Financial, Inc.
+### [Director, Property Tax](https://builtintoronto.com/job/director-property-tax/13111481) — DMA
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [Director, Customer Intelligence Intake](https://builtintoronto.com/job/director-customer-intelligence/12320166) — Hudson's Bay Company
+### [Director, Partnerships and Rewards, Residential Lending](https://builtintoronto.com/job/director-partnerships-and-rewards-residential-lending/13103742) — Manulife
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [Director, Application Development](https://builtintoronto.com/job/director-application-development/13091013) — CIBC
+### [Low Latency Java Developer, Vice President](https://builtintoronto.com/job/low-latency-java-developer-vice-president/12045717) — Citigroup
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [VP, Enterprise Development & Real Estate Services - Canadian Tire Corporation](https://builtintoronto.com/job/vp-enterprise-development-real-estate-services-canadian-tire-corporation/13091423) — Hudson's Bay Company
+### [Program Advisory, Consulting & Execution, Senior Vice President- MISSISSAUGA](https://builtintoronto.com/job/program-advisory-consulting-execution-senior-vice-president-mississauga/12045028) — Citigroup
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Java/Spring Boot Developer - Vice President](https://builtintoronto.com/job/java-spring-boot-developer-vice-president/12086614) — Citigroup
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Vice President, Investor Relations](https://builtintoronto.com/job/vice-president-investor-relations/13101707) — Higgsfield AI
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Senior UI Developer - Vice President](https://builtintoronto.com/job/senior-ui-developer-vice-president/12006380) — Citi
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Head of Creative Operations, Internal Product & Systems](https://builtintoronto.com/job/head-internal-product-systems-creative-operations/12078892) — inBeat Agency
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-10
