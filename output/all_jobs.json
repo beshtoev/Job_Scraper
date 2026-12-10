@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 10:12 UTC",
+  "updated_at": "2026-12-10 10:53 UTC",
   "jobs": [
     {
       "company": "Associated Engineering",
@@ -52968,7 +52968,8 @@
       "geo_detail": "",
       "geo_version": 1,
       "duplicate_urls": [
-        "https://www.glassdoor.ca/job-listing/j?jl=1010339448897"
+        "https://www.glassdoor.ca/job-listing/j?jl=1010339448897",
+        "https://www.linkedin.com/jobs/view/4496358128/"
       ]
     },
     {
@@ -74981,7 +74982,7 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "ZipRecruiter",
-      "work_mode": "On-site",
+      "work_mode": "Hybrid",
       "work_mode_evidence": "description",
       "geo_category": "Canada (unspecified)",
       "geo_label": "Canada (unspecified)",
