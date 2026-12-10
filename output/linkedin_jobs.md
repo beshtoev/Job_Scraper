@@ -1,23 +1,25 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-10 21:12 UTC*
+*Last updated: 2026-12-10 21:44 UTC*
 
-**4 new role(s)** since last run · 4 total in last 1h
+**5 new role(s)** since last run · 5 total in last 1h
 
-### [Media Director](https://www.linkedin.com/jobs/view/4499756391/) — DAC
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $130,000 to $150,000
-- 🕒 **Posted:** 2026-12-10
-
-### [Global VP of Revenue](https://www.linkedin.com/jobs/view/4498770760/) — PosiTrace
-- 📍 **Location:** Burnaby, British Columbia, Canada
-- 🕒 **Posted:** 2026-12-10
-
-### [Director, People & Culture](https://www.linkedin.com/jobs/view/4499744721/) — illumin
+### [Director of Business Development](https://www.linkedin.com/jobs/view/4499764150/) — Auxita
 - 📍 **Location:** Greater Toronto Area, Canada
-- 💰 **Salary:** $150,000 - $170,000
 - 🕒 **Posted:** 2026-12-10
 
-### [Director, Product Quality and Integrity](https://www.linkedin.com/jobs/view/4499742912/) — Canopy Growth Corporation
-- 📍 **Location:** Smiths Falls, Ontario, Canada
-- 💰 **Salary:** $128,000 to $150,000
+### [Director, Customer Success](https://www.linkedin.com/jobs/view/4490009599/) — Zipline
+- 📍 **Location:** Canada
+- 💰 **Salary:** $184,714.00/yr - CA$225,762.00/yr
+- 🕒 **Posted:** 2026-12-10
+
+### [Chief Technology Officer](https://www.linkedin.com/jobs/view/4499647036/) — MOSIAC Health Inc.
+- 📍 **Location:** Calgary, Alberta, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Managing Director, Real Estate Debt](https://www.linkedin.com/jobs/view/4499758429/) — Thorek/Scott and Partners
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Vice President, Investment Banking - Infrastructure M&A Advisory](https://www.linkedin.com/jobs/view/4501019958/) — Agentis Capital
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-10
