@@ -1,13 +1,16 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-10 09:03 UTC*
+*Last updated: 2026-12-10 09:23 UTC*
 
-**2 new role(s)** since last run · 2 total in last 1h
+**3 new role(s)** since last run · 3 total in last 1h
 
-### [Vice President Human Resources](https://www.linkedin.com/jobs/view/4500669556/) — Haystack
-- 📍 **Location:** Ontario, Canada
+### [Director, Customer Intelligence Intake](https://www.linkedin.com/jobs/view/4492238900/) — Canadian Tire Corporation
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [Director, Product Design - E-commerce](https://www.linkedin.com/jobs/view/4498393587/) — Jobgether
-- 📍 **Location:** Canada
-- 💰 **Salary:** $328,300–$394,000
+### [Director / Senior Director - Energy Practice](https://www.linkedin.com/jobs/view/4484425255/) — Alvarez & Marsal
+- 📍 **Location:** Calgary, Alberta, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [SVP, Product Management – Data Products & Strategy](https://www.linkedin.com/jobs/view/4466112457/) — PointClickCare
+- 📍 **Location:** Mississauga, Ontario, Canada
 - 🕒 **Posted:** 2026-12-10
