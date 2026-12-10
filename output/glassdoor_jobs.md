@@ -1,89 +1,64 @@
 # 🟩 Glassdoor — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-10 01:29 UTC*
+*Last updated: 2026-12-10 02:32 UTC*
 
-**19 new role(s)** since last run · 62 total in last 24h
+**13 new role(s)** since last run · 50 total in last 24h
 
-### [Vice-President, Wellington-Altus Private Counsel](https://www.glassdoor.ca/job-listing/j?jl=1010348776161) — Wellington-Altus Private Counsel Inc.
-- 📍 **Location:** Winnipeg, Canada
-- 💰 **Salary:** $140k–$170k/yr
-- 🕒 **Posted:** 2026-12-10
-
-### [Vice President, Service Delivery](https://www.glassdoor.ca/job-listing/j?jl=1010347825193) — Finlink Group
+### [Vice President, Professional Liability](https://www.glassdoor.ca/job-listing/j?jl=1010347640049) — HUB International
 - 📍 **Location:** Toronto, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Head of Talent](https://www.glassdoor.ca/job-listing/j?jl=1010349836037) — Fluxon
-- 📍 **Location:** Toronto, Canada
-- 💰 **Salary:** $175k–$200k/yr
+### [Vice President, Retail Operations - Farm Boy](https://www.glassdoor.ca/job-listing/j?jl=1010349798072) — Sobeys
+- 📍 **Location:** Mississauga, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [Head of Global People Operations](https://www.glassdoor.ca/job-listing/j?jl=1010349846699) — Banyan Software
+### [Regional Vice President, Solution Engineering](https://www.glassdoor.ca/job-listing/j?jl=1010349566815) — Tanium
 - 📍 **Location:** Toronto, Canada
-- 💰 **Salary:** $180k–$240k/yr
+- 💰 **Salary:** $238k–$364k/yr
 - 🕒 **Posted:** 2026-12-10
 
-### [Head of Brands](https://www.glassdoor.ca/job-listing/j?jl=1010349919344) — Knix
+### [AVP/VP, Client Services (RadScience)](https://www.glassdoor.ca/job-listing/j?jl=1010349854593) — Real Chemistry
+- 📍 **Location:** Toronto, Canada
+- 💰 **Salary:** $175k–$205k/yr
+- 🕒 **Posted:** 2026-12-10
+
+### [Senior Vice President, Fund Accounting – Private Assets](https://www.glassdoor.ca/job-listing/j?jl=1010349445426) — Citco
 - 📍 **Location:** Toronto, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [VP, Head of DevSecOps](https://www.glassdoor.ca/job-listing/j?jl=1010349513831) — Sitetracker
+### [Director, Investments](https://www.glassdoor.ca/job-listing/j?jl=1010348232323) — Allied
 - 📍 **Location:** Toronto, Canada
-- 🕒 **Posted:** 2026-12-10
-
-### [Director, AI Governance & Ethics](https://www.glassdoor.ca/job-listing/j?jl=1010348488624) — Municipal Property Assessment Corporation
-- 📍 **Location:** Pickering, Canada
-- 💰 **Salary:** $142k–$177k/yr
+- 💰 **Salary:** $150k–$190k/yr
 - 🕒 **Posted:** 2026-12-09
 
-### [Head of Digital, Leakproof Apparel](https://www.glassdoor.ca/job-listing/j?jl=1010349919345) — Knix
-- 📍 **Location:** Toronto, Canada
-- 🕒 **Posted:** 2026-12-10
-
-### [Director, Client Coverage, Canada](https://www.glassdoor.ca/job-listing/j?jl=1010348462221) — CEM Benchmarking Inc.
-- 📍 **Location:** Toronto, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Director, People & Culture](https://www.glassdoor.ca/job-listing/j?jl=1010349931801) — WilsonHCG
-- 📍 **Location:** Toronto, Canada
-- 🕒 **Posted:** 2026-12-10
-
-### [SVP Commercial, Canada](https://www.glassdoor.ca/job-listing/j?jl=1010347214959) — NowVertical
-- 📍 **Location:** Toronto, Canada
+### [Vice President, Research and Accreditation Programs](https://www.glassdoor.ca/job-listing/j?jl=1010347375234) — healthcarecan
+- 📍 **Location:** Ottawa, Canada
 - 🕒 **Posted:** 2026-12-08
 
-### [VP, Sales & Growth, Canada](https://www.glassdoor.ca/job-listing/j?jl=1010347201584) — NowVertical
-- 📍 **Location:** Toronto, Canada
-- 🕒 **Posted:** 2026-12-08
-
-### [Director, Information Technology and Business Systems](https://www.glassdoor.ca/job-listing/j?jl=1010349817194) — JGL
-- 📍 **Location:** Moose Jaw, Canada
-- 🕒 **Posted:** 2026-12-10
-
-### [Managing Director, Chief Compliance Officer, TOCA](https://www.glassdoor.ca/job-listing/j?jl=1010349436196) — BMO Financial Group
-- 📍 **Location:** Toronto, Canada
-- 💰 **Salary:** $160k–$225k/yr
-- 🕒 **Posted:** 2026-12-10
-
-### [Director, Corporate Information Technology](https://www.glassdoor.ca/job-listing/j?jl=1010349757144) — The Niagara Parks Commission
-- 📍 **Location:** Niagara Falls, Canada
-- 💰 **Salary:** $159k–$190k/yr
-- 🕒 **Posted:** 2026-12-10
-
-### [Chief Marketing Officer](https://www.glassdoor.ca/job-listing/j?jl=1010348664662) — BigGeo
-- 📍 **Location:** Calgary, Canada
-- 💰 **Salary:** $125k–$175k/yr
+### [Vice President, Service Delivery](https://www.glassdoor.ca/job-listing/j?jl=1010347825192) — Finlink Group
+- 📍 **Location:** Mississauga, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Director, Enterprise Optimization & Governance](https://www.glassdoor.ca/job-listing/j?jl=1010349790171) — WalterFedy
-- 📍 **Location:** Kitchener, Canada
-- 💰 **Salary:** $135k–$165k/yr
-- 🕒 **Posted:** 2026-12-10
-
-### [Senior Director, Brand Marketing](https://www.glassdoor.ca/job-listing/j?jl=1010349847392) — CoLab Software
+### [Director, Enterprise Data Governance](https://www.glassdoor.ca/job-listing/j?jl=1010349037450) — J.D. Power
 - 📍 **Location:** Remote, Canada
+- 💰 **Salary:** $130k–$190k/yr
 - **Work mode:** Remote in-state eligible
 - 🕒 **Posted:** 2026-12-10
 
-### [Director, Delivery Practices](https://www.glassdoor.ca/job-listing/j?jl=1010347208821) — Paradigm Consulting
-- 📍 **Location:** Regina, Canada
-- 🕒 **Posted:** 2026-12-08
+### [Senior Director, Infrastructure Operations](https://www.glassdoor.ca/job-listing/j?jl=1010348480856) — J.D. Power
+- 📍 **Location:** Remote, Canada
+- 💰 **Salary:** $200k–$250k/yr
+- **Work mode:** Remote in-state eligible
+- 🕒 **Posted:** 2026-12-09
+
+### [Vice President Corporate Services & Administration](https://www.glassdoor.ca/job-listing/j?jl=1010349474632) — Government of the Northwest Territories
+- 📍 **Location:** Fort Smith, Canada
+- 💰 **Salary:** $148k–$211k/yr
+- 🕒 **Posted:** 2026-12-10
+
+### [Vice President, OEM Business Unit](https://www.glassdoor.ca/job-listing/j?jl=1010348580198) — Autonomous Solutions
+- 📍 **Location:** Calgary, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Senior Director, Business Flex](https://www.glassdoor.ca/job-listing/j?jl=1010348887892) — National Bank of Canada
+- 📍 **Location:** Edmonton, Canada
+- 🕒 **Posted:** 2026-12-10
