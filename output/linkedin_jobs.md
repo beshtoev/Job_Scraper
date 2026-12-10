@@ -1,13 +1,20 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-10 10:53 UTC*
+*Last updated: 2026-12-10 11:49 UTC*
 
-**2 new role(s)** since last run · 11 total in last 1h
+**4 new role(s)** since last run · 11 total in last 1h
 
-### [Vice President, Research and Development](https://www.linkedin.com/jobs/view/4496358128/) — Nutrition International
-- 📍 **Location:** Ottawa, Ontario, Canada
+### [Director of FP&A](https://www.linkedin.com/jobs/view/4500801280/) — Avenir Talent Partners
+- 📍 **Location:** Scarborough, Ontario, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [Senior Director, SEM](https://www.linkedin.com/jobs/view/4492262714/) — Monks
+### [Director, Subcontracts - Global Process Owner](https://www.linkedin.com/jobs/view/4476323669/) — Worley
+- 📍 **Location:** Edmonton, Alberta, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Senior Director, AI Business Enablement](https://www.linkedin.com/jobs/view/4454046075/) — RBC
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $214,000—$240,000
+- 🕒 **Posted:** 2026-12-10
+
+### [Vice President, Strategy, Personal Banking](https://www.linkedin.com/jobs/view/4492061715/) — EQ Bank
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-10
