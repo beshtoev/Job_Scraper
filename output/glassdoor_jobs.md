@@ -1,132 +1,158 @@
 # 🟩 Glassdoor — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-09 23:14 UTC*
+*Last updated: 2026-12-10 00:18 UTC*
 
-**28 new role(s)** since last run · 59 total in last 24h
+**32 new role(s)** since last run · 69 total in last 24h
 
-### [Director, Marketing](https://www.glassdoor.ca/job-listing/j?jl=1010349632736) — TVO Ontario Educational Comms. Authority
+### [Associate Vice President, Wealth Data Strategy & Management, Product Group Owner](https://www.glassdoor.ca/job-listing/j?jl=1010349880196) — TD Bank
+- 📍 **Location:** Toronto, Canada
+- 💰 **Salary:** $155k–$215k/yr
+- 🕒 **Posted:** 2026-12-09
+
+### [GHR Self-Service Platform, Vice-President](https://www.glassdoor.ca/job-listing/j?jl=1010348727191) — State Street
 - 📍 **Location:** Toronto, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [AVP, Technology, Financial Operations](https://www.glassdoor.ca/job-listing/j?jl=1010349484634) — TD Bank
+### [VP, Mozilla Studio](https://www.glassdoor.ca/job-listing/j?jl=1010349567156) — Mozilla
 - 📍 **Location:** Toronto, Canada
-- 💰 **Salary:** $160k–$200k/yr
+- 💰 **Salary:** $196k–$431k/yr
 - 🕒 **Posted:** 2026-12-09
 
-### [Vice President, Retail Operations - Farm Boy](https://www.glassdoor.ca/job-listing/j?jl=1010349798072) — Sobeys
-- 📍 **Location:** Mississauga, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Vice President, Fund Accounting – Private Assets](https://www.glassdoor.ca/job-listing/j?jl=1010349445426) — Citco
+### [Vice President, Professional Liability](https://www.glassdoor.ca/job-listing/j?jl=1010347640049) — HUB International
 - 📍 **Location:** Toronto, Canada
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-08
 
-### [Vice President and Chief Financial Officer](https://www.glassdoor.ca/job-listing/j?jl=1010349692586) — Kemptville District Hospital
-- 📍 **Location:** Kemptville, Canada
-- 💰 **Salary:** $193k/yr
-- 🕒 **Posted:** 2026-12-09
-
-### [Vice-President, Engineering](https://www.glassdoor.ca/job-listing/j?jl=1010349744209) — Cozey
-- 📍 **Location:** Mont-Royal, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Vice President Corporate Services & Administration](https://www.glassdoor.ca/job-listing/j?jl=1010349474632) — Government of the Northwest Territories
-- 📍 **Location:** Fort Smith, Canada
-- 💰 **Salary:** $148k–$211k/yr
-- 🕒 **Posted:** 2026-12-09
-
-### [Head of Talent](https://www.glassdoor.ca/job-listing/j?jl=1010349836037) — Fluxon
-- 📍 **Location:** Toronto, Canada
+### [Vice President, Financial Planning & Analysis - Fastfrate](https://www.glassdoor.ca/job-listing/j?jl=1010349792512) — Fastfrate Group
+- 📍 **Location:** Cambridge, Canada
 - 💰 **Salary:** $175k–$200k/yr
 - 🕒 **Posted:** 2026-12-09
 
-### [Head of Direct, Canada](https://www.glassdoor.ca/job-listing/j?jl=1010221025684) — Dyson
+### [Regional Vice President, Solution Engineering](https://www.glassdoor.ca/job-listing/j?jl=1010349566815) — Tanium
+- 📍 **Location:** Toronto, Canada
+- 💰 **Salary:** $238k–$364k/yr
+- 🕒 **Posted:** 2026-12-09
+
+### [Director, Enterprise Data Governance](https://www.glassdoor.ca/job-listing/j?jl=1010349037450) — J.D. Power
+- 📍 **Location:** Remote, Canada
+- 💰 **Salary:** $130k–$190k/yr
+- **Work mode:** Remote in-state eligible
+- 🕒 **Posted:** 2026-12-09
+
+### [Director, Redevelopment Finance & Capital Planning](https://www.glassdoor.ca/job-listing/j?jl=1010348773294) — Grand River Hospital
+- 📍 **Location:** Kitchener, Canada
+- 💰 **Salary:** $173k–$216k/yr
+- 🕒 **Posted:** 2026-12-09
+
+### [Vice-président des finances / Vice President of Finance](https://www.glassdoor.ca/job-listing/j?jl=1010349517442) — Quantum Management Services
+- 📍 **Location:** Montreal, Canada
+- 💰 **Salary:** $190k–$250k/yr
+- 🕒 **Posted:** 2026-12-09
+
+### [Vice President of Finance and Operations](https://www.glassdoor.ca/job-listing/j?jl=1010347372775) — Northern Alberta Xtreme Sports Academy
+- 📍 **Location:** Edmonton, Canada
+- 💰 **Salary:** $80k/yr
+- 🕒 **Posted:** 2026-12-07
+
+### [Vice President, Finance](https://www.glassdoor.ca/job-listing/j?jl=1010347890966) — Big Country Equipment Repair
+- 📍 **Location:** Kamloops, Canada
+- 💰 **Salary:** $175k–$215k/yr
+- 🕒 **Posted:** 2026-12-08
+
+### [Administrative Assistant, Vice President Finance and Administration](https://www.glassdoor.ca/job-listing/j?jl=1010348675352) — Confederation College
+- 📍 **Location:** Thunder Bay, Canada
+- 💰 **Salary:** $64k–$80k/yr
+- 🕒 **Posted:** 2026-12-09
+
+### [Vice President Mortgage Specialist](https://www.glassdoor.ca/job-listing/j?jl=1010349436162) — BMO Financial Group
+- 📍 **Location:** Halifax, Canada
+- 💰 **Salary:** $80k–$160k/yr
+- 🕒 **Posted:** 2026-12-09
+
+### [VP régional associé](https://www.glassdoor.ca/job-listing/j?jl=1010349293869) — CI Financial
+- 📍 **Location:** Dorval, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Director, Business Management & Governance](https://www.glassdoor.ca/job-listing/j?jl=1010347445299) — LCBO
+- 📍 **Location:** Toronto, Canada
+- 💰 **Salary:** $107k–$205k/yr
+- 🕒 **Posted:** 2026-12-07
+
+### [Controller-Director of Finance (Succession Opportunity)](https://www.glassdoor.ca/job-listing/j?jl=1010347643141) — Marine Drive Golf Club
+- 📍 **Location:** Vancouver, Canada
+- 💰 **Salary:** $80k–$100k/yr
+- 🕒 **Posted:** 2026-12-08
+
+### [Childcare Support Centre Director](https://www.glassdoor.ca/job-listing/j?jl=1010349435044) — Kepler Academy Inc.
+- 📍 **Location:** Edmonton, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Child Care Area Director, Edmonton](https://www.glassdoor.ca/job-listing/j?jl=1010349435034) — Kepler Academy Inc.
+- 📍 **Location:** Edmonton, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Director of Finance](https://www.glassdoor.ca/job-listing/j?jl=1010348442732) — Burly Boyz Moving & Storage
+- 📍 **Location:** Calgary, Canada
+- 💰 **Salary:** $150k/yr
+- 🕒 **Posted:** 2026-12-08
+
+### [Head of Technology - Questbank](https://www.glassdoor.ca/job-listing/j?jl=1010349866272) — Questrade
 - 📍 **Location:** Toronto, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Head of Sales Support - Canada](https://www.glassdoor.ca/job-listing/j?jl=1010349436687) — DLL Group
-- 📍 **Location:** Burlington, Canada
-- 💰 **Salary:** $142k–$173k/yr
-- 🕒 **Posted:** 2026-12-09
+### [Director of Finance](https://www.glassdoor.ca/job-listing/j?jl=1010347461594) — North America Construction (1993) Ltd. - NAC Constructors Ltd.
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-08
 
-### [Head of Design, Product Design](https://www.glassdoor.ca/job-listing/j?jl=1010349820683) — BitGo
-- 📍 **Location:** Toronto, Canada
-- 💰 **Salary:** $210k–$250k/yr
-- 🕒 **Posted:** 2026-12-09
-
-### [VP, Head of DevSecOps](https://www.glassdoor.ca/job-listing/j?jl=1010349513831) — Sitetracker
-- 📍 **Location:** Toronto, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Director of Go-To-Market (GTM)](https://www.glassdoor.ca/job-listing/j?jl=1010349729869) — Edgecom Energy Inc.
-- 📍 **Location:** Toronto, Canada
+### [Chief of Staff to the CEO](https://www.glassdoor.ca/job-listing/j?jl=1010346685044) — VitalBio
+- 📍 **Location:** Oakville, Canada
 - 💰 **Salary:** $140k–$160k/yr
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-07
 
-### [Head of Vocational](https://www.glassdoor.ca/job-listing/j?jl=1010349848482) — Geotab
+### [Head of Revenue Operations](https://www.glassdoor.ca/job-listing/j?jl=1010347259703) — ZeroKey
+- 📍 **Location:** Calgary, Canada
+- 💰 **Salary:** $110k–$150k/yr
+- 🕒 **Posted:** 2026-12-07
+
+### [Head of Risk and Compliance](https://www.glassdoor.ca/job-listing/j?jl=1010349867079) — Neilson Financial Services
 - 📍 **Location:** Toronto, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Head of Global People Operations](https://www.glassdoor.ca/job-listing/j?jl=1010349846699) — Banyan Software
-- 📍 **Location:** Toronto, Canada
-- 💰 **Salary:** $180k–$240k/yr
+### [Senior Director, Global Strategic Planning](https://www.glassdoor.ca/job-listing/j?jl=1010347505639) — WSP
+- 📍 **Location:** Montreal, Canada
+- 💰 **Salary:** $208k/yr
+- 🕒 **Posted:** 2026-12-08
+
+### [Senior Director, Finance](https://www.glassdoor.ca/job-listing/j?jl=1010348520229) — VegPro International
+- 📍 **Location:** Brossard, Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [202612-3120 - Director, Information Technology (IT)](https://www.glassdoor.ca/job-listing/j?jl=1010348220021) — Workplace Safety & Prevention Services
+- 📍 **Location:** Remote, Canada
+- 💰 **Salary:** $133k–$200k/yr
+- **Work mode:** Remote in-state eligible
+- 🕒 **Posted:** 2026-12-08
+
+### [Director of Finance - 1.0 FTE Probationary](https://www.glassdoor.ca/job-listing/j?jl=1010349877793) — Red Deer Catholic Regional Division No. 39
+- 📍 **Location:** Red Deer, Canada
+- 💰 **Salary:** $118k/yr
 - 🕒 **Posted:** 2026-12-09
 
-### [Head of Merchandising - CPG, Canada](https://www.glassdoor.ca/job-listing/j?jl=1010349850439) — Quince
-- 📍 **Location:** Toronto, Canada
-- 💰 **Salary:** $130k–$180k/yr
+### [Senior Director, Human Resource Operations, Safety and Well-being](https://www.glassdoor.ca/job-listing/j?jl=1010347600961) — Western University
+- 📍 **Location:** London, Canada
+- 💰 **Salary:** $200k/yr
+- 🕒 **Posted:** 2026-12-08
+
+### [Director, Solutions Architecture](https://www.glassdoor.ca/job-listing/j?jl=1010349832999) — Coursera
+- 📍 **Location:** Remote, Canada
+- 💰 **Salary:** $175k–$218k/yr
+- **Work mode:** Remote in-state eligible
 - 🕒 **Posted:** 2026-12-09
 
-### [Head of Rental & Leasing](https://www.glassdoor.ca/job-listing/j?jl=1010349848476) — Geotab
-- 📍 **Location:** Toronto, Canada
+### [Associate Director, Data Platform Engineering](https://www.glassdoor.ca/job-listing/j?jl=1010349787056) — Clario
+- 📍 **Location:** Remote, Canada
+- **Work mode:** Remote in-state eligible
 - 🕒 **Posted:** 2026-12-09
 
-### [Head of Security Centre](https://www.glassdoor.ca/job-listing/j?jl=1010349848484) — Geotab
-- 📍 **Location:** Toronto, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Head of Merchandising, Home Canada](https://www.glassdoor.ca/job-listing/j?jl=1010349850530) — Quince
-- 📍 **Location:** Toronto, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Managing Director, Chief Compliance Officer, TOCA](https://www.glassdoor.ca/job-listing/j?jl=1010349436196) — BMO Financial Group
-- 📍 **Location:** Toronto, Canada
-- 💰 **Salary:** $160k–$225k/yr
-- 🕒 **Posted:** 2026-12-09
-
-### [VP of Sales](https://www.glassdoor.ca/job-listing/j?jl=1010349850711) — Levitate
-- 📍 **Location:** Toronto, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [SVP, Marketplace Media](https://www.glassdoor.ca/job-listing/j?jl=1010349865408) — Podean
-- 📍 **Location:** Toronto, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Director, SEM](https://www.glassdoor.ca/job-listing/j?jl=1010349829233) — Monks
-- 📍 **Location:** Toronto, Canada
-- 💰 **Salary:** $214k–$240k/yr
-- 🕒 **Posted:** 2026-12-09
-
-### [Director, Global People Operations](https://www.glassdoor.ca/job-listing/j?jl=1010349564009) — Narvar
-- 📍 **Location:** Toronto, Canada
+### [Director, Global People Operations](https://www.glassdoor.ca/job-listing/j?jl=1010349564048) — Narvar
+- 📍 **Location:** Waterloo, Canada
 - 💰 **Salary:** $167k–$243k/yr
-- 🕒 **Posted:** 2026-12-09
-
-### [Medical Director (Publications)](https://www.glassdoor.ca/job-listing/j?jl=1010349854595) — Real Chemistry
-- 📍 **Location:** Toronto, Canada
-- 💰 **Salary:** $130k–$150k/yr
-- 🕒 **Posted:** 2026-12-09
-
-### [Director, Customer Success - Canada](https://www.glassdoor.ca/job-listing/j?jl=1010349821338) — Motive
-- 📍 **Location:** Toronto, Canada
-- 💰 **Salary:** $243k–$365k/yr
-- 🕒 **Posted:** 2026-12-09
-
-### [Director, Invesetment](https://www.glassdoor.ca/job-listing/j?jl=1010349854503) — WPP Media
-- 📍 **Location:** Toronto, Canada
-- 💰 **Salary:** $65k–$115k/yr
-- 🕒 **Posted:** 2026-12-09
-
-### [Associate Director, Activation](https://www.glassdoor.ca/job-listing/j?jl=1010349553476) — Kepler Group
-- 📍 **Location:** Toronto, Canada
-- 💰 **Salary:** $105k–$118k/yr
 - 🕒 **Posted:** 2026-12-09
