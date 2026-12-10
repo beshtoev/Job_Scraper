@@ -1,104 +1,148 @@
 # 🟩 Glassdoor — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-10 21:54 UTC*
+*Last updated: 2026-12-10 23:19 UTC*
 
-**22 new role(s)** since last run · 229 total in last 24h
+**32 new role(s)** since last run · 225 total in last 24h
 
-### [Vice President, AI Accelerator](https://www.glassdoor.ca/job-listing/j?jl=1010350891656) — IG Wealth Management
-- 📍 **Location:** Toronto, Canada
-- 🕒 **Posted:** 2026-12-10
-
-### [Regional Vice President, Field Sales - Canada](https://www.glassdoor.ca/job-listing/j?jl=1010350945090) — Saviynt
-- 📍 **Location:** Toronto, Canada
-- 🕒 **Posted:** 2026-12-10
-
-### [Director, Supply Chain](https://www.glassdoor.ca/job-listing/j?jl=1010350947016) — Semex
-- 📍 **Location:** Guelph, Canada
-- 💰 **Salary:** $120k/yr
-- 🕒 **Posted:** 2026-12-10
-
-### [Director, Supply Chain](https://www.glassdoor.ca/job-listing/j?jl=1010350947012) — Semex
-- 📍 **Location:** Guelph, Canada
-- 💰 **Salary:** $120k/yr
-- 🕒 **Posted:** 2026-12-10
-
-### [Director, Commercial Beef Operations](https://www.glassdoor.ca/job-listing/j?jl=1010350947013) — Semex
-- 📍 **Location:** Guelph, Canada
-- 💰 **Salary:** $120k/yr
-- 🕒 **Posted:** 2026-12-10
-
-### [Director, Commercial Beef Operations](https://www.glassdoor.ca/job-listing/j?jl=1010350947011) — Semex
-- 📍 **Location:** Guelph, Canada
-- 💰 **Salary:** $120k/yr
-- 🕒 **Posted:** 2026-12-10
-
-### [Head of Transformation](https://www.glassdoor.ca/job-listing/j?jl=1010350943509) — Manulife
-- 📍 **Location:** Toronto, Canada
-- 🕒 **Posted:** 2026-12-10
-
-### [Group Director, SEM](https://www.glassdoor.ca/job-listing/j?jl=1010349829161) — Monks
-- 📍 **Location:** Toronto, Canada
-- 💰 **Salary:** $221k–$270k/yr
-- 🕒 **Posted:** 2026-12-10
-
-### [Director, Systems](https://www.glassdoor.ca/job-listing/j?jl=1010350952968) — telMAX
-- 📍 **Location:** Markham, Canada
-- 💰 **Salary:** $110k–$125k/yr
-- 🕒 **Posted:** 2026-12-10
-
-### [Chef de la gestion de projets numériques / Head of Digital Project Management](https://www.glassdoor.ca/job-listing/j?jl=1010350940026) — Airbus Canada Limited Partnership
-- 📍 **Location:** Mirabel, Canada
-- 🕒 **Posted:** 2026-12-10
-
-### [Director, Partner Success](https://www.glassdoor.ca/job-listing/j?jl=1010350901573) — Coveo
-- 📍 **Location:** Montreal, Canada
-- 🕒 **Posted:** 2026-12-10
-
-### [Director, Organizational Services](https://www.glassdoor.ca/job-listing/j?jl=1010350949649) — The Food Bank of Waterloo Region
-- 📍 **Location:** Kitchener, Canada
-- 💰 **Salary:** $105k–$127k/yr
-- 🕒 **Posted:** 2026-12-10
-
-### [DIRECTOR OF PROGRAMMES](https://www.glassdoor.ca/job-listing/j?jl=1010350939581) — Massey College
-- 📍 **Location:** Toronto, Canada
-- 💰 **Salary:** $110k–$125k/yr
-- 🕒 **Posted:** 2026-12-10
-
-### [Director, AI Continuous Monitoring, Reporting and Assurance](https://www.glassdoor.ca/job-listing/j?jl=1010348544735) — Manulife
-- 📍 **Location:** Toronto, Canada
-- 💰 **Salary:** $113k–$210k/yr
-- 🕒 **Posted:** 2026-12-08
-
-### [Associate Director of Growth Marketing](https://www.glassdoor.ca/job-listing/j?jl=1010350901728) — Felix
-- 📍 **Location:** Toronto, Canada
-- 💰 **Salary:** $150k–$170k/yr
-- 🕒 **Posted:** 2026-12-10
-
-### [Director of Finance and Administration](https://www.glassdoor.ca/job-listing/j?jl=1010347407250) — Venor
+### [VP - Investments](https://www.glassdoor.ca/job-listing/j?jl=1010350956892) — Beneva
 - 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [TI / IT - Vice-président(e) / Vice President](https://www.glassdoor.ca/job-listing/j?jl=1010350966371) — JAM Industries Ltd
+- 📍 **Location:** Baie-d'Urfé, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Director General, Design and Fabrication Services](https://www.glassdoor.ca/job-listing/j?jl=1010350980562) — National Research Council Canada
+- 📍 **Location:** Ottawa, Canada
+- 💰 **Salary:** $153k–$184k/yr
+- 🕒 **Posted:** 2026-12-10
+
+### [Managing Director, Global Head, Capital Markets AML, AMLRO](https://www.glassdoor.ca/job-listing/j?jl=1010350994089) — BMO Financial Group
+- 📍 **Location:** Toronto, Canada
+- 💰 **Salary:** $120k–$225k/yr
+- 🕒 **Posted:** 2026-12-10
+
+### [Head of Revenue Operations](https://www.glassdoor.ca/job-listing/j?jl=1010350050888) — Agile Bookkeeping
+- 📍 **Location:** Vernon, Canada
+- 💰 **Salary:** $85k–$120k/yr
+- 🕒 **Posted:** 2026-12-10
+
+### [Infrastructure Operations Leader, AWS Infrastructure, Data Center InfraOps](https://www.glassdoor.ca/job-listing/j?jl=1010350964526) — Amazon Data Services Canada, Inc.
+- 📍 **Location:** Airdrie, Canada
+- 💰 **Salary:** $130k–$188k/yr
+- 🕒 **Posted:** 2026-12-10
+
+### [Director of Franchise Marketing](https://www.glassdoor.ca/job-listing/j?jl=1010350784418) — Modern PURAIR
+- 📍 **Location:** Kelowna, Canada
+- 💰 **Salary:** $105k–$115k/yr
+- 🕒 **Posted:** 2026-12-10
+
+### [Head of Vocational](https://www.glassdoor.ca/job-listing/j?jl=1010349848479) — Geotab
+- 📍 **Location:** Waterloo, Canada
+- 🕒 **Posted:** 2026-12-09
+
+### [Director of Development & External Relations](https://www.glassdoor.ca/job-listing/j?jl=1010348007281) — Sea To Sky Community Services Society
+- 📍 **Location:** Squamish, Canada
+- 💰 **Salary:** $94k–$120k/yr
 - 🕒 **Posted:** 2026-12-08
 
-### [Director, Origination](https://www.glassdoor.ca/job-listing/j?jl=1010348775640) — Lorval Capital Management
+### [Chief Administrative Officer - $120k-$160k/yr in Lillooet, BC!](https://www.glassdoor.ca/job-listing/j?jl=1010348108638) — St’át’imc Government Services
+- 📍 **Location:** British Columbia, Canada
+- 💰 **Salary:** $120k–$160k/yr
+- 🕒 **Posted:** 2026-12-08
+
+### [Director, Strategic Initiatives](https://www.glassdoor.ca/job-listing/j?jl=1010350980222) — Lorval Capital Management
+- 📍 **Location:** Langley, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Director, Strategy & Enablement, SLGI](https://www.glassdoor.ca/job-listing/j?jl=1010348544389) — Sun Life
+- 📍 **Location:** Toronto, Canada
+- 💰 **Salary:** $130k–$180k/yr
+- 🕒 **Posted:** 2026-12-08
+
+### [Project Engineering Director - Defence](https://www.glassdoor.ca/job-listing/j?jl=1010350994885) — AtkinsRéalis
+- 📍 **Location:** Toronto, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Bilingual Director, Brand Portfolio & Strategy (70319583)](https://www.glassdoor.ca/job-listing/j?jl=1010350969951) — Sodexo Canada Ltd
+- 📍 **Location:** Toronto, Canada
+- 💰 **Salary:** $120k–$130k/yr
+- 🕒 **Posted:** 2026-12-10
+
+### [Director, Business Development for Western Canada - Leidos Energy](https://www.glassdoor.ca/job-listing/j?jl=1010350927297) — Leidos
+- 📍 **Location:** Calgary, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Director of Marketing](https://www.glassdoor.ca/job-listing/j?jl=1010348699290) — Hackergal
+- 📍 **Location:** Toronto, Canada
+- 💰 **Salary:** $85k–$105k/yr
+- 🕒 **Posted:** 2026-12-09
+
+### [Director, Corporate Marketing](https://www.glassdoor.ca/job-listing/j?jl=1010348709875) — Virox Technologies
+- 📍 **Location:** Oakville, Canada
+- 💰 **Salary:** $108k–$132k/yr
+- 🕒 **Posted:** 2026-12-09
+
+### [Senior Director, Product Marketing](https://www.glassdoor.ca/job-listing/j?jl=1010349849956) — Varicent
 - 📍 **Location:** Vancouver, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Director of Care](https://www.glassdoor.ca/job-listing/j?jl=1010350946654) — Franklin Gardens Residence
-- 📍 **Location:** Leamington, Canada
-- 💰 **Salary:** $110k/yr
+### [Associate Director, Investments (Bilingual)](https://www.glassdoor.ca/job-listing/j?jl=1010351000813) — Canada Infrastructure Bank
+- 📍 **Location:** Toronto, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [Director of Customer Experience](https://www.glassdoor.ca/job-listing/j?jl=1010350936142) — Celebright
-- 📍 **Location:** Kanata, Canada
-- 💰 **Salary:** $100k–$125k/yr
+### [Associate Director, Investments (Bilingual)](https://www.glassdoor.ca/job-listing/j?jl=1010351000812) — Canada Infrastructure Bank
+- 📍 **Location:** Montreal, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [President and Chief Executive Officer](https://www.glassdoor.ca/job-listing/j?jl=1010349779059) — St Thomas Elgin General Hospital
-- 📍 **Location:** Saint Thomas, Canada
+### [Director of Delivery & Customer Success](https://www.glassdoor.ca/job-listing/j?jl=1010350989861) — Incepta Solutions
+- 📍 **Location:** Toronto, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Chief Advisor Operational Risk](https://www.glassdoor.ca/job-listing/j?jl=1010349876390) — National Bank of Canada
+- 📍 **Location:** Montreal, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Director of Marketing & Communications](https://www.glassdoor.ca/job-listing/j?jl=1010350987337) — Persephone Theatre
+- 📍 **Location:** Saskatoon, Canada
+- 💰 **Salary:** $55k–$60k/yr
+- 🕒 **Posted:** 2026-12-10
+
+### [Art Director](https://www.glassdoor.ca/job-listing/j?jl=1010350998605) — GREY
+- 📍 **Location:** Toronto, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Sales Director – Microsoft Partner Ecosystem](https://www.glassdoor.ca/job-listing/j?jl=1010349886800) — Fuze HR Solutions Inc.
+- 📍 **Location:** Vancouver, Canada
+- 💰 **Salary:** $100k–$150k/yr
+- 🕒 **Posted:** 2026-12-10
+
+### [Technical Director, Foundation & Platform – EA SPORTS NHL](https://www.glassdoor.ca/job-listing/j?jl=1010350978942) — Electronic Arts
+- 📍 **Location:** Vancouver, Canada
+- 💰 **Salary:** $141k–$204k/yr
+- 🕒 **Posted:** 2026-12-10
+
+### [Director, Global HR Operations](https://www.glassdoor.ca/job-listing/j?jl=1010347523388) — Scotiabank
+- 📍 **Location:** Toronto, Canada
+- 🕒 **Posted:** 2026-12-08
+
+### [Chief Executive Officer - $130k-$170k/yr in Onion Lake or Lloydminster, SK!](https://www.glassdoor.ca/job-listing/j?jl=1010347878516) — Onion Lake Group of Companies Corporation
+- 📍 **Location:** British Columbia, Canada
+- 💰 **Salary:** $130k–$170k/yr
+- 🕒 **Posted:** 2026-12-08
+
+### [Director of Coaching](https://www.glassdoor.ca/job-listing/j?jl=1010348673207) — Cirque du Soleil
+- 📍 **Location:** Montreal, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Director, Community and Indigenous Relations, Quebec](https://www.glassdoor.ca/job-listing/j?jl=1010350932294) — Agnico-Eagle Mines Limited
-- 📍 **Location:** Val-d'Or, Canada
+### [President and CEO](https://www.glassdoor.ca/job-listing/j?jl=1010350971064) — healthcarecan
+- 📍 **Location:** Ottawa, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [Director, Estimating](https://www.glassdoor.ca/job-listing/j?jl=1010350918448) — Forbes Bros. Group of Companies
-- 📍 **Location:** Edmonton, Canada
+### [BOARD DIRECTOR - Bluewater Power Distribution Corporation](https://www.glassdoor.ca/job-listing/j?jl=1010350603028) — The MEARIE Group
+- 📍 **Location:** Sarnia, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Chief Executive Officer](https://www.glassdoor.ca/job-listing/j?jl=1010351007195) — SONGHEES FIRST NATION
+- 📍 **Location:** Victoria, Canada
+- 💰 **Salary:** $100k–$150k/yr
 - 🕒 **Posted:** 2026-12-10
