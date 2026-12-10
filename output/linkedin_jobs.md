@@ -1,9 +1,14 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-10 07:16 UTC*
+*Last updated: 2026-12-10 08:00 UTC*
 
-**1 new role(s)** since last run · 3 total in last 1h
+**2 new role(s)** since last run · 4 total in last 1h
 
-### [Associate Vice President, Wealth Data Strategy & Management, Product Group Owner](https://www.linkedin.com/jobs/view/4500485956/) — TD
+### [Principal Enterprise Architect (Director)](https://www.linkedin.com/jobs/view/4481248362/) — OLG
 - 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $155,000 - $215,000
+- 💰 **Salary:** $138,400.00 - $188,400.00
+- 🕒 **Posted:** 2026-12-10
+
+### [Senior Director, Infrastructure Operations](https://www.linkedin.com/jobs/view/4498370818/) — Jobgether
+- 📍 **Location:** Canada
+- 💰 **Salary:** $200,000–$240,000
 - 🕒 **Posted:** 2026-12-10
