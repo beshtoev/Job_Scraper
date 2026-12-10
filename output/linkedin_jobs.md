@@ -1,12 +1,12 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-10 03:09 UTC*
+*Last updated: 2026-12-10 03:36 UTC*
 
-**2 new role(s)** since last run · 2 total in last 1h
+**2 new role(s)** since last run · 4 total in last 1h
 
-### [Chief Technology Officer](https://www.linkedin.com/jobs/view/4499647036/) — MOSIAC Health Inc.
-- 📍 **Location:** Calgary, Alberta, Canada
+### [Human Resources Director](https://www.linkedin.com/jobs/view/4499646387/) — Haystack
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [Vice President Energy Storage](https://www.linkedin.com/jobs/view/4499654207/) — Canadian Sustainable Energies Ltd
-- 📍 **Location:** Ontario, Canada
+### [VP of Fund Development & Revenue Strategy](https://www.linkedin.com/jobs/view/4499641584/) — Connect4Life
+- 📍 **Location:** Greater Toronto Area, Canada
 - 🕒 **Posted:** 2026-12-10
