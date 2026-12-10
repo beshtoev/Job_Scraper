@@ -1,19 +1,27 @@
 # 🟦 Indeed — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-10 16:45 UTC*
+*Last updated: 2026-12-10 19:04 UTC*
 
-**3 new role(s)** since last run · 61 total in last 24h
+**4 new role(s)** since last run · 52 total in last 24h
 
-### [Director, Customer Development](https://ca.indeed.com/viewjob?jk=a4a7a82f6925e5aa) — Compass Group
-- 📍 **Location:** Mississauga, ON, CA
+### [Associate Vice President, Wealth Data Strategy & Management, Product Group Owner](https://ca.indeed.com/viewjob?jk=d92be9d7f92ba9a5) — TD
+- 📍 **Location:** Toronto, ON, CA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-09
+
+### [Director, Supply Chain Execution](https://ca.indeed.com/viewjob?jk=4d20c5dfd832f3e7) — Apotex
+- 📍 **Location:** Richmond Hill, ON, CA
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-10
 
-### [Director of Corporate & Legislative Services/Clerk](https://ca.indeed.com/viewjob?jk=0286e0545db46e4e) — Township of Springwater
-- 📍 **Location:** Minesing, ON, CA
+### [Head of Programming (Ken Seiling Waterloo Region Museum & Doon Heritage Village)](https://ca.indeed.com/viewjob?jk=73010e4c04c3d534) — Region of Waterloo
+- 📍 **Location:** Kitchener, ON, CA
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-10
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-09
 
-### [Director, Global People Operations](https://ca.indeed.com/viewjob?jk=ccc494ecd994a529) — Narvar
-- 📍 **Location:** Vancouver, BC, CA
+### [Director of Marketing](https://ca.indeed.com/viewjob?jk=ee50c1526ea4b1cc) — Modern PURAIR
+- 📍 **Location:** Kelowna, BC, CA
 - **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-11-17
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-10
