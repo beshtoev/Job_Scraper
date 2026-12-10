@@ -1,123 +1,111 @@
 # Company Portals — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-09 20:58 UTC*
+*Last updated: 2026-12-10 00:26 UTC*
 
-**29 new role(s)** since last run · 1439 total in current portal openings
+**33 new role(s)** since last run · 1436 total in current portal openings
 
-### [Senior Director of Implementation](https://jobs.ashbyhq.com/1password/0aa863dc-73e7-4769-8421-9060c12cecef) — 1Password
-- 📍 **Location:** Remote (United States | Canada)
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-11-11
-
-### [Director, Real Estate Finance](https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Edmonton-AB/Director--Real-Estate-Finance_2624954) — CIBC
-- 📍 **Location:** Edmonton, AB
-- 🕒 **Posted:** 2026-11-30
-
-### [Director, Chapter Lead, Media Analytics](https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Director--Media-Analytics_2620722) — CIBC
+### [Director, Application Development](https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Director--Application-Development_2625314) — CIBC
 - 📍 **Location:** Toronto, ON
 - 🕒 **Posted:** 2026-12-09
 
-### [Head of Brands](https://jobs.lever.co/knix/799838e7-449b-461f-b2d7-8045cf2dce55) — Knix
-- 📍 **Location:** Toronto, ON
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [Head of Digital, Leakproof Apparel](https://jobs.lever.co/knix/9275993a-825f-4754-80d6-2e680e288688) — Knix
-- 📍 **Location:** Toronto, ON
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [District Vice President](https://careersen-mackenzieinvestments.icims.com/jobs/5911/district-vice-president/job) — Mackenzie Investments
-- 📍 **Location:** Greater Toronto Area, ON, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Enterprise Architecture, Vice President](https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/Toronto-ON/Enterprise-Architecture--Vice-President_10081137-WD) — Mufgub
-- 📍 **Location:** Toronto, ON
-- 🕒 **Posted:** 2026-11-30
-
-### [Director, Product Management & Strategy – AI & Digital Transformation](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Director--Product-Management---Strategy---AI---Digital-Transformation_R-0000194343-1) — RBC
+### [Director, AI Investment Review Board (IRB) & Operational Governance](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Director--AI-Investment-Review-Board--IRB----Operational-Governance_R-0000193970-1) — RBC
 - 📍 **Location:** TORONTO, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Director, AI Product Marketing & Communications](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Director--AI-Product-Marketing---Communications_R-0000194257) — RBC
-- 📍 **Location:** TORONTO, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
+### [Account Director, Influencer Marketing (US, Fully Remote, ET Hours)](https://builtintoronto.com/job/campaign-director-us-est/11276811) — Kyra
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-10
 
-### [Senior Director, AI Business Enablement](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Senior-Director--AI-Business-Enablement_R-0000175636-1) — RBC
-- 📍 **Location:** TORONTO, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Director, Technology Communications & Organizational Change Management (14 month contract)](https://builtintoronto.com/job/director-technology-communications-organizational-change-management-14-month-contract/13069852) — Hudson's Bay Company
+### [Director, Technology Communications & Organizational Change Management (12 month contract)](https://builtintoronto.com/job/director-technology-communications-organizational-change-management-12-month-contract/13075424) — Canadian Tire Corporation
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Director, Liquidity Management Framework](https://builtintoronto.com/job/director-liquidity-management-framework/12081095) — CIBC
+### [Regional Director](https://builtintoronto.com/job/regional-director/11334927) — Crump Life Insurance Services
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Director, Chapter Lead, Media Analytics](https://builtintoronto.com/job/director-chapter-lead-media-analytics/11701874) — CIBC
+### [Regional Sales Director, Canada](https://builtintoronto.com/job/regional-sales-director-canada/12150694) — GitLab
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Director (Lead) - Corporate Occupier](https://builtintoronto.com/job/director-lead-corporate-occupier/12167750) — Turner & Townsend
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Senior Director, Product Management - Agentic Platform (Tax & Trade)](https://builtintoronto.com/job/senior-director-product-management-agentic-platform-tax-trade/12165604) — Thomson Reuters
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Managing Director, Projects](https://builtintoronto.com/job/managing-director-projects-and-operations/12159098) — BGIS
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Director of Sales](https://builtintoronto.com/job/director-sales/12157136) — Enhanced Medical Nutrition
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Director, SEO and GEO](https://builtintoronto.com/job/director-seo-and-geo/12157029) — Klick Health
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Finance Director, Poultry Operations](https://builtintoronto.com/job/finance-director-poultry-operations/12150702) — Maple Leaf Foods Inc.
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Senior Art Director](https://builtintoronto.com/job/senior-art-director/12148798) — Ogilvy
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Associate Director, Strategy (Demand Gen) (Performance Marketing) (Canada)](https://builtintoronto.com/job/associate-director-strategy-demand-gen-performance-marketing-canada/12171988) — Thrive Digital
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Director, Commercial Sales](https://builtintoronto.com/job/director-commercial-sales/12080047) — HP
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Director of Engineering, New Programs](https://builtintoronto.com/job/director-software-engineering-new-programs/12169327) — Hadrian
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Director of Engineering, New Programs](https://builtintoronto.com/job/director-software-engineering-new-programs/12169318) — Hadrian
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Director, Alliances & Partner Management (12 month contract)](https://builtintoronto.com/job/director-alliances-partner-management-12-month-contract/12169192) — Coveo
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Director, Machine Learning](https://builtintoronto.com/job/director-machine-learning/12167807) — Narvar
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Design Director / Directeur(trice) du design](https://builtintoronto.com/job/design-director-directeur-trice-du-design/12165502) — Final Strike Games
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Explorer | Qualitative Research Director  |  Ontario](https://builtintoronto.com/job/explorer-qualitative-research-director-ontario/12161473) — Savanta
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Director of Technical Support Engineering](https://builtintoronto.com/job/director-technical-support-engineering/12153243) — GrowthLoop
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Senior Java Developer - Assistant Vice President](https://builtintoronto.com/job/senior-java-developer-assistant-vice-president/12170433) — Citigroup
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Senior Java Developer - Assistant Vice President](https://builtintoronto.com/job/senior-java-developer-assistant-vice-president/12169964) — Citi
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Business Unit Vice President, Respiratory and Immunology](https://builtintoronto.com/job/business-unit-vice-president-respiratory-and-immunology/12163440) — AstraZeneca
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Senior Java Developer - Vice President](https://builtintoronto.com/job/senior-java-developer-vice-president/12044893) — Citigroup
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Lead Software Engineer, Full Stack, Assistant Vice President](https://builtintoronto.com/job/lead-software-engineer-full-stack-assistant-vice-president/12150670) — Citigroup
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [VP, People](https://builtintoronto.com/job/vp-people/12154559) — Rewind
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Head of US Onboarding Operations](https://builtintoronto.com/job/head-us-onboarding-operations/13077076) — Block
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Head of Brand](https://builtintoronto.com/job/head-brand/13073085) — Float
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Director, Digital Experience Design Strategy- Transaction Banking](https://builtintoronto.com/job/director-digital-experience-design-strategy-transaction-banking/13068646) — TD Bank
+### [Head of Platform Management](https://builtintoronto.com/job/head-platform-management/13071977) — SUSE
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-09
 
-### [Director, Global Markets, Corporate Banking - Commodities](https://builtintoronto.com/job/director-global-markets-corporate-banking-commodities/13067410) — BMO
+### [Head of Enterprise Project & Change Management](https://builtintoronto.com/job/head-enterprise-project-change-management/12168499) — Equifax Inc.
 - 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
 
-### [Associate Director, Sales Support Enablement](https://builtintoronto.com/job/associate-director-sales-support-enablement/13067297) — BMO
+### [Head of Marketing](https://builtintoronto.com/job/head-marketing/12148553) — Sofar Ocean
 - 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Associate Director, Commercial Banking (Corporate Finance Group)](https://builtintoronto.com/job/associate-director-commercial-banking-corporate-finance-group/13067289) — BMO
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Director, Credit Adjudication, Non-Bank Financial & Asset Dealer Finance](https://builtintoronto.com/job/director-credit-adjudication-non-bank-financial-asset-dealer-finance/13067249) — BMO
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Director - FPM Reporting](https://builtintoronto.com/job/director-fpm-reporting/13067232) — BMO
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Managing Director, Chief Compliance Officer, TOCA](https://builtintoronto.com/job/managing-director-chief-compliance-officer-toca/13067182) — BMO
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Director, Digital Investing Product Management](https://builtintoronto.com/job/director-digital-investing-product-management/11366118) — BMO
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Director, Client Experience Design](https://builtintoronto.com/job/director-client-experience-design/13067161) — BMO
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Director Advisor Sales](https://builtintoronto.com/job/director-advisor-sales/12242902) — BMO
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Associate Director, Regional Project Controls](https://builtintoronto.com/job/associate-director-regional-project-controls/13068032) — CSL
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Executive Director, Global Product Leader](https://builtintoronto.com/job/executive-director-global-product-leader/13067994) — CSL
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [VP, Debt Capital Markets, Corporate & Investment Banking](https://builtintoronto.com/job/vp-debt-capital-markets-corporate-investment-banking/13068711) — TD Bank
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Associate Vice President, Compliance, TD Securities Trade Surveillance (Canada)](https://builtintoronto.com/job/associate-vice-president-compliance-td-securities-trade-surveillance-canada/12259425) — TD Bank
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [Vice President, Investment Banking - Metals and Mining](https://builtintoronto.com/job/vice-president-investment-banking-metals-and-mining/13067348) — BMO
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
-
-### [VP, Head of DevSecOps](https://builtintoronto.com/job/vp-head-devsecops/13065512) — Sitetracker
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-09
