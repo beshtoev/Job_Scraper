@@ -1,66 +1,113 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-10 18:12 UTC*
+*Last updated: 2026-12-10 19:03 UTC*
 
-**15 new role(s)** since last run · 34 total in last 1h
+**26 new role(s)** since last run · 50 total in last 1h
 
-### [Director of Product, FP&A - Canada](https://www.linkedin.com/jobs/view/4500872046/) — HiBob
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-10
-
-### [Director, Valuations](https://www.linkedin.com/jobs/view/4491318308/) — CPP Investments | Investissements RPC
+### [Director, Customer Intelligence Intake](https://www.linkedin.com/jobs/view/4492238900/) — Canadian Tire Corporation
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [Director, IBP, Demand Planning and Customer Service Excellence](https://www.linkedin.com/jobs/view/4500882131/) — Mondelēz International
+### [Director, Workforce Insight Solutions & Product Strategy](https://www.linkedin.com/jobs/view/4498751615/) — Equinix
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [Director, Systems & Data Transformation](https://www.linkedin.com/jobs/view/4500848870/) — HSB - Hartford Steam Boiler
+### [Director, Data Engineering](https://www.linkedin.com/jobs/view/4492072335/) — McKesson
+- 📍 **Location:** Mississauga, Ontario, Canada
+- 💰 **Salary:** $126,900 - $169,200
+- 🕒 **Posted:** 2026-12-10
+
+### [Director, Data Science (Investments)](https://www.linkedin.com/jobs/view/4484745464/) — Mackenzie Investments
 - 📍 **Location:** Greater Toronto Area, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [Director, IT & Data Business Partner](https://www.linkedin.com/jobs/view/4492234803/) — Danone
-- 📍 **Location:** Boucherville, Quebec, Canada
-- 💰 **Salary:** $140,000 to $190,000
+### [Director, Business Technology and AI](https://www.linkedin.com/jobs/view/4499692998/) — The North West Company
+- 📍 **Location:** Winnipeg, Manitoba, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [Director - Engineering, Wealth Management](https://www.linkedin.com/jobs/view/4492104061/) — Scotiabank
+### [DIRECTOR OF INFORMATION TECHNOLOGY](https://www.linkedin.com/jobs/view/4500856866/) — Lacroix Médecine Privée
+- 📍 **Location:** Québec, Quebec, Canada
+- 💰 **Salary:** $140,000 to $175,000,
+- 🕒 **Posted:** 2026-12-10
+
+### [Director of Finance](https://www.linkedin.com/jobs/view/4499716770/) — HBI Office Plus Inc.
+- 📍 **Location:** Regina, Saskatchewan, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Head of Transformation](https://www.linkedin.com/jobs/view/4499723368/) — Manulife
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [Vice President, Client Integration](https://www.linkedin.com/jobs/view/4481811887/) — The Citco Group Limited
-- 📍 **Location:** Nova Scotia, Canada
+### [Director, Enterprise Digital Capabilities](https://www.linkedin.com/jobs/view/4492284722/) — Manulife
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $125k–$175k/yr
 - 🕒 **Posted:** 2026-12-10
 
-### [VP, AI/Multitech](https://www.linkedin.com/jobs/view/4475465306/) — Appficiency Inc.
+### [Director Credit Decisioning & Risk Strategies](https://www.linkedin.com/jobs/view/4467409591/) — Haventree Bank
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Senior Director, AI Business Enablement](https://www.linkedin.com/jobs/view/4454046075/) — RBC
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Director, Fraud](https://www.linkedin.com/jobs/view/4500673753/) — Questrade Financial Group
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Lead Data Scientist / VP](https://www.linkedin.com/jobs/view/4499732021/) — Citi
 - 📍 **Location:** Mississauga, Ontario, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [Director, IT & Data Business Partner](https://www.linkedin.com/jobs/view/4492234804/) — Danone
+### [Director of Product, Operations and Servicing](https://www.linkedin.com/jobs/view/4492206068/) — EQ Bank
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [Senior Director of Processing](https://www.linkedin.com/jobs/view/4500870038/) — Pentasia
-- 📍 **Location:** Canada
-- 🕒 **Posted:** 2026-12-10
-
-### [VP, Delivery and Customer Success](https://www.linkedin.com/jobs/view/4475463336/) — Appficiency Inc.
+### [SVP, Product Management – Data Products & Strategy](https://www.linkedin.com/jobs/view/4466112457/) — PointClickCare
 - 📍 **Location:** Mississauga, Ontario, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [Senior Director, Software Engineering](https://www.linkedin.com/jobs/view/4500832966/) — RBC
+### [Director, Customer Development](https://www.linkedin.com/jobs/view/4499716002/) — Compass Group Canada
+- 📍 **Location:** Mississauga, Ontario, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Director, Enterprise Strategy - Global Banking & Markets](https://www.linkedin.com/jobs/view/4466515375/) — Scotiabank
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [Director Engineering](https://www.linkedin.com/jobs/view/4484161061/) — Manulife
-- 📍 **Location:** Waterloo, Ontario, Canada
-- 🕒 **Posted:** 2026-12-10
-
-### [Director, Systems](https://www.linkedin.com/jobs/view/4499369222/) — telMAX Inc.
-- 📍 **Location:** Markham, Ontario, Canada
-- 💰 **Salary:** $110,000.00/yr - CA$125,000.00/yr
-- 🕒 **Posted:** 2026-12-10
-
-### [Vice President, AI Product Solutions Lead](https://www.linkedin.com/jobs/view/4499707771/) — Scotiabank
+### [Director, Corporate Development](https://www.linkedin.com/jobs/view/4498759287/) — Equinix
 - 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Director, Deal Strategy & Enablement](https://www.linkedin.com/jobs/view/4498745896/) — Equinix
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Vice President, Investments](https://www.linkedin.com/jobs/view/4476974631/) — Brookfield
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Senior Director, Real Estate](https://www.linkedin.com/jobs/view/4500839596/) — Englobe
+- 📍 **Location:** Montreal, Quebec, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Transaction Accounting Director](https://www.linkedin.com/jobs/view/4484137424/) — RSM Canada
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $123,000 - $225,800
+- 🕒 **Posted:** 2026-12-10
+
+### [Director, Corporate Actuarial](https://www.linkedin.com/jobs/view/4499706459/) — MasterHill Talent
+- 📍 **Location:** Greater Toronto Area, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Field Operations - Operations Director](https://www.linkedin.com/jobs/view/4492091121/) — VetStrategy
+- 📍 **Location:** Greater Toronto Area, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Chief of Staff](https://www.linkedin.com/jobs/view/4499708549/) — KEV Group
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Capital Markets Accounting Advisory Director](https://www.linkedin.com/jobs/view/4484135476/) — RSM Canada
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $123,000 - $225,800
 - 🕒 **Posted:** 2026-12-10
