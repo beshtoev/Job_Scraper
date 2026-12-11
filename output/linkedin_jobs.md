@@ -1,27 +1,55 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-11 16:00 UTC*
+*Last updated: 2026-12-11 16:42 UTC*
 
-**5 new role(s)** since last run · 14 total in last 1h
+**12 new role(s)** since last run · 25 total in last 1h
 
-### [Sr. Director, Financial Planning & Analysis](https://www.linkedin.com/jobs/view/4484811444/) — Boyd Group Services Inc.
-- 📍 **Location:** Winnipeg, Manitoba, Canada
-- 💰 **Salary:** $180,000 - $200,000
+### [Vice President Finance](https://www.linkedin.com/jobs/view/4500160562/) — HomeTeam Network
+- 📍 **Location:** Regina, Saskatchewan, Canada
+- 💰 **Salary:** $150,000 to $190,000
 - 🕒 **Posted:** 2026-12-11
 
-### [Director, Planning and Performance (Operations)](https://www.linkedin.com/jobs/view/4492482906/) — Sofina Foods Canada
-- 📍 **Location:** Markham, Ontario, Canada
-- 💰 **Salary:** $120,100 - $170,100
+### [Director, Supply Chain Management](https://www.linkedin.com/jobs/view/4465791245/) — Tenstorrent
+- 📍 **Location:** Greater Toronto Area, Canada
+- 💰 **Salary:** $100k - $500k
 - 🕒 **Posted:** 2026-12-11
 
-### [Pigment Delivery Director](https://www.linkedin.com/jobs/view/4485287933/) — Clearsulting
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $185,000-246,000
+### [Director, Global Billing and Receivables](https://www.linkedin.com/jobs/view/4501366807/) — Hootsuite
+- 📍 **Location:** Ottawa, Ontario, Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [Field Operations - Operations Director](https://www.linkedin.com/jobs/view/4492252508/) — VetStrategy
-- 📍 **Location:** Hamilton, Ontario, Canada
-- 🕒 **Posted:** 2026-12-11
-
-### [Site Director - Distribution Center](https://www.linkedin.com/jobs/view/4470951602/) — RONA
+### [Engineering Transportation Consulting - Director of Operations - Canada](https://www.linkedin.com/jobs/view/4491547276/) — Jacobs
 - 📍 **Location:** Calgary, Alberta, Canada
+- 💰 **Salary:** $171,000.00/yr - $277,650.00/yr
+- 🕒 **Posted:** 2026-12-11
+
+### [Organizational Dashboard Director (Hybrid) // Directeur(trice), tableaux de bord organisationnels (hybride)](https://www.linkedin.com/jobs/view/4484912274/) — Morgan Stanley
+- 📍 **Location:** Montreal, Quebec, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Engineering Transportation Consulting - Director of Operations - Canada](https://www.linkedin.com/jobs/view/4491543541/) — Jacobs
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Field Operations - Operations Director](https://www.linkedin.com/jobs/view/4492091121/) — VetStrategy
+- 📍 **Location:** Greater Toronto Area, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Turnaround & Restructuring Senior Vice President](https://www.linkedin.com/jobs/view/4491660263/) — AlixPartners
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Head of Pay Per Call](https://www.linkedin.com/jobs/view/4500159320/) — Jobgether
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [President](https://www.linkedin.com/jobs/view/4500163542/) — Utility Safety Partners
+- 📍 **Location:** Alberta, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Commercial Director](https://www.linkedin.com/jobs/view/4500143882/) — Dymax
+- 📍 **Location:** Mississauga, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Director, Restructuring, Montreal | Corporate Finance](https://www.linkedin.com/jobs/view/4462725715/) — FTI Consulting
+- 📍 **Location:** Montreal, Quebec, Canada
 - 🕒 **Posted:** 2026-12-11
