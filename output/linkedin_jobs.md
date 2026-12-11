@@ -1,13 +1,21 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-11 09:09 UTC*
+*Last updated: 2026-12-11 09:54 UTC*
 
-**2 new role(s)** since last run · 2 total in last 1h
+**4 new role(s)** since last run · 5 total in last 1h
 
-### [Senior Director Systems Development and Integration - Handheld Systems](https://www.linkedin.com/jobs/view/4493839362/) — Siemens Healthineers
-- 📍 **Location:** Ottawa, Ontario, Canada
-- 💰 **Salary:** $127,000 - $177,000
+### [Director, Commercial Strategy](https://www.linkedin.com/jobs/view/4492718062/) — Solutions 2 GO Inc.
+- 📍 **Location:** Brampton, Ontario, Canada
+- 💰 **Salary:** $140,000.00/yr - CA$160,000.00/yr
 - 🕒 **Posted:** 2026-12-11
 
-### [Managing Director, Commercial Initiatives](https://www.linkedin.com/jobs/view/4448588840/) — TMX Group
-- 📍 **Location:** Montreal, Quebec, Canada
+### [Managing Director, Commercial Initiatives](https://www.linkedin.com/jobs/view/4448589842/) — TMX Group
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Leader, Governance, Risk & Compliance](https://www.linkedin.com/jobs/view/4448536906/) — Interac Corp.
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [VP - Head of Toronto](https://www.linkedin.com/jobs/view/4496644959/) — Dedale
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-11
