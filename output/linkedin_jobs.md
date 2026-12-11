@@ -1,66 +1,55 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-11 20:46 UTC*
+*Last updated: 2026-12-11 21:46 UTC*
 
-**15 new role(s)** since last run · 15 total in last 1h
+**12 new role(s)** since last run · 26 total in last 1h
 
-### [Director, Data Architecture & Information Management](https://www.linkedin.com/jobs/view/4442118411/) — Momentum Financial Services Group
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Associate or Associate Director, Process Integration – OTC](https://www.linkedin.com/jobs/view/4499500044/) — National Bank of Canada
+- 📍 **Location:** Montreal, Quebec, Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [Director, Workforce Insight Solutions & Product Strategy](https://www.linkedin.com/jobs/view/4499503328/) — Equinix
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Chief Data Officer](https://www.linkedin.com/jobs/view/4501517656/) — Quality IT Resourcing
+- 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [Director, Information Management and Information Technology](https://www.linkedin.com/jobs/view/4500513042/) — Sooke School District 62
-- 📍 **Location:** Victoria, British Columbia, Canada
-- 💰 **Salary:** $154,013 to $171,126 per annum
+### [VP of Marketing / Vice-Président(e) Marketing](https://www.linkedin.com/jobs/view/4500508471/) — 21 TSI
+- 📍 **Location:** Montreal, Quebec, Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [Director, AI & Automation – Supply Chain](https://www.linkedin.com/jobs/view/4499511008/) — Equinix
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Director of Sales, 79069](https://www.linkedin.com/jobs/view/4500512087/) — Prodomax Automation Ltd.
+- 📍 **Location:** Barrie, Ontario, Canada
+- 💰 **Salary:** $130-$170K
 - 🕒 **Posted:** 2026-12-11
 
-### [VP, Finance – Consumer Services – Acquisitive Growth, 79079](https://www.linkedin.com/jobs/view/4500189995/) — Truenorth Executive Search, Inc.
-- 📍 **Location:** North York, Ontario, Canada
-- 💰 **Salary:** $200K - $250K
-- 🕒 **Posted:** 2026-12-11
-
-### [Senior Director of Marketing](https://www.linkedin.com/jobs/view/4500503534/) — FISPAN
-- 📍 **Location:** Vancouver, British Columbia, Canada
-- 🕒 **Posted:** 2026-12-11
-
-### [Director, Solutions Consulting](https://www.linkedin.com/jobs/view/4465114968/) — Loopio
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-11
-
-### [Director, EX Innovation](https://www.linkedin.com/jobs/view/4499505313/) — Equinix
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-11
-
-### [Operations Director](https://www.linkedin.com/jobs/view/4501515733/) — Sysco Canada Inc.
+### [Director of Quality Assurance](https://www.linkedin.com/jobs/view/4500513216/) — New Flyer
 - 📍 **Location:** Winnipeg, Manitoba, Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [Director, Cybersecurity Program Management](https://www.linkedin.com/jobs/view/4491765588/) — Momentum Financial Services Group
+### [Vice President, Strategic Advancement](https://www.linkedin.com/jobs/view/4500509470/) — Accelerator Centre
+- 📍 **Location:** Waterloo, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Director, Marketing and Communication](https://www.linkedin.com/jobs/view/4498789941/) — Simon Fraser University
+- 📍 **Location:** Burnaby, British Columbia, Canada
+- 💰 **Salary:** $105,947 to $126,404 annually
+- 🕒 **Posted:** 2026-12-11
+
+### [Head of Manufacturing](https://www.linkedin.com/jobs/view/4500512227/) — Waterloo Biofilter Systems Inc.
+- 📍 **Location:** Guelph, Ontario, Canada
+- 💰 **Salary:** $90K - $130
+- 🕒 **Posted:** 2026-12-11
+
+### [Director, Cyber Risk](https://www.linkedin.com/jobs/view/4446021230/) — Momentum Financial Services Group
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [Director, Deal Strategy & Enablement](https://www.linkedin.com/jobs/view/4499512012/) — Equinix
+### [Sr Director, Payments & Digital Assets Application Engineering](https://www.linkedin.com/jobs/view/4470384890/) — CIBC
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [Senior Director, Integrated Talent Solutions](https://www.linkedin.com/jobs/view/4499197608/) — Equinix
+### [Director, Corporate Development](https://www.linkedin.com/jobs/view/4499191787/) — Equinix
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [Chief Financial Officer - Highly Engineered Design/Manufacturing- Private Equity, 79074](https://www.linkedin.com/jobs/view/4500510313/) — Truenorth Executive Search, Inc.
-- 📍 **Location:** Richmond, British Columbia, Canada
-- 🕒 **Posted:** 2026-12-11
-
-### [Chief Financial Officer – Consumer Services – Acquisitive Growth, 78936](https://www.linkedin.com/jobs/view/4500508363/) — Truenorth Executive Search, Inc.
-- 📍 **Location:** Vaughan, Ontario, Canada
-- 🕒 **Posted:** 2026-12-11
-
-### [Director of Preconstruction](https://www.linkedin.com/jobs/view/4480109403/) — Dexel
-- 📍 **Location:** Halifax, Nova Scotia, Canada
+### [Senior Director, Executive Compensation](https://www.linkedin.com/jobs/view/4499500445/) — Equinix
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-11
