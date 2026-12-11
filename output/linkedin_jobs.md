@@ -1,8 +1,12 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-11 02:34 UTC*
+*Last updated: 2026-12-11 03:37 UTC*
 
-**1 new role(s)** since last run · 9 total in last 1h
+**2 new role(s)** since last run · 2 total in last 1h
 
-### [SVP, Fund Accounting (Private Assets)](https://www.linkedin.com/jobs/view/4496308088/) — Kassen Recruitment
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Partner Success & Growth Director](https://www.linkedin.com/jobs/view/4499781931/) — Jobgether
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Head of Creative Operations, Internal Product & Systems](https://www.linkedin.com/jobs/view/4499783885/) — Jobgether
+- 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-11
