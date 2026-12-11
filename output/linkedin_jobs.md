@@ -1,35 +1,53 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-11 17:26 UTC*
+*Last updated: 2026-12-11 18:18 UTC*
 
-**7 new role(s)** since last run · 28 total in last 1h
+**12 new role(s)** since last run · 30 total in last 1h
 
-### [Vice President, General Ledger Accounting](https://www.linkedin.com/jobs/view/4493931897/) — FirstService Residential Canada
+### [Client Integration Aexeo Onboarding - Vice President](https://www.linkedin.com/jobs/view/4482563802/) — The Citco Group Limited
+- 📍 **Location:** Nova Scotia, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Director of Financial Planning](https://www.linkedin.com/jobs/view/4500187222/) — Robert Half
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Senior Director, Data and AI](https://www.linkedin.com/jobs/view/4495898525/) — VetStrategy
+- 📍 **Location:** Woodbridge, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Head of Data Analytics - Veeva Ostro](https://www.linkedin.com/jobs/view/4456215198/) — Veeva Systems
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Vice President, Consulting](https://www.linkedin.com/jobs/view/4492507232/) — Klick
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [BIM Director](https://www.linkedin.com/jobs/view/4477112301/) — BPA
+- 📍 **Location:** Montreal, Quebec, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [CRM Strategy Director](https://www.linkedin.com/jobs/view/4500175695/) — Hawkeye | A Publicis Groupe Company
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Vice President, Marketing Innovation](https://www.linkedin.com/jobs/view/4500157464/) — Maple Leaf Foods Inc
 - 📍 **Location:** Mississauga, Ontario, Canada
-- 💰 **Salary:** $200k/yr
 - 🕒 **Posted:** 2026-12-11
 
-### [Vice President, General Ledger Accounting](https://www.linkedin.com/jobs/view/4493951127/) — FirstService Residential Canada
+### [Global Head of Digital Strategy & Transformation | Legal | up to $250k](https://www.linkedin.com/jobs/view/4501339414/) — Ingenio Global
+- 📍 **Location:** Greater Toronto Area, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [AVP, R&D](https://www.linkedin.com/jobs/view/4492530393/) — Pacific Life Re
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [Chief Financial Officer and Vice President of Information Management and Information Technology](https://www.linkedin.com/jobs/view/4467799546/) — First Nations Health Authority
-- 📍 **Location:** Metro Vancouver A, British Columbia, Canada
-- 💰 **Salary:** $226,000- $282,000 per year
+### [Director of IT and Systems](https://www.linkedin.com/jobs/view/4501377251/) — Tayco
+- 📍 **Location:** Etobicoke, Ontario, Canada
+- 💰 **Salary:** $125k–$135k/yr
 - 🕒 **Posted:** 2026-12-11
 
-### [Director, Global Billing and Receivables](https://www.linkedin.com/jobs/view/4501378484/) — Hootsuite
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-11
-
-### [Vice President, IT Solutions Delivery](https://www.linkedin.com/jobs/view/4412997298/) — Westland Insurance Group Ltd.
-- 📍 **Location:** Surrey, British Columbia, Canada
-- 💰 **Salary:** $200,000 to $230,000
-- 🕒 **Posted:** 2026-12-11
-
-### [Vice President, Investment Operations](https://www.linkedin.com/jobs/view/4498327050/) — Guardian Capital Group
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-11
-
-### [Senior Director, FX Engineering](https://www.linkedin.com/jobs/view/4448573598/) — Scotiabank
+### [Director, Segment Strategy & Growth, Canadian Personal Banking](https://www.linkedin.com/jobs/view/4501389703/) — BMO
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-11
