@@ -1,28 +1,61 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-11 10:58 UTC*
+*Last updated: 2026-12-11 11:52 UTC*
 
-**6 new role(s)** since last run · 6 total in last 1h
+**14 new role(s)** since last run · 16 total in last 1h
 
-### [AVP, R&D](https://www.linkedin.com/jobs/view/4492530393/) — Pacific Life Re
+### [Fractional Chief Financial Officer (Fractional CFO)](https://www.linkedin.com/jobs/view/4500123736/) — 3D Medical Technologies Inc.
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Executive Director, Enterprise Core Services](https://www.linkedin.com/jobs/view/4477123348/) — KPMG Canada
+- 📍 **Location:** Kamloops, British Columbia, Canada
+- 💰 **Salary:** $125,000 to $175,000
+- 🕒 **Posted:** 2026-12-11
+
+### [Director, Commercial Finance](https://www.linkedin.com/jobs/view/4497886085/) — VetStrategy
+- 📍 **Location:** Woodbridge, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Turnaround & Restructuring Senior Vice President](https://www.linkedin.com/jobs/view/4491660263/) — AlixPartners
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [VP - Head of Toronto](https://www.linkedin.com/jobs/view/4496644959/) — Dedale
+### [Chief Executive Officer, Acute Care Alberta](https://www.linkedin.com/jobs/view/4500118831/) — Canadian College of Health Leaders - Northwestern Ontario Chapter
+- 📍 **Location:** Alberta, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Field Operations - Operations Director](https://www.linkedin.com/jobs/view/4492252508/) — VetStrategy
+- 📍 **Location:** Hamilton, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Director, Solutions Architecture](https://www.linkedin.com/jobs/view/4492545595/) — Udemy
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Senior Director, Data and AI](https://www.linkedin.com/jobs/view/4495898525/) — VetStrategy
+- 📍 **Location:** Woodbridge, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Vice President, Technology Operations](https://www.linkedin.com/jobs/view/4495892868/) — VetStrategy
+- 📍 **Location:** Woodbridge, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Director, Operations & Special Projects](https://www.linkedin.com/jobs/view/4501345353/) — University of Toronto
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [Director, Planning and Performance (Operations)](https://www.linkedin.com/jobs/view/4492482906/) — Sofina Foods Canada
-- 📍 **Location:** Markham, Ontario, Canada
+### [Chief Sales & Marketing Officer](https://www.linkedin.com/jobs/view/4485282275/) — Intelex Technologies ULC
+- 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [AVP, Deal Pricing, Markets](https://www.linkedin.com/jobs/view/4492525814/) — Pacific Life Re
+### [Director, Developer Success Engineering](https://www.linkedin.com/jobs/view/4492733270/) — Docker, Inc
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Director, Legal Engineering](https://www.linkedin.com/jobs/view/4483083060/) — Legora
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [Media Director, Programmatic](https://www.linkedin.com/jobs/view/4475459519/) — Critical Mass
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-11
-
-### [Global Head of Digital Strategy & Transformation | Legal | up to $250k](https://www.linkedin.com/jobs/view/4501339414/) — Ingenio Global
-- 📍 **Location:** Greater Toronto Area, Canada
+### [Senior Director, Client Retention](https://www.linkedin.com/jobs/view/4455920462/) — VetStrategy
+- 📍 **Location:** Woodbridge, Ontario, Canada
 - 🕒 **Posted:** 2026-12-11
