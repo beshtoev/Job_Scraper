@@ -1596,6 +1596,33 @@ def fetch_radancy(entry: dict) -> list[dict]:
     return out
 
 
+
+def fetch_breezy(entry: dict) -> list[dict]:
+    """Breezy HR boards (<slug>.breezy.hr) list every open job at /json. A job page carries
+    its description as JSON-LD; it is read only for rows that pass title and location.
+    Added 2026-12-11 for Raising the Village."""
+    data = http_json(f"https://{entry['slug']}.breezy.hr/json")
+    if not isinstance(data, list):
+        raise SourceFailure("expected a list of jobs")
+    out = []
+    for item in data:
+        loc = item.get("location") or {}
+        country = (loc.get("country") or {}).get("name", "")
+        state = (loc.get("state") or {}).get("id") or (loc.get("state") or {}).get("name", "")
+        place = ", ".join(x for x in (loc.get("city"), state, country) if x)
+        remote = bool(loc.get("is_remote"))
+        mode = ((loc.get("remote_details") or {}).get("value") or "").lower()
+        location = f"{place} (Remote)" if remote and mode != "hybrid" else place
+        title, url = item.get("name", "").strip(), item.get("url", "")
+        description = ""
+        if url and _title_relevant(title) and _radancy_place_ok(location):
+            description, _ = _radancy_detail(url)
+        out.append(posting(entry, title=title, url=url, location=location, req_id=item.get("id", ""),
+                           date_posted=(item.get("published_date") or "")[:10], description=description,
+                           remote=remote and mode != "hybrid",
+                           department=item.get("department") or ""))
+    return out
+
 FETCHERS = {
     "greenhouse": fetch_greenhouse,
     "ashby": fetch_ashby,
@@ -1630,6 +1657,7 @@ FETCHERS = {
     "clearcompany": fetch_clearcompany,
     "j2w": fetch_successfactors,
     "radancy": fetch_radancy,
+    "breezy": fetch_breezy,
 }
 
 
