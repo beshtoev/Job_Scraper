@@ -304,7 +304,8 @@ def parse_workday_url(url: str) -> tuple[str, str, str] | None:
         segments = [part for part in parts.path.split("/") if part and not re.fullmatch(r"[a-z]{2}(?:-[A-Z]{2})?", part)]
         return (match.group(1), match.group(2), segments[0]) if segments else None
     match = re.match(r"^(wd\d+)\.myworkdaysite\.com$", parts.netloc)
-    segments = [part for part in parts.path.split("/") if part]
+    # A locale segment may lead the path (wd3.myworkdaysite.com/en-US/recruiting/volarisgroup/Volaris).
+    segments = [part for part in parts.path.split("/") if part and not re.fullmatch(r"[a-z]{2}(?:-[A-Z]{2})?", part)]
     if match and len(segments) >= 3 and segments[0] == "recruiting":
         return segments[1], match.group(1), segments[2]
     return None
