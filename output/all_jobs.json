@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 10:14 UTC",
+  "updated_at": "2026-12-11 10:20 UTC",
   "jobs": [
     {
       "company": "Jobgether",
@@ -2801,8 +2801,11 @@
       "geo_detail": "centre of Greater Toronto Area",
       "geo_version": 1,
       "duplicate_urls": [
+        "https://ca.indeed.com/viewjob?jk=16f1ffb8dd7ec62c",
         "https://www.linkedin.com/jobs/view/4501055529/"
-      ]
+      ],
+      "job_type": "fulltime",
+      "work_arrangement": "On-site"
     },
     {
       "company": "TMX",
@@ -81097,7 +81100,7 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "ZipRecruiter",
-      "work_mode": "On-site",
+      "work_mode": "Hybrid",
       "work_mode_evidence": "description",
       "geo_category": "Canada (unspecified)",
       "geo_label": "Canada (unspecified)",
