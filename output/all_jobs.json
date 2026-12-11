@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 02:18 UTC",
+  "updated_at": "2026-12-11 02:34 UTC",
   "jobs": [
     {
       "company": "SOAR Community Services",
@@ -80007,7 +80007,7 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "ZipRecruiter",
-      "work_mode": "On-site",
+      "work_mode": "Hybrid",
       "work_mode_evidence": "description",
       "geo_category": "Canada (unspecified)",
       "geo_label": "Canada (unspecified)",
@@ -174769,36 +174769,6 @@
       "duplicate_urls": [
         "https://job-boards.greenhouse.io/questrade/jobs/4502937009",
         "https://www.linkedin.com/jobs/view/4489823546/"
-      ]
-    },
-    {
-      "company": "Reitmans (Canada) Ltée/Ltd",
-      "title": "Director, Data & Analytics",
-      "location": "Montreal, Canada",
-      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010322706438",
-      "date_posted": "2026-11-11",
-      "description": "10+ years of demonstrated experience in advanced analytics, data science and/or data engineering, preferably in retail, with at least 3 years in a leadership…",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "CAD",
-      "ats": "Glassdoor",
-      "first_seen": "2026-11-11T02:32:27Z",
-      "work_mode": "",
-      "work_mode_evidence": "",
-      "geo_category": "Other Canada",
-      "geo_label": "Other Canada (QC)",
-      "geo_city": "Montreal",
-      "geo_province": "QC",
-      "geo_lat": 45.5019,
-      "geo_lon": -73.5674,
-      "geo_distance_km": 502.6,
-      "geo_rank": 405026,
-      "geo_source": "posting-city",
-      "geo_confidence": "medium",
-      "geo_detail": "",
-      "geo_version": 1,
-      "duplicate_urls": [
-        "https://www.linkedin.com/jobs/view/4489695591/"
       ]
     }
   ]
