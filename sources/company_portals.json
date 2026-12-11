@@ -2462,9 +2462,9 @@
     {
       "company": "Intact Financial",
       "archetype": "B",
-      "ats": "personio",
-      "slug": "intact",
-      "careers_url": "https://intact.jobs.personio.com/",
+      "ats": "workday",
+      "slug": "",
+      "careers_url": "https://intactfc.wd3.myworkdayjobs.com/intactfc",
       "source": "seed:banks",
       "include": [],
       "exclude": [],
