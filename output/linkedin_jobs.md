@@ -1,6 +1,13 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-11 08:00 UTC*
+*Last updated: 2026-12-11 09:09 UTC*
 
-**0 new role(s)** since last run · 5 total in last 1h
+**2 new role(s)** since last run · 2 total in last 1h
 
-No new roles since the last run.
+### [Senior Director Systems Development and Integration - Handheld Systems](https://www.linkedin.com/jobs/view/4493839362/) — Siemens Healthineers
+- 📍 **Location:** Ottawa, Ontario, Canada
+- 💰 **Salary:** $127,000 - $177,000
+- 🕒 **Posted:** 2026-12-11
+
+### [Managing Director, Commercial Initiatives](https://www.linkedin.com/jobs/view/4448588840/) — TMX Group
+- 📍 **Location:** Montreal, Quebec, Canada
+- 🕒 **Posted:** 2026-12-11
