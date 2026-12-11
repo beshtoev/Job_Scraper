@@ -1,54 +1,78 @@
 # Company Portals — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-11 14:15 UTC*
+*Last updated: 2026-12-11 17:34 UTC*
 
-**12 new role(s)** since last run · 1430 total in current portal openings
+**17 new role(s)** since last run · 1438 total in current portal openings
 
-### [VP, Strategic Partnerships (Insurance & Claims)](https://jobs.lever.co/jobgether/384c3e19-75bc-4abf-9b76-bba00807d386) — Jobgether
+### [Director, Segment Strategy & Growth, Canadian Personal Banking](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Director--Segment-Strategy---Growth--Canadian-Personal-Banking_R260033845) — BMO
+- 📍 **Location:** Toronto, ON, CAN
+- 🕒 **Posted:** 2026-12-11
+
+### [Head of Content](https://jobs.lever.co/jobgether/18b5ad5c-c5cd-4f2c-a77c-6220fd84a188) — Jobgether
 - 📍 **Location:** Canada
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-11
 
-### [Principal/VP, Services Business Development (Individual Contributor)](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Toronto-Canada/Principal-VP--Services-Business-Development--Individual-Contributor-_R-294308) — Mastercard
-- 📍 **Location:** Toronto, Canada
+### [Head of Pay Per Call](https://jobs.lever.co/jobgether/c3d14ff4-02fc-4a8f-ae39-4ed0d8160d47) — Jobgether
+- 📍 **Location:** Canada
+- **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-11
 
-### [Sr. Director, Network Operations](https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/CAN-ON-Mississauga/Sr-Director--Network-Operations_JR0148139) — Mckesson
-- 📍 **Location:** CAN, ON, Mississauga
-- 🕒 **Posted:** 2026-06-30
+### [Associate Director, Client Insights](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/MONTRAL-Quebec-Canada/Associate-Director--Client-Insights_R-0000194306-1) — RBC
+- 📍 **Location:** MONTRÉAL, Quebec, Canada
+- 🕒 **Posted:** 2026-12-11
 
-### [Financial Reporting and Tax Compliance, Director (Bilingual FR/EN)](https://jobs-ca.pwc.com/ca/en/job/753446WD) — PwC Canada
-- 📍 **Location:** Quebec, Canada
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-09-15
+### [Regional Director - Future Opportunities](https://ats.rippling.com/moderncampus/jobs/74318819-cee9-4bd5-a63c-6bc0b85bf14d) — Modern Campus
+- 📍 **Location:** Remote (Canada)
+- **Work mode:** Remote in-state eligible
+- 🕒 **Posted:** 2026-04-15
 
-### [Senior Director, Revenue Management](https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Saint-Laurent-QC/Senior-Director--Revenue-Management_JR67627) — Saputo
-- 📍 **Location:** Saint-Laurent, QC; Vaughan Distribution Centre; Milwaukee, WI; Georgetown, ON
-- 🕒 **Posted:** 2026-10-13
+### [Senior Director, Data Analytics & Insights](https://myhrabc.wd5.myworkdayjobs.com/en-US/Global/job/Remote-ON/Senior-Director--Data-Analytics---Insights_R2618769) — Cencora
+- 📍 **Location:** Remote, ON
+- **Work mode:** Remote in-state eligible
+- 🕒 **Posted:** 2026-12-01
 
-### [IT Director, Enterprise Applications - Finance](https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Montral-QC/IT-Director--Enterprise-Applications---Finance_JR68757-1) — Saputo
-- 📍 **Location:** Montréal, QC; Georgetown, ON
-- 🕒 **Posted:** 2026-11-27
+### [Sr. Director Clinics & Specialized Nursing Services](https://myhrabc.wd5.myworkdayjobs.com/en-US/Global/job/Oakville-ON/Sr-Director-Clinics---Specialized-Nursing-Services_R2618592) — Cencora
+- 📍 **Location:** Oakville, ON
+- 🕒 **Posted:** 2026-12-07
 
-### [Director, Governance & Securities](https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Montral-QC/Director--Governance---Securities_JR68752) — Saputo
-- 📍 **Location:** Montréal, QC
+### [Program Director](https://myhrabc.wd5.myworkdayjobs.com/en-US/Global/job/Remote-ON/Program-Director_R2617201) — Cencora
+- 📍 **Location:** Remote, ON; Remote, Quebec
+- **Work mode:** Remote in-state eligible
 - 🕒 **Posted:** 2026-12-02
 
-### [Director Of Post Production and Operations (Contract)](https://builtintoronto.com/job/director-post-production-and-operations-contract/13187903) — Zulu Alpha Kilo
+### [Commercial Director](https://jobs.workable.com/view/3dX9tKufm59wsaKfQYzdYF/commercial-director-in-mississauga-at-bce-holding) — BCE Holding
+- 📍 **Location:** Mississauga, Ontario, Canada
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-11
+
+### [Director of IT and Systems](https://jobs.workable.com/view/1REihVHKXnuAa7xhWyajVw/hybrid-director-of-it-and-systems-in-etobicoke-at-tayco) — Tayco
+- 📍 **Location:** Etobicoke, Ontario, Canada
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-11
+
+### [Director of Merchant Operations & Customer Growth](https://builtintoronto.com/job/director-merchant-operations-customer-growth/13194233) — OTT Financial Group
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [Associate Director- Model Audit, Model Build and Transactions Advisory](https://builtintoronto.com/job/associate-director-model-audit-model-build-and-transactions-advisory/13187805) — Gridlines
+### [Director, Prestige](https://builtintoronto.com/job/director-prestige/13191059) — Intact (intactfc.com)
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [Director- Model Audit, Build and Transaction Advisory](https://builtintoronto.com/job/director-model-audit-build-and-transaction-advisory/13187828) — Gridlines
+### [Tax Advisory - M&A Tax Director](https://builtintoronto.com/job/tax-advisory-m-tax-director/11771623) — Riveron
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [Commercial Director- Model Audit, Model Build and Transactions Advisory](https://builtintoronto.com/job/commercial-director-model-audit-model-build-and-transactions-advisory/13187800) — Gridlines
+### [Channel Sales Director (Strategic Partnerships & Distribution)](https://builtintoronto.com/job/channel-sales-director-strategic-partnerships-distribution/13189786) — Loop Global (loopglobal.com)
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [Director of Data Architecture](https://builtintoronto.com/job/director-data-architecture/13187547) — Supplier.io
+### [VP of Marketing (B2B SaaS)](https://builtintoronto.com/job/vp-marketing-b2b-saas/13192521) — StoreForce
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Senior Java Architect - Vice President](https://builtintoronto.com/job/senior-java-architect-vice-president/12047449) — Citigroup
+- 📍 **Location:** Toronto, Ontario, Canada
+
+### [Chief Revenue Officer](https://builtintoronto.com/job/chief-revenue-officer/13194234) — OTT Financial Group
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-11
