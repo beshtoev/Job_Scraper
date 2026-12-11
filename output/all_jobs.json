@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-11 01:32 UTC",
+  "updated_at": "2026-12-11 01:33 UTC",
   "jobs": [
+    {
+      "company": "TD",
+      "title": "AVP Cybersecurity Risk Management",
+      "location": "Toronto, ON, CA",
+      "url": "https://ca.indeed.com/viewjob?jk=bbe5db204b4e3438",
+      "direct_url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/AVP-Cybersecurity-Risk-Management_R_1524329",
+      "company_url": "https://ca.indeed.com/cmp/Td-bbaa945d",
+      "date_posted": "2026-12-10",
+      "description": "**Work Location:**\n\nToronto, Ontario, Canada\n**Hours:**\n\n37\\.5\n**Line of Business:**\n\nRisk Management\n**Pay Details:**\n\n$175,000 \\- $215,000 CAD\nTD is committed to providing fair and equitable compensation opportunities to all colleagues. Growth opportunities and skill development are defining features of the colleague experience at TD. Our compensation policies and practices have been designed to allow colleagues to progress through the salary range over time as they progress in their role. The base pay actually offered may vary based upon the candidate's skills and experience, job\\-related knowledge, geographic location, and other specific business and organizational needs.\n\n\nAs a candidate, you are encouraged to ask compensation related questions and have an open dialogue with your recruiter who can provide you more specific details for this role.\n\n\n**Job Description:**\n\n**About the role**\n==================\n\nLead independent oversight and challenge of enterprise cybersecurity risk at TD. Reporting to the Vice President, Technology, Cyber \\& Information Security Risk Management, you’ll set the direction for the cybersecurity risk management portfolio, lead a team of risk professionals, influence strategic enterprise decisions, and help modernize how TD identifies and manages cybersecurity risk. Your work will help protect customer information and strengthen the resiliency of banking services.\n\n\nAs a second\\-line leader, you’ll bring an independent perspective to important cybersecurity risk decisions, constructively challenge risk management practices and help strengthen TD’s cybersecurity resilience.  \n\n\n\n  \n\n**Depth and Breadth**\n=====================\n\n  \n\n* Set the strategy for the cybersecurity risk portfolio and work with the VP and peer leaders to turn it into measurable improvements in how TD oversees technology and cyber risk. Lead the development and ongoing enhancement of enterprise cybersecurity risk policies, frameworks, and risk taxonomies.\n* Lead independent, risk\\-based oversight and challenge of enterprise cybersecurity strategy, governance and controls. Coverage includes TD's defense\\-in\\-depth cybersecurity enterprise capabilities, assessing the effectiveness of preventive, detective, response and recovery controls in managing enterprise cyber risk.\n* Provide an enterprise\\-wide view of cybersecurity risk. Bring together risk assessments, oversight findings and insights from business segments to identify systemic exposures, emerging threats and risk trends, informing senior leadership decisions.\n* Assess whether material cyber risks are identified, managed and reported in line with TD’s risk appetite and regulatory expectations. Challenge risk enterprise acceptance decisions, control weaknesses and remediation plans, verify the evidence for closing issues, and escalate significant exposures promptly with a clear rationale.\n* Stay ahead of emerging threats and drive innovation. Connect insights from threats, incidents, vulnerabilities and control performance to inform risk decisions. Strengthen oversight through consistent methods, clearer evidence standards, better data and analytics, appropriate automation and responsible use of AI.\n* Explain complex cyber risks and their implications to senior leaders, governance committees and the Board. Partner with technology, cybersecurity, business, risk and Internal Audit teams, and engage regulatory stakeholders as needed while maintaining independent judgment.\nBuild, coach and develop an inclusive team of cybersecurity risk professionals. Strengthen the team’s technical analysis, risk judgment and ability to challenge decisions constructively.  \n* \n\n  \n\n**Experience and Education**\n============================\n\n  \n\n* Minimum 10 years of progressive professional experience in cybersecurity, technology risk management, information security, operational risk, assurance, audit or related fields, including demonstrated leadership experience.\n* Bachelor's degree in computer science, Information Technology, Cybersecurity, Risk Management or a related field, or equivalent professional experience.\n* Significant, progressive leadership experience that combines practical cybersecurity expertise with sound risk management judgment. Relevant backgrounds include cybersecurity, technology, first\\- or second\\-line risk, assurance, audit, advisory and consulting.\n* Strong knowledge of cybersecurity risk and control frameworks, including how to assess control effectiveness, incident response and resilience, and risks in areas such as identity, cloud and application security, and data protection.\n* Sound judgment in applying risk appetite, assessing issues and remediation, and evaluating regulatory expectations. Ability to independently challenge complex technical decisions and explain their implications to executives.\n* A track record of setting strategy, leading change across functions and geographies, influencing senior stakeholders and delivering measurable improvements.\n* Experience building and developing diverse, high\\-performing teams.\n\n**Preferred qualifications**\n----------------------------\n\nCISSP, CISM, CRISC or comparable certifications are assets.  \n\n\n\n**Who We Are:**\n\nTD is one of the world's leading global financial institutions and is the fifth largest bank in North America by branches/stores. Every day, we strive to make every interaction, product, and experience remarkably human and refreshingly simple for over 27 million households and businesses in Canada, the United States and around the world. More than 95,000 TD colleagues bring their skills, talent, and creativity to foster deeper relationships, ensure disciplined execution, and build a simpler, faster banking experience. TD is deeply committed to being a leader in client experience, that is why we believe that all colleagues, no matter where they work, are client facing. Together, we are reimagining what banking can be for our clients, colleagues and communities.\n\n\n*",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed",
+      "first_seen": "2026-12-11T01:33:42Z",
+      "work_mode": "On-site",
+      "work_mode_evidence": "description",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
     {
       "company": "RECRUITMENT PARTNERS INC.",
       "title": "Director of Revenue Operations",
@@ -867,7 +900,12 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "direct_url": "https://grnh.se/36jn8exe5us",
+      "work_arrangement": "On-site",
+      "duplicate_urls": [
+        "https://ca.indeed.com/viewjob?jk=bd65b8abb62cbef7"
+      ]
     },
     {
       "company": "Fuze HR Solutions Inc.",
@@ -1000,7 +1038,12 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "direct_url": "https://jobs.scotiabank.com/job/Toronto-Director%2C-Process-Excellence-ON-M5H-0B4/608872117/",
+      "work_arrangement": "On-site",
+      "duplicate_urls": [
+        "https://ca.indeed.com/viewjob?jk=83bdc36756a3aaef"
+      ]
     },
     {
       "company": "Raise",
@@ -5076,7 +5119,7 @@
       "emails": "talentmanagement@regionofwaterloo.ca",
       "ats": "Indeed",
       "first_seen": "2026-12-10T07:17:41Z",
-      "work_mode": "On-site",
+      "work_mode": "Hybrid",
       "work_mode_evidence": "description",
       "geo_category": "Ontario",
       "geo_label": "Ontario",
