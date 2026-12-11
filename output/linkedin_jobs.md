@@ -1,34 +1,56 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-11 14:07 UTC*
+*Last updated: 2026-12-11 14:59 UTC*
 
-**7 new role(s)** since last run · 11 total in last 1h
+**13 new role(s)** since last run · 22 total in last 1h
 
-### [Community Engagement Manager, Data Centres (Canada)](https://www.linkedin.com/jobs/view/4492170755/) — Anthropic
+### [Director, Enterprise Architecture](https://www.linkedin.com/jobs/view/4467783382/) — Brookfield
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Director of IT and Systems](https://www.linkedin.com/jobs/view/4501377251/) — Tayco
+- 📍 **Location:** Etobicoke, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Head of Data Analytics - Veeva Ostro](https://www.linkedin.com/jobs/view/4456215198/) — Veeva Systems
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Vice President, Technology Operations](https://www.linkedin.com/jobs/view/4495892868/) — VetStrategy
+- 📍 **Location:** Woodbridge, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Director, Finance](https://www.linkedin.com/jobs/view/4485324415/) — Brookfield
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Vice President, Investment Operations](https://www.linkedin.com/jobs/view/4498327050/) — Guardian Capital Group
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Director of FP&A](https://www.linkedin.com/jobs/view/4500154299/) — Avenir Talent Partners
+- 📍 **Location:** Scarborough, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Director, Commercial Finance](https://www.linkedin.com/jobs/view/4497886085/) — VetStrategy
+- 📍 **Location:** Woodbridge, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Director - Financial Information](https://www.linkedin.com/jobs/view/4492525518/) — Innergex
+- 📍 **Location:** Longueuil, Quebec, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Director, Operations & Special Projects](https://www.linkedin.com/jobs/view/4501345353/) — University of Toronto
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Executive Director, Enterprise Core Services](https://www.linkedin.com/jobs/view/4477123348/) — KPMG Canada
+- 📍 **Location:** Kamloops, British Columbia, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Chief Executive Officer, Acute Care Alberta](https://www.linkedin.com/jobs/view/4500118831/) — Canadian College of Health Leaders - Northwestern Ontario Chapter
 - 📍 **Location:** Alberta, Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [Director, Developer Success Engineering](https://www.linkedin.com/jobs/view/4492733270/) — Docker, Inc
-- 📍 **Location:** Canada
-- 💰 **Salary:** $218,750 - $375,000
-- 🕒 **Posted:** 2026-12-11
-
-### [Vice President, IT Solutions Delivery](https://www.linkedin.com/jobs/view/4412997298/) — Westland Insurance Group Ltd.
-- 📍 **Location:** Surrey, British Columbia, Canada
-- 💰 **Salary:** $200,000 to $230,000
-- 🕒 **Posted:** 2026-12-11
-
-### [Senior Director, FX Engineering](https://www.linkedin.com/jobs/view/4448573598/) — Scotiabank
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-11
-
-### [Director, Engineering](https://www.linkedin.com/jobs/view/4492526118/) — Scotiabank
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-11
-
-### [BIM Director](https://www.linkedin.com/jobs/view/4477112301/) — BPA
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-12-11
-
-### [Senior PMO Director](https://www.linkedin.com/jobs/view/4475447988/) — Appficiency Inc.
-- 📍 **Location:** Mississauga, Ontario, Canada
+### [Engineering Transportation Consulting - Director of Operations - Canada](https://www.linkedin.com/jobs/view/4491548282/) — Jacobs
+- 📍 **Location:** Ottawa, Ontario, Canada
 - 🕒 **Posted:** 2026-12-11
