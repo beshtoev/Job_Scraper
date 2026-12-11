@@ -1,25 +1,52 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-11 00:42 UTC*
+*Last updated: 2026-12-11 01:32 UTC*
 
-**5 new role(s)** since last run · 10 total in last 1h
+**12 new role(s)** since last run · 16 total in last 1h
 
-### [Senior Developer (Java/Python), VP / Montreal, QC (hybrid) // Développeur(euse) principal(e) (Java/Python), vice-président(e) / Montréal, QC (hybride)](https://www.linkedin.com/jobs/view/4499769554/) — Morgan Stanley
-- 📍 **Location:** Montreal, Quebec, Canada
+### [Director of Finance/ Directeur(trice) des finances](https://www.linkedin.com/jobs/view/4462092944/) — Western Alliance Logistics
+- 📍 **Location:** Kirkland, Quebec, Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [VP, Discretionary Platforms](https://www.linkedin.com/jobs/view/4499767688/) — CI Financial
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-10
+### [Managing Director (North America)](https://www.linkedin.com/jobs/view/4501006166/) — TAG Software Group
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-11
 
-### [Director, Data & Analytics](https://www.linkedin.com/jobs/view/4501068022/) — AMA - Alberta Motor Association
+### [Director of Revenue Operations](https://www.linkedin.com/jobs/view/4501067636/) — RECRUITMENT PARTNERS INC.
+- 📍 **Location:** Edmonton, Alberta, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Head of Real Estate Portfolio & Asset Management](https://www.linkedin.com/jobs/view/4498795577/) — Cooper Fitch
+- 📍 **Location:** Greater Toronto Area, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Infrastructure Operations Leader, AWS Infrastructure, Data Center InfraOps](https://www.linkedin.com/jobs/view/4501066817/) — Amazon Web Services (AWS)
+- 📍 **Location:** Airdrie, Alberta, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [SVP, Fund Accounting (Private Assets)](https://www.linkedin.com/jobs/view/4496308088/) — Kassen Recruitment
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-11
+
+### [Finance Director](https://www.linkedin.com/jobs/view/4499756795/) — Circle K
 - 📍 **Location:** Calgary, Alberta, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [Technical Director, Foundation & Platform – EA SPORTS NHL](https://www.linkedin.com/jobs/view/4498788682/) — EA SPORTS
-- 📍 **Location:** Vancouver, British Columbia, Canada
-- 💰 **Salary:** $141,400 - $204,400
+### [Director, Management Accounting](https://www.linkedin.com/jobs/view/4501045216/) — Agropur
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-10
 
-### [Vice President, Regulatory Management & Analytics](https://www.linkedin.com/jobs/view/4499782245/) — Metrolinx
+### [Interim Director Financial Planning & Analysis](https://www.linkedin.com/jobs/view/4499767593/) — LHH Knightsbridge
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Director, Data Analytics](https://www.linkedin.com/jobs/view/4498783883/) — Groupe Dynamite
+- 📍 **Location:** Mont-Royal, Quebec, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Director of Operations](https://www.linkedin.com/jobs/view/4499694546/) — Elder Care Transitions Inc.
 - 📍 **Location:** Greater Toronto Area, Canada
+- 🕒 **Posted:** 2026-12-10
+
+### [Senior Director of Operations](https://www.linkedin.com/jobs/view/4499771235/) — Lock Search Group
+- 📍 **Location:** Alberta, Canada
 - 🕒 **Posted:** 2026-12-10
