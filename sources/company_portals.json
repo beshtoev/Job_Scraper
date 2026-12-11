@@ -1526,9 +1526,9 @@
     {
       "company": "Deep Genomics",
       "archetype": "A",
-      "ats": "personio",
-      "slug": "deep",
-      "careers_url": "https://deep.jobs.personio.com/",
+      "ats": "lever",
+      "slug": "deepgenomics",
+      "careers_url": "https://jobs.lever.co/deepgenomics",
       "source": "seed:canadian-tech",
       "include": [],
       "exclude": [],
