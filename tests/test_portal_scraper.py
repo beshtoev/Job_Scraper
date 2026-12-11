@@ -542,3 +542,9 @@ def test_smartrecruiters_pages_past_first_100(monkeypatch):
     jobs = P.fetch_smartrecruiters({"company": "Acme", "ats": "smartrecruiters", "slug": "Acme"})
     assert len(jobs) == 230 and len({j["url"] for j in jobs}) == 230
     assert [re.search(r"offset=(\d+)", u).group(1) for u in urls] == ["0", "100", "200"]
+
+
+def test_parse_workday_myworkdaysite_url_with_locale():
+    import portal_scraper as P
+    assert P.parse_workday_url("https://wd3.myworkdaysite.com/en-US/recruiting/volarisgroup/Volaris") == ("volarisgroup", "wd3", "Volaris")
+    assert P.parse_workday_url("https://wd3.myworkdaysite.com/recruiting/mdlz/External") == ("mdlz", "wd3", "External")
