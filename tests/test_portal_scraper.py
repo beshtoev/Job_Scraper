@@ -548,3 +548,27 @@ def test_parse_workday_myworkdaysite_url_with_locale():
     import portal_scraper as P
     assert P.parse_workday_url("https://wd3.myworkdaysite.com/en-US/recruiting/volarisgroup/Volaris") == ("volarisgroup", "wd3", "Volaris")
     assert P.parse_workday_url("https://wd3.myworkdaysite.com/recruiting/mdlz/External") == ("mdlz", "wd3", "External")
+
+
+def test_breezy_board_reads_json_and_labels_canada(monkeypatch):
+    import portal_scraper as P
+    import scrape_jobs as S
+    feed = [
+        {"id": "a1", "name": "Director of Special Projects", "url": "https://acme.breezy.hr/p/a1-director",
+         "published_date": "2026-12-01T16:50:59Z", "department": "Ops",
+         "location": {"city": "Toronto", "state": {"id": "ON", "name": "Ontario"}, "country": {"id": "CA", "name": "Canada"},
+                      "is_remote": True, "remote_details": {"value": "hybrid"}}},
+        {"id": "b2", "name": "Data Engineer", "url": "https://acme.breezy.hr/p/b2-data",
+         "published_date": "2026-12-02T00:00:00Z",
+         "location": {"city": "Mbarara", "country": {"id": "UG", "name": "Uganda"}, "is_remote": False}},
+    ]
+    opened = []
+    monkeypatch.setattr(P, "http_json", lambda *a, **k: feed)
+    monkeypatch.setattr(P, "http_text", lambda url: opened.append(url) or
+                        '<script type="application/ld+json">{"description": "<p>Lead</p>", "datePosted": "2026-12-01"}</script>')
+    jobs = P.fetch_breezy({"company": "Acme", "ats": "breezy", "slug": "acme"})
+    assert [(j["title"], j["location"]) for j in jobs] == [
+        ("Director of Special Projects", "Toronto, ON, Canada"), ("Data Engineer", "Mbarara, Uganda")]
+    assert S.is_target_location(jobs[0]["location"]) and not S.is_target_location(jobs[1]["location"])
+    assert opened == ["https://acme.breezy.hr/p/a1-director"] and "Lead" in jobs[0]["description"]
+    assert jobs[0]["date_posted"] == "2026-12-01"

@@ -55,8 +55,8 @@
   ],
   "counts": {
     "companies": 425,
-    "pollable": 297,
-    "unresolved": 128
+    "pollable": 303,
+    "unresolved": 122
   },
   "companies": [
     {
@@ -3736,9 +3736,9 @@
     {
       "company": "Raisingthevillage",
       "archetype": "D",
-      "ats": "",
-      "slug": "",
-      "careers_url": "https://raisingthevillage.breezy.hr/p/53078a4c7af001-director-of-program-research-and-innovation",
+      "ats": "breezy",
+      "slug": "raisingthevillage",
+      "careers_url": "https://raisingthevillage.breezy.hr/",
       "source": "browser-history",
       "include": [],
       "exclude": [],
