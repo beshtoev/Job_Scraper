@@ -4087,15 +4087,15 @@
     {
       "company": "SpaceX",
       "archetype": "S",
-      "ats": "",
-      "slug": "",
-      "careers_url": "",
+      "ats": "greenhouse",
+      "slug": "spacex",
+      "careers_url": "https://job-boards.greenhouse.io/spacex",
       "source": "seed:frontier",
       "include": [],
       "exclude": [],
       "searches": [],
-      "enabled": false,
-      "resolution_status": "unresolved"
+      "enabled": true,
+      "resolution_status": "resolved"
     },
     {
       "company": "SQUIRE",
@@ -4783,8 +4783,9 @@
       "include": [],
       "exclude": [],
       "searches": [],
-      "enabled": true,
-      "resolution_status": "resolved"
+      "enabled": false,
+      "resolution_status": "merged",
+      "note": "2026-11-30: greenhouse board 'xai' gone; x.ai/careers redirects to spacex.com/careers?programs=SpaceXSI. xAI roles are on the SpaceX Greenhouse board, swept by the SpaceX entry."
     },
     {
       "company": "Xsolla",
