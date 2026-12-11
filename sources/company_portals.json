@@ -2904,9 +2904,9 @@
     {
       "company": "Maple",
       "archetype": "A",
-      "ats": "ashby",
-      "slug": "maple",
-      "careers_url": "https://jobs.ashbyhq.com/maple",
+      "ats": "lever",
+      "slug": "getmaple",
+      "careers_url": "https://jobs.lever.co/getmaple",
       "source": "seed:canadian-tech",
       "include": [],
       "exclude": [],
