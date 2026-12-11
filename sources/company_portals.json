@@ -2592,9 +2592,9 @@
     {
       "company": "K2Services",
       "archetype": "D",
-      "ats": "workday",
-      "slug": "",
-      "careers_url": "https://k2services.wd503.myworkdayjobs.com/Opensity",
+      "ats": "jazzhr",
+      "slug": "k2services",
+      "careers_url": "https://k2services.applytojob.com/apply/",
       "source": "browser-history",
       "include": [],
       "exclude": [],
