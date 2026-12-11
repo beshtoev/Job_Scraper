@@ -1,19 +1,12 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-11 04:19 UTC*
+*Last updated: 2026-12-11 05:27 UTC*
 
-**3 new role(s)** since last run · 5 total in last 1h
+**2 new role(s)** since last run · 6 total in last 1h
 
-### [Associate Director, Data Strategy & Execution](https://www.linkedin.com/jobs/view/4501099342/) — RBC
-- 📍 **Location:** Bedford, Nova Scotia, Canada
-- 💰 **Salary:** $110,000.00 - $140,000.00
+### [Director, Innovations & Strategic Development / Directeur ou directrice de Innovations et développement stratégique](https://www.linkedin.com/jobs/view/4500107096/) — Jobgether
+- 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [Associate Director, Data Strategy & Execution](https://www.linkedin.com/jobs/view/4501092588/) — RBC
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $110,000.00 - $140,000.00
-- 🕒 **Posted:** 2026-12-11
-
-### [Senior Director, Financial and Actuarial Services, U.S. Dealer Services](https://www.linkedin.com/jobs/view/4501089631/) — iA Financial Group (Industrial Alliance)
-- 📍 **Location:** Quebec, Canada
-- 💰 **Salary:** $191,000 to $241,000 per year
+### [Director Real Property](https://www.linkedin.com/jobs/view/4497592158/) — Government of Nunavut
+- 📍 **Location:** Iqaluit, Nunavut, Canada
 - 🕒 **Posted:** 2026-12-11
