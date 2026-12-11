@@ -1,6 +1,115 @@
 {
-  "updated_at": "2026-12-11 20:46 UTC",
+  "updated_at": "2026-12-11 20:55 UTC",
   "jobs": [
+    {
+      "company": "Scotiabank",
+      "title": "Director, Global Fraud Technology - Service Reliability & Production Engineering",
+      "location": "Toronto, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010352258633",
+      "date_posted": "2026-12-11",
+      "description": "Build, lead, and develop high-performing operational support, SRE, platform engineering, and reliability teams spanning FTE and managed services resources…",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-11T20:55:23Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
+      "geo_city": "Toronto",
+      "geo_province": "ON",
+      "geo_lat": 43.6532,
+      "geo_lon": -79.3832,
+      "geo_distance_km": 6.1,
+      "geo_rank": 61,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "Versapay",
+      "title": "Director of Product Management, Payments Gateway",
+      "location": "Remote, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010352186012",
+      "date_posted": "2026-12-11",
+      "description": "You have led the evaluation, selection, and certification of processors, acquirers, or networks, and informed commercial negotiations alongside business…",
+      "salary": "$200k–$230k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "work_arrangement": "Remote in-state eligible",
+      "first_seen": "2026-12-11T20:55:23Z",
+      "work_mode": "Remote",
+      "work_mode_evidence": "title/location",
+      "geo_category": "Canada Remote",
+      "geo_label": "Canada Remote (Canada-wide)",
+      "geo_city": "",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 399999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "only country stated",
+      "geo_version": 1
+    },
+    {
+      "company": "Tamir Foundation",
+      "title": "Director Human Resources & Administration",
+      "location": "Ottawa, Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010352328930",
+      "date_posted": "2026-12-11",
+      "description": "The HRAD leads the HR team through the full cycle of Talent Management activities (recruitment, selection, onboarding, training, development, engagement/…",
+      "salary": "$108k–$112k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-11T20:55:23Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Ontario",
+      "geo_label": "Ontario",
+      "geo_city": "Ottawa",
+      "geo_province": "ON",
+      "geo_lat": 45.4215,
+      "geo_lon": -75.6972,
+      "geo_distance_km": 349.5,
+      "geo_rank": 203495,
+      "geo_source": "posting-city",
+      "geo_confidence": "medium",
+      "geo_detail": "",
+      "geo_version": 1
+    },
+    {
+      "company": "McCain Foods Limited",
+      "title": "Director, Supplier, Co-Manufacturing and Distribution Quality",
+      "location": "Canada",
+      "url": "https://www.glassdoor.ca/job-listing/j?jl=1010352313158",
+      "date_posted": "2026-12-11",
+      "description": "Bachelor’s degree in Food Science, Microbiology, Engineering, Quality Management, or a related discipline required; advanced degree preferred.",
+      "salary": "$146k–$195k/yr",
+      "salary_source": "employer",
+      "salary_currency": "CAD",
+      "ats": "Glassdoor",
+      "first_seen": "2026-12-11T20:55:23Z",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Canada (unspecified)",
+      "geo_label": "Canada (unspecified)",
+      "geo_city": "",
+      "geo_province": "",
+      "geo_lat": null,
+      "geo_lon": null,
+      "geo_distance_km": null,
+      "geo_rank": 599999,
+      "geo_source": "inferred",
+      "geo_confidence": "low",
+      "geo_detail": "only country stated",
+      "geo_version": 1
+    },
     {
       "company": "Sooke School District 62",
       "title": "Director, Information Management and Information Technology",
@@ -183,7 +292,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010352257861"
+      ]
     },
     {
       "company": "Sodexo",
@@ -194,7 +306,7 @@
       "company_url": "https://ca.indeed.com/cmp/Sodexo",
       "date_posted": "2026-12-11",
       "description": "**Company Description** **Grow your career with a company that shares your passion! Sodexo** has an exciting opportunity to join our team as our next **Senior Director, Enterprise Strategy \\& Transformation.**\n\n**Salary range: $140,000 \\-170,000 CAD**\n\n\nAt Sodexo, we believe that every role contributes to a better day for those we serve. Our teams drive innovation, efficiency, and excellence across all areas of our business \\- from strategic planning and operations to people\\-focused support functions. Together, we create the foundation that empowers our frontline teams to deliver outstanding service and value to our clients, customers, and communities.\n\n\nOur purpose is to create a better everyday for everyone to build a better life for all. As the global leader in services that improve the Quality of Life, we operate in 55 countries, serving over 100 million consumers each day through our unique combination of On\\-Site Food and FM Services, Benefits \\& Rewards Services and Personal \\& Home Services.\n\n **Job Description** **How You'll Make an Impact**\n\n* **Lead Strategic Planning:** Drive Sodexo Canada's strategic planning process, partnering with the CEO, Country Leadership Team, and North American strategy function to identify growth opportunities, establish priorities, and develop actionable business strategies.\n* **Drive Strategy Execution:** Translate strategic priorities into measurable initiatives across commercial, operational, technology, and organizational functions. Establish clear objectives, milestones, and performance indicators to monitor progress and deliver results.\n* **Lead Enterprise Transformation:** Oversee and coordinate key transformation initiatives across Canadian business segments and functions, ensuring alignment with national, North American, and global priorities.\n* **Champion Change Management:** Lead the design and implementation of transformation initiatives, engaging stakeholders, supporting organizational readiness, and driving adoption of new processes, capabilities, and ways of working.\n* **Identify Growth Opportunities:** Analyze market dynamics, competitive trends, and emerging opportunities to inform strategic decisions, evaluate potential partnerships and acquisitions, and identify scalable business solutions.\n* **Strengthen Business Performance:** Partner with Finance and business leaders to establish performance measures, track financial and operational outcomes, and ensure strategic initiatives deliver measurable business value.\n* **Influence Executive Decision\\-Making:** Provide strategic insights, recommendations, and business cases to senior leadership, facilitating informed decisions and alignment across the organization.\n\n **Qualifications** **What You'll Need to Succeed**\n\n* University degree in Business, Strategy, Finance, or a related field, or an equivalent combination of education and experience.\n* Significant experience in corporate strategy, strategic planning, business transformation, and strategy execution within a complex organization.\n* Demonstrated ability to lead enterprise\\-wide initiatives and influence senior executives across multiple business functions.\n* Strong understanding of market intelligence, competitive analysis, business development, and strategic growth opportunities.\n* Experience evaluating strategic partnerships, potential acquisitions, and opportunities to expand business capabilities.\n* Advanced analytical and financial modelling skills, with the ability to develop compelling business cases and translate complex information into actionable recommendations.\n* Proven experience establishing performance indicators, measuring business outcomes, and overseeing strategic initiatives.\n* Strong project and program governance capabilities, with experience managing competing priorities and cross\\-functional dependencies.\n* Exceptional communication, presentation, and stakeholder engagement skills, with the ability to influence and collaborate effectively at the executive level.\n* Strong business acumen, sound judgment, and the ability to navigate ambiguity while driving decisions and accountability.\n* Demonstrated ability to lead organizational change, engage stakeholders, and support the successful adoption of transformation initiatives.\n* Experience working within a complex, matrixed organization and collaborating with regional or global leadership teams.\n\n  \n\n**Additional Information** **What Makes Sodexo Different:**\n\n\nWorking with Sodexo is more than a job; it’s a chance to be part of something greater because we believe our everyday actions have a big impact. You **belong** in a company that allows you to **act** with purpose and **thrive** in your own way. In addition, we offer:\n\n* Flexible work environment\n* Competitive compensation \\& great employee benefits\n* Training and development programs\n* Countless opportunities for growth\n* Corporate responsibility \\& sustainability\n* An award\\-winning employer for Sustainability, Diversity \\& Inclusion, Corporate Social Responsibility, and much more. View Sodexo’s latest awards here\n* And so much more!\n\n\nSodexo is committed to Employment Equity and Diversity. We do not discriminate against any employee or applicant for employment because of national origin, race, religion, ethnic group, age, disability, gender, sexual preference, sexual or gender identity, status as a veteran or any other federal, provincial or local protected class.\n\n\nWe welcome and encourage applications from people with disabilities. Accommodation is available on request from candidates taking part in all aspects of the selection process.\n\n\nSodexo is committed to providing a safe and healthy working environment for our team members, customers, clients, contractors, business partners, guests, and members of the public with whom we regularly interact. We require that all new hires in hospitals, long term care facilities, and senior homes to be fully vaccinated against COVID\\-19 and may require any ot",
-      "salary": "",
+      "salary": "$140k–$170k/yr",
       "salary_source": "",
       "salary_currency": "",
       "job_type": "fulltime",
@@ -216,7 +328,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010352202221"
+      ]
     },
     {
       "company": "Unknown",
@@ -270,7 +385,9 @@
       "ats": "Indeed",
       "first_seen": "2026-12-11T19:42:21Z",
       "duplicate_urls": [
-        "https://ca.indeed.com/viewjob?jk=dbb9feef9f932f5f"
+        "https://ca.indeed.com/viewjob?jk=dbb9feef9f932f5f",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010352249575",
+        "https://www.glassdoor.ca/job-listing/j?jl=1010352278843"
       ],
       "work_mode": "Hybrid",
       "work_mode_evidence": "description",
@@ -374,7 +491,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010352291649"
+      ]
     },
     {
       "company": "ZenaTech Inc.",
@@ -584,16 +704,16 @@
       "salary_currency": "CAD",
       "ats": "Glassdoor",
       "first_seen": "2026-12-11T18:27:25Z",
-      "work_mode": "Remote",
-      "work_mode_evidence": "title/location",
-      "geo_category": "Canada Remote",
-      "geo_label": "Canada Remote (ON)",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
       "geo_city": "Toronto",
       "geo_province": "ON",
       "geo_lat": 43.6532,
       "geo_lon": -79.3832,
       "geo_distance_km": 6.1,
-      "geo_rank": 300061,
+      "geo_rank": 61,
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
@@ -1814,7 +1934,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010351695124"
+      ]
     },
     {
       "company": "Husky Technologies",
@@ -4774,7 +4897,7 @@
       "location": "Canada",
       "url": "https://www.linkedin.com/jobs/view/4501059013/",
       "date_posted": "2026-12-10",
-      "salary": "",
+      "salary": "$165k–$190k/yr",
       "ats": "LinkedIn",
       "description": "Are you ready to embark on a career that truly affects people around the world? Trulioo invites you to be a catalyst for change in the dynamic realm of digital identity verification. As the global front-runner in our industry, we are redefining how businesses grow, innovate and comply online.\n\nPicture yourself at the forefront of innovation, contributing to our award-winning platform that enables organizations worldwide to quickly onboard customers, optimize costs and combat fraud. Fueled by Silicon Valley support, Trulioo stands as the trusted platform that can verify more than 5 billion people and 700 million business entities spanning 195 countries.\n\nBut Trulioo is more than a tech company. We are a united force of dedicated experts committed to establishing trust online - and we’re proud to be recognized as a BC Top Employer for the second consecutive year\n, reflecting our commitment to an inclusive, collaborative, and people-first workplace.\n\nHeadquartered in Vancouver and with strategic hubs in San Diego and Dublin, we foster a culture of collaboration and open communication. Our offices support a hybrid model and staff typically work three days per week at a hub location. Join us where excitement meets innovation and contribute to a world where trust and technology unite.\n\nWhat We Offer\n\nComprehensive Benefits: We provide a robust benefits package for full-time, permanent employees, including health, dental, and vision coverage, retirement plans with company match, paid time off, parental leave, and an annual education & training stipend (equivalent to $1,000 in local currency). Specific benefits may vary by location and will be discussed further during the interview process.\nFlexible Hybrid Working Environment: Our offices are designed to support both collaboration and flexibility. Enjoy weekly lunches, quality coffee, and regular social events. Many locations also feature parent rooms, on-site gyms, comfortable lounges, and adaptable workstations to support your comfort and productivity.\nWellness: We care about your well-being. Team members have access to wellness workshops and events, as well as a complimentary Headspace subscription to help you stay focused, grounded, and energized.\nEmployee Resource Groups: Belonging is an important part of doing your best work. Our ERGs provide an inclusive space, support and community for employees of diverse backgrounds and allies. We host informative, fun sessions and celebrations that are often open to the entire organization.\n\nDirector,Demand Generation\n\nTrulioo is hiring a demand generation leader to own net new pipeline for mid-market and enterprise accounts, with a real account-based motion built in from the start. This is an integrated role. You’ll run webinar, email, paid, website, and event channels as one connected engine, and you’re measured on the pipeline that comes out of it, not the campaigns you shipped along the way. The funnel target itself will be set when you start, but from there it’s yours to track and defend alongside sales, with a genuine seat at the table on how it gets hit. You’ll report to the Head of Marketing, and you’ll have real strategic input into the acquisition approach rather than a brief handed down to execute.\n\nEnterprise deals here come with real buying committees and multi-stakeholder cycles. Mid-market moves faster and more single-threaded. You’ll need to run both well, and know the difference matters. You’ll partner closely with product marketing and our content team on messaging and assets, manage our external paid digital acquisition agency, and own the events team, with a clear mandate to turn it into a pipeline-accountable function instead of a logistics operation. SDRs sit in the revenue org, so building a tight, daily working relationship with that team is part of the job, even without a reporting line between you.\n\nYou’re data-driven by instinct. You kill what isn’t working rather than let it run on inertia, and you bring real strength in attribution and lead scoring, the kind of ops fluency that means you’re not waiting on someone else’s model to know where you stand.\n\nWhat You’ll Own\n\nIntegrated demand generation and ABM strategy and execution across webinar, email, paid, website, and event channels, for net new mid-market and enterprise acquisition.\nThe acquisition funnel target, co-owned and tracked daily with sales.\nAttribution and lead scoring, built and maintained in partnership with marketing ops.\nThe events team, with a mandate to make it a pipeline-accountable function across net new and, with Lifecycle, expansion-focused events.\nThe external paid digital acquisition agency relationship and its performance.\nMessaging, assets, and ICP definition, in partnership with product marketing and content.\nThe day-to-day relationship with SDR leadership, converting demand into qualified pipeline.\nProgram and channel decisions, including when to cut something that isn’t earning its spend.\nAI-enabled workflows across campaigns, targeting, and personalization.\nWeekly and monthly reporting on acquisition pipeline performance.\n\nWhat You Bring\n\nAt minimum 8 years in B2B SaaS demand generation or growth marketing, selling specifically into mid-market and enterprise accounts,including 3+ years leading teams or programs. Self-serve or SMB motion alone won’t translate here.\nA track record of building a demand gen and ABM strategy from the ground up, including account selection, segmentation, and investment prioritization, not just executing against an existing playbook.\nExperience coaching and developing team members, including giving regular feedback and helping them grow in their roles\nExperience co-owning a pipeline or revenue number with sales, including the strategic tradeoffs that come with it.\nComfort operating in both enterprise buying committees and faster-moving mid-market cycles, with a clear point of view on running each differently.\nHands-on fluency building and defending attribution and lead-scoring models, plus working knowledge of Marketo and Salesforce.\nExperience managing an agency relationship with real performance accountability.\nA demonstrated use of AI that drove a growth outcome, a workflow, a test, or a targeting model you built or directed, with results to show.\nStrong cross-functional operating skill with sales, product marketing, content, and marketing ops.\n\nNice to have\n\nBackground in fintech, identity, compliance, or another regulated B2B category.\nDirect experience with an ABM platform, Demandbase, 6sense, or comparable.\nExperience with GTM engineering tools like Clay, or building no-code automations that connect CRM, enrichment, and outbound systems.\n\nThriving at Trulioo\n\nAt Trulioo, you’re not just an employee. You’re a valued member of our Trulicrew on a journey of professional and personal growth with a world-class organization. With Trulioo, you have the power to revolutionize the intersection of technology, digital trust and online identity to open the global economy to everyone. Together, we can shape the digital future.\n\nWe’re on the lookout for exceptional people to empower with trust, autonomy and the freedom to cultivate their potential. Your curiosity, meticulous attention to detail and passion to contribute are highly valued. If that resonates with you, apply today to become a part of our team. Join us in shaping a future where your career isn’t just a journey but also a boundless exploration into the possibilities of technology and digital identity verification.\n\nGet an inside look at life at Trulioo by following us on LinkedIn, or learn more about us at www.trulioo.com\n\nIf you don’t see yourself fully reflected in every job requirement listed on the posting above, we still encourage you to reach out and apply. Research has shown that minorities and underrepresented groups often only apply when they feel 100% qualified. We are committed to creating a more equitable, inclusive and diverse company and we strongly encourage applicants of all genders, ages, ethnicities, cultures, abilities, sexual orientations, and life experiences to apply.\n\nTrulioo welcomes applications from people with disabilities. Support is available upon request for candidates taking part in all aspects of the selection process. Finally, we know from time-to-time emergencies happen and you may need to reschedule an interview - we understand and encourage you to be in communication without worrying about losing the opportunity or your credibility.\n\nPrivacy Notice\n\nAs part of our job application process, Trulioo collects, processes, and discloses personal data for the purpose of identifying suitable candidates for our job openings. For more detail, please visit Trulioo’s Website Privacy Policy in the section “When you apply for a job”.\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nSoftware Development",
       "first_seen": "2026-12-10T22:32:43Z",
@@ -4791,7 +4914,10 @@
       "geo_source": "inferred",
       "geo_confidence": "low",
       "geo_detail": "only country stated",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010351049536"
+      ]
     },
     {
       "company": "Semex",
@@ -10744,16 +10870,16 @@
       "salary_currency": "CAD",
       "ats": "Glassdoor",
       "first_seen": "2026-12-09T23:14:41Z",
-      "work_mode": "Remote",
-      "work_mode_evidence": "title/location",
-      "geo_category": "Canada Remote",
-      "geo_label": "Canada Remote (ON)",
+      "work_mode": "",
+      "work_mode_evidence": "",
+      "geo_category": "Toronto",
+      "geo_label": "Toronto",
       "geo_city": "Toronto",
       "geo_province": "ON",
       "geo_lat": 43.6532,
       "geo_lon": -79.3832,
       "geo_distance_km": 6.1,
-      "geo_rank": 300061,
+      "geo_rank": 61,
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
@@ -23402,7 +23528,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010352191430"
+      ]
     },
     {
       "company": "Paradigm Consulting",
@@ -23429,7 +23558,10 @@
       "geo_source": "posting-city",
       "geo_confidence": "medium",
       "geo_detail": "",
-      "geo_version": 1
+      "geo_version": 1,
+      "duplicate_urls": [
+        "https://www.glassdoor.ca/job-listing/j?jl=1010352191429"
+      ]
     },
     {
       "company": "Burson",
@@ -177295,60 +177427,6 @@
       "geo_confidence": "low",
       "geo_detail": "only country stated",
       "geo_version": 1
-    },
-    {
-      "company": "PAA Advisory | Conseils",
-      "title": "Director, Financial Services and Technology",
-      "location": "Ottawa, Ontario, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4489030480/",
-      "date_posted": "2026-11-11",
-      "salary": "",
-      "ats": "LinkedIn",
-      "description": "PAA Advisory | Conseils’ Financial Services and Technology\nteam is hiring at the Director\nlevel to support its government relations\nand public policy work\n. The Financial Services and Technology team works with clients across the financial services and technology ecosystems including card networks, payment processors, fintechs, financial institutions, leading industry associations, telecommunications, and technology sectors to support their government relations and policy objectives in Canada.\n\nThis is an exciting opportunity for someone with public policy experience to work closely with many of the leading financial services and technology companies in Canada on payments system modernization, open banking, consumer protection, privacy, competition, artificial intelligence (AI), digital innovation, among other areas.\n\nQualifications \n\nCandidates wishing to be considered should have the following:\nat least 10 years of relevant experience on Parliament Hill, or at an industry association, think-tank, or consulting setting relevant to technology sector policy; or an equivalent combination of experience and relevant advanced studies at the graduate level;\na very high degree of familiarity with the public policy and government decision-making processes, institutions, and governance frameworks, as well as the stakeholder ecosystem;\nstrategic approach and demonstrated knowledge and experience providing written and/or verbal briefings to organizational leaders;\ncompleted an undergraduate degree in a relevant field such as political science, public policy, finance, business etc.; graduate studies not required but would be an asset;\nexperience and capacity in communicating technical information and industry jargon in plain language for a broader political audience;\nbilingualism in both English and French would be a very strong asset.\n\nAs a member of our team, you will be primarily based in Ottawa and responsible for providing day-to-day support and advice clients and to other Advisors, Client Directors and Managing Directors supporting the firm’s clients in several ways, including:\n\nmanaging client files, priorities and deadlines;\nhelping coordinate firm priorities and strategies;\ndrafting presentation materials, advocacy documents and communications materials for internal and external audiences;\ndrafting reports, public policy studies and political analysis (in conjunction with your colleagues) that can serve as a foundation for advising clients;\nproviding ongoing, real-time advice and insight to leaders of client organizations and having day-to-day responsibility for managing the government and regulatory affairs needs of clients;\nengaging in advocacy activities – including but not limited to lobbying – focused on Designated Public Office Holders, other public officials, and relevant stakeholders;\nbuilding and maintaining relationships with relevant stakeholders, think tanks and trade associations in relevant sectors;\nmonitoring, gathering information and analyzing public policy relevant to a client’s issues;\nmonitoring and reporting on the activities and proceedings of the House of Commons and Senate, including Question Period and Committees;\nmonitoring and reporting on the activities and proceedings of certain Provincial Legislatures as required;\nundertaking research and providing analysis on stakeholder groups, media coverage, government decisionmakers, regulatory and legislative processes.\n\nThis is a full-time position primarily based in Ottawa. The selected candidate must have the ability to register to lobby at the federal level with the Commissioner of Lobbying.\n\nPAA Advisory | Conseils offers its employees competitive overall compensation and a range of benefits, including:\ncompetitive salary and performance-based progression;\ngroup medical and dental benefits;\naccess to an employee assistance program;\npaid vacation and hybrid work environment;\nwork-life balance measures; and\ntraining and professional development opportunities.\n\nThe current annual salary range for this position is between $110k and $150k CAD, depending on experience.\n\nApplications will be reviewed on a rolling basis until the position is filled.\n\nOur Commitment to Equity, Diversity, and Inclusion\n\nAt PAA Advisory | Conseils, we value and seek to actively involve the full range of what makes people unique in order to create a strong and innovative organization guided by the values of integrity, industriousness, empathy, humility, and initiative.\nWe strongly encourage applications from Indigenous peoples, people of colour, people with disabilities, people from all gender and sexually diverse communities, and people with intersectional identities.\n\nPAA Advisory | Conseils is also committed to providing accommodations throughout the interview and employment process. If you require an accommodation, we will work with you to meet your needs.\n\nClick here\nto apply today! \n\nThank you for your interest in PAA Advisory | Conseils. Only candidates selected for an interview will be contacted.\n\nShow more\n\nShow less\n\nSeniority level\n\nDirector\n\nEmployment type\n\nFull-time\n\nIndustries\n\nPublic Relations and Communications Services",
-      "first_seen": "2026-11-11T20:47:25Z",
-      "work_mode": "Hybrid",
-      "work_mode_evidence": "description",
-      "geo_category": "Ontario",
-      "geo_label": "Ontario",
-      "geo_city": "Ottawa",
-      "geo_province": "ON",
-      "geo_lat": 45.4215,
-      "geo_lon": -75.6972,
-      "geo_distance_km": 349.5,
-      "geo_rank": 203495,
-      "geo_source": "posting-city",
-      "geo_confidence": "medium",
-      "geo_detail": "",
-      "geo_version": 1
-    },
-    {
-      "company": "Osborne Financial Search",
-      "title": "Director of Finance",
-      "location": "Mississauga, Ontario, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4489044040/",
-      "date_posted": "2026-11-11",
-      "salary": "",
-      "ats": "LinkedIn",
-      "description": "Director of Finance | Building Products Manufacturer | Mississauga, ON (On-site)\n\nOsborne Financial Search is pleased to be partnering with a privately owned, fast-growing building products manufacturer to recruit a Director of Finance.\n\nThe Company\n\nOur client designs and manufactures patented, engineered building products for basement finishing, home renovation, new construction and structural repair. Its products include market-leading brands sold to homeowners, contractors and builders through major home-improvement retailers across Canada and the United States. Its head office and manufacturing are in Mississauga.\nThe business is in a strong growth phase. It aims to double in size over the next five years, and U.S. sales recently passed Canadian sales for the first time. It is investing heavily in automation and vertical integration, and it is actively exploring acquisitions. It is Great Place To Work® Certified.\n\nThe Opportunity\n\nThe Director of Finance will lead the finance function, sit on the leadership team and report directly to the Managing Director. The owners want to hand over day-to-day financial oversight, and this is a newly dedicated leadership role with full ownership of finance. The Managing Director is looking for a true right-hand partner: someone who will challenge assumptions, bring financial discipline to growth decisions and help steer the business. The role is also part of the company’s longer-term succession planning for senior leadership.\n\nKey Responsibilities\n\nFinance Leadership & Team Development\nLead all aspects of the finance function, including accounting, reporting, planning, cash management and financial governance.\nLead a team of two direct reports and assess whether the function’s structure and capability will support continued growth.\nServe as a trusted financial advisor to the Managing Director and shareholders.\n\nFinancial Reporting & Governance\nOversee accurate, timely monthly reporting for the Canadian and U.S. entities, including consolidated results.\nPrepare the monthly shareholder reporting package and support board-level reporting.\nLead the year-end close and audit, and maintain sound accounting policies and internal controls.\nCoordinate tax compliance and planning with external advisors across Canada and the U.S.\n\nCosting, Planning & Decision Support\nDevelop product costing, cost-per-unit and margin analysis in partnership with plant and operations leadership.\nBuild profitability reporting by product, customer, channel and region to support pricing and commercial decisions.\nLead the annual budget, a rolling 12-month forecast that integrates cash flow and covenant compliance, and longer-range planning.\nBuild business cases for key decisions and evaluate capital investment in equipment, automation and capacity.\n\nBanking, Cash & Risk\nLead cash-flow planning and working capital management and, over time, take on responsibility for the lender relationships.\nManage foreign exchange exposure and oversee the insurance program.\n\nReporting, Systems & Automation\nEnhance the KPIs and Power BI dashboards built on Business Central.\nWork with IT to further automate finance processes and build AI fluency across the finance team, while keeping strong controls in place.\n\nM&A & Strategic Initiatives\nSupport acquisitions through financial modelling, due diligence and valuation analysis.\nLead the financial integration of acquired businesses, covering reporting, systems, processes and controls.\n\nThe Ideal Candidate\n\nCPA designation, with progressive finance experience in manufacturing and currently in a senior finance leadership role.\nHands-on expertise in costing, manufacturing economics, budgeting, forecasting and management reporting.\nExperience in an owner-managed or entrepreneurial environment, working closely with engaged, financially sophisticated owners and a lean team.\nM&A and integration experience is a strong asset.\nA motivated, competitive, forward-looking leader who wants to help build something: confident enough to challenge, willing to roll up their sleeves, and ready to grow into broader leadership responsibilities over time.\n\nThis is a full-time, on-site role based in Mississauga.\n\nTo learn more in confidence, please apply through LinkedIn\n\nShow more\n\nShow less\n\nSeniority level\n\nExecutive\n\nEmployment type\n\nFull-time\n\nIndustries\n\nStaffing and Recruiting",
-      "first_seen": "2026-11-11T20:20:27Z",
-      "work_mode": "On-site",
-      "work_mode_evidence": "description",
-      "geo_category": "GTA",
-      "geo_label": "GTA",
-      "geo_city": "Mississauga",
-      "geo_province": "ON",
-      "geo_lat": 43.589,
-      "geo_lon": -79.6441,
-      "geo_distance_km": 23.9,
-      "geo_rank": 100239,
-      "geo_source": "posting-city",
-      "geo_confidence": "medium",
-      "geo_detail": "",
-      "geo_version": 1,
-      "duplicate_urls": [
-        "https://www.linkedin.com/jobs/view/4494735216/"
-      ]
     }
-  ],
-  "total": 5959
+  ]
 }
