@@ -1,21 +1,15 @@
 # 🟦 Indeed — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-11 10:20 UTC*
+*Last updated: 2026-12-11 12:40 UTC*
 
-**3 new role(s)** since last run · 29 total in last 24h
+**2 new role(s)** since last run · 30 total in last 24h
 
-### [Vice President, AI Accelerator](https://ca.indeed.com/viewjob?jk=16f1ffb8dd7ec62c) — Mackenzie Investments
-- 📍 **Location:** Greater Toronto Area, ON, CA
+### [Director, Publishing](https://ca.indeed.com/viewjob?jk=6214392e40e85481) — The Royal Conservatory
+- 📍 **Location:** Toronto, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-10
+- 🕒 **Posted:** 2026-12-11
 
-### [Director, Supply Chain](https://ca.indeed.com/viewjob?jk=f7d4015ef3df5b07) — SEMEX
-- 📍 **Location:** Guelph, ON, CA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-10
-
-### [Managing Director, Global Capital Development](https://ca.indeed.com/viewjob?jk=e046ad74d4356f7c) — TMX GROUP
+### [Managing Director, Global Capital Development](https://ca.indeed.com/viewjob?jk=b94ad42b79381471) — TMX GROUP
 - 📍 **Location:** Toronto, ON, CA
 - **Work mode:** On-site
 - **Job type:** fulltime
