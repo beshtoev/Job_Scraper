@@ -1,24 +1,26 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-12 11:51 UTC*
+*Last updated: 2026-12-12 12:14 UTC*
 
-**4 new role(s)** since last run · 5 total in last 1h
+**5 new role(s)** since last run · 7 total in last 1h
 
-### [Technology Lead, Financing and Securitization, Senior Vice President](https://www.linkedin.com/jobs/view/4500578078/) — Citi
-- 📍 **Location:** Mississauga, Ontario, Canada
-- 💰 **Salary:** $145,100.00 - $217,700.00
-- 🕒 **Posted:** 2026-12-12
-
-### [Director, Paid Media](https://www.linkedin.com/jobs/view/4474832656/) — Clarity (formerly Hiive)
+### [Director, Consulting Services - Consumer Services](https://www.linkedin.com/jobs/view/4493265271/) — CGI
 - 📍 **Location:** Vancouver, British Columbia, Canada
-- 💰 **Salary:** $200,000-$240,000
+- 💰 **Salary:** $110,000–$210,000
 - 🕒 **Posted:** 2026-12-12
 
-### [Chief Architect & Design Authority](https://www.linkedin.com/jobs/view/4492939918/) — NTT DATA North America
-- 📍 **Location:** Fraser Valley, British Columbia, Canada
-- 💰 **Salary:** $173,828 - $231,700
+### [Director, Global Accounting](https://www.linkedin.com/jobs/view/4492870468/) — Equinox Gold Corp.
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 💰 **Salary:** $213,900.00 to $267,400.00
 - 🕒 **Posted:** 2026-12-12
 
-### [Director, Spare Parts Operations (Global)](https://www.linkedin.com/jobs/view/4500573198/) — Husky Technologies
-- 📍 **Location:** Bolton, Ontario, Canada
-- 💰 **Salary:** $165,000.00 - $200,000.00
+### [Associate Director Quantity Surveyor](https://www.linkedin.com/jobs/view/4485300420/) — Mace
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 🕒 **Posted:** 2026-12-12
+
+### [Director of Revenue](https://www.linkedin.com/jobs/view/4484991394/) — Andaz
+- 📍 **Location:** Ottawa, Ontario, Canada
+- 🕒 **Posted:** 2026-12-12
+
+### [Director, Sales and Service Canada](https://www.linkedin.com/jobs/view/4449886166/) — Radiometer
+- 📍 **Location:** London, Ontario, Canada
 - 🕒 **Posted:** 2026-12-12
