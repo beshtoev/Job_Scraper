@@ -1,38 +1,49 @@
 # 🟩 Glassdoor — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-11 23:46 UTC*
+*Last updated: 2026-12-12 00:53 UTC*
 
-**7 new role(s)** since last run · 116 total in last 24h
+**10 new role(s)** since last run · 66 total in last 24h
 
-### [Head of Operations & Delivery](https://www.glassdoor.ca/job-listing/j?jl=1010352378374) — TrueInsight
-- 📍 **Location:** Remote, Canada
-- 💰 **Salary:** $1700–$2000/mo
-- **Work mode:** Remote in-state eligible
+### [Director, Commercial Beef Operations](https://www.glassdoor.ca/job-listing/j?jl=1010350947013) — Semex
+- 📍 **Location:** Guelph, Canada
+- 💰 **Salary:** $120k/yr
 - 🕒 **Posted:** 2026-12-11
 
-### [Chief Financial Officer (CFO)](https://www.glassdoor.ca/job-listing/j?jl=1010352438040) — GALAXY FREIGHTLINE INC.
-- 📍 **Location:** Mississauga, Canada
-- 💰 **Salary:** $95k–$110k/yr
+### [Director, Supply Chain](https://www.glassdoor.ca/job-listing/j?jl=1010350947016) — Semex
+- 📍 **Location:** Guelph, Canada
+- 💰 **Salary:** $120k/yr
 - 🕒 **Posted:** 2026-12-11
 
-### [Director Of Operations](https://www.glassdoor.ca/job-listing/j?jl=1010349519173) — Sandman Hotel Group
-- 📍 **Location:** Richmond, Canada
-- 💰 **Salary:** $80k–$85k/yr
-- 🕒 **Posted:** 2026-12-09
+### [Vice-Dean, Health Sciences and Executive Director, School of Nursing, Faculty of Health Sciences, McMaster University](https://www.glassdoor.ca/job-listing/j?jl=1010351771702) — McMaster University
+- 📍 **Location:** Hamilton, Canada
+- 🕒 **Posted:** 2026-12-12
 
-### [Director, PMO](https://www.glassdoor.ca/job-listing/j?jl=1010349394846) — CorGTA
-- 📍 **Location:** Vaughan, Canada
-- 💰 **Salary:** $175k–$185k/yr
-- 🕒 **Posted:** 2026-12-09
+### [Operations Director](https://www.glassdoor.ca/job-listing/j?jl=1010352461914) — Sysco Canada
+- 📍 **Location:** Winnipeg, Canada
+- 🕒 **Posted:** 2026-12-12
 
-### [Director, Data Engineering](https://www.glassdoor.ca/job-listing/j?jl=1010349394847) — CorGTA
-- 📍 **Location:** Vaughan, Canada
-- 💰 **Salary:** $175k–$185k/yr
-- 🕒 **Posted:** 2026-12-09
+### [Associate Vice-President, Finance, Strategic Planning and Performance Management, TD Securities](https://www.glassdoor.ca/job-listing/j?jl=1010094642571) — TD Bank
+- 📍 **Location:** Toronto, Canada
+- 💰 **Salary:** $155k–$215k/yr
+- 🕒 **Posted:** 2026-12-12
 
-### [Director of Long-Term Care](https://www.glassdoor.ca/job-listing/j?jl=1010352387222) — Extendicare
-- 📍 **Location:** Calgary, Canada
-- 🕒 **Posted:** 2026-12-11
+### [Principal/VP, Services Business Development (Individual Contributor) - Financial Institutions](https://www.glassdoor.ca/job-listing/j?jl=1010352456495) — Mastercard
+- 📍 **Location:** Toronto, Canada
+- 🕒 **Posted:** 2026-12-12
 
-### [Senior Director, Product Developement Services](https://www.glassdoor.ca/job-listing/j?jl=1010349488414) — Groupe PARIMA
-- 📍 **Location:** Montreal, Canada
-- 🕒 **Posted:** 2026-12-09
+### [Vice President and Chief Financial Officer](https://www.glassdoor.ca/job-listing/j?jl=1010349692586) — Kemptville District Hospital
+- 📍 **Location:** Kemptville, Canada
+- 💰 **Salary:** $193k/yr
+- 🕒 **Posted:** 2026-12-10
+
+### [Vice President Corporate Services & Administration](https://www.glassdoor.ca/job-listing/j?jl=1010349474632) — Government of the Northwest Territories
+- 📍 **Location:** Fort Smith, Canada
+- 💰 **Salary:** $148k–$211k/yr
+- 🕒 **Posted:** 2026-12-10
+
+### [Senior Director, Financial Performance](https://www.glassdoor.ca/job-listing/j?jl=1010352455215) — iA Groupe financier / iA Financial Group
+- 📍 **Location:** Quebec, Canada
+- 🕒 **Posted:** 2026-12-12
+
+### [Senior Director, Business Flex](https://www.glassdoor.ca/job-listing/j?jl=1010348927975) — National Bank of Canada
+- 📍 **Location:** Edmonton, Canada
+- 🕒 **Posted:** 2026-12-10
