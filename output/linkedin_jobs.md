@@ -1,16 +1,12 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-12 15:54 UTC*
+*Last updated: 2026-12-12 16:29 UTC*
 
-**3 new role(s)** since last run · 6 total in last 1h
+**2 new role(s)** since last run · 6 total in last 1h
 
-### [Chief of Staff - Executive Leadership Program](https://www.linkedin.com/jobs/view/4476213198/) — Banyan Software
-- 📍 **Location:** Canada
+### [Director, Product Management](https://www.linkedin.com/jobs/view/4475271513/) — OpenText
+- 📍 **Location:** Richmond Hill, Ontario, Canada
 - 🕒 **Posted:** 2026-12-12
 
-### [Director, Product (Residential)](https://www.linkedin.com/jobs/view/4499569221/) — The Leadership Agency
-- 📍 **Location:** Vancouver, British Columbia, Canada
-- 🕒 **Posted:** 2026-12-12
-
-### [Director of Agent Access](https://www.linkedin.com/jobs/view/4477477460/) — 1Password
-- 📍 **Location:** Canada
+### [Vice President, Technology Enablement](https://www.linkedin.com/jobs/view/4492842310/) — Klick
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-12
