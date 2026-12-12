@@ -1463,6 +1463,15 @@
     "woolwich, on, canada": [
       43.5665497,
       -80.4995154
+    ],
+    "can; cambridge, on, canada": [
+      43.3885904,
+      -80.2939131
+    ],
+    "can; laval, qc, canada": null,
+    "can; london, on, canada": [
+      42.956404,
+      -81.2301775
     ]
   },
   "research": {}
