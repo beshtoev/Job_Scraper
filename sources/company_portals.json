@@ -54,8 +54,8 @@
     "awstrack.me"
   ],
   "counts": {
-    "companies": 426,
-    "pollable": 304,
+    "companies": 427,
+    "pollable": 305,
     "unresolved": 122
   },
   "companies": [
@@ -5636,6 +5636,19 @@
       "slug": "latruck",
       "careers_url": "https://jobs.dayforcehcm.com/en-US/latruck/candidateportal",
       "source": "murat 2026-12-11 (Dayforce board latruck; VTRL/Velocity Truck Centers, US + Canada)",
+      "include": [],
+      "exclude": [],
+      "searches": [],
+      "enabled": true,
+      "resolution_status": "resolved"
+    },
+    {
+      "company": "Rich Products",
+      "archetype": "A",
+      "ats": "successfactors",
+      "slug": "",
+      "careers_url": "https://careers.rich.com/search/",
+      "source": "manual:user-request 2026-12-11",
       "include": [],
       "exclude": [],
       "searches": [],
