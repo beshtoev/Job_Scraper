@@ -1,26 +1,18 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-12 06:02 UTC*
+*Last updated: 2026-12-12 06:30 UTC*
 
-**5 new role(s)** since last run · 9 total in last 1h
+**3 new role(s)** since last run · 9 total in last 1h
 
-### [26-44 Executive Director](https://www.linkedin.com/jobs/view/4501598217/) — Spectrum Society for Community Living
-- 📍 **Location:** Vancouver, British Columbia, Canada
-- 🕒 **Posted:** 2026-12-12
-
-### [Regional Vice President Wealth](https://www.linkedin.com/jobs/view/4477498559/) — Meridian Credit Union
-- 📍 **Location:** Toronto, Ontario, Canada
-- 💰 **Salary:** $123,400.00 to $185,200.00
-- 🕒 **Posted:** 2026-12-12
-
-### [Director, Spare Parts Operations (Global)](https://www.linkedin.com/jobs/view/4500560013/) — Husky Technologies
-- 📍 **Location:** Bolton, Ontario, Canada
-- 💰 **Salary:** $165,000.00 - $200,000.00
-- 🕒 **Posted:** 2026-12-12
-
-### [VP, Head of Marketing, Manulife Bank & Individual Insurance - Canada Segment](https://www.linkedin.com/jobs/view/4500541686/) — Manulife
+### [Director - Governance & Client Account Management](https://www.linkedin.com/jobs/view/4485223044/) — International Financial Data Services (IFDS)
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-12
 
-### [Onboarding Technical Specialist, AVP](https://www.linkedin.com/jobs/view/4500559114/) — Morgan Stanley
-- 📍 **Location:** Calgary, Alberta, Canada
+### [Full Stack Data Scientist, AVP](https://www.linkedin.com/jobs/view/4501588609/) — State Street
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $91,000 - $140,500
+- 🕒 **Posted:** 2026-12-12
+
+### [Director, Research Services](https://www.linkedin.com/jobs/view/4501590119/) — The University of British Columbia
+- 📍 **Location:** Kelowna, British Columbia, Canada
+- 💰 **Salary:** $10,459.67 - $15,675.58
 - 🕒 **Posted:** 2026-12-12
