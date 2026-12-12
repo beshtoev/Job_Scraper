@@ -598,3 +598,20 @@ def test_breezy_board_reads_json_and_labels_canada(monkeypatch):
     assert S.is_target_location(jobs[0]["location"]) and not S.is_target_location(jobs[1]["location"])
     assert opened == ["https://acme.breezy.hr/p/a1-director"] and "Lead" in jobs[0]["description"]
     assert jobs[0]["date_posted"] == "2026-12-01"
+
+
+def test_comeet_page_reads_positions_with_department_and_country(monkeypatch):
+    page = ('<div class="comeet-g-r x" data-department="Product"><h3 class="comeet-list comeet-group-name t">Product</h3>'
+            '<a class="comeet-position x" href="https://acme.careers.example.test/jobs/abc-1" target="_blank">'
+            '<span class="comeet-position-name t">Director of Product, FP&amp;A &#8211; Canada</span>'
+            '<span class="comeet-position-meta m">Permanent | Canada</span></a></div>'
+            '<div class="comeet-g-r x" data-department="Support"><h3 class="comeet-list comeet-group-name t">Support</h3>'
+            '<a class="comeet-position x" href="https://acme.careers.example.test/jobs/abc-2">'
+            '<span class="comeet-position-name t">Payroll Lead &#8211; Remote</span>'
+            '<span class="comeet-position-meta m">Permanent | United Kingdom</span></a></div>')
+    monkeypatch.setattr(portals, "http_text", lambda url: page)
+    a, b = portals.fetch_comeet_page({**_entry("comeet_page"), "careers_url": "https://www.example.test/careers/"})
+    assert a["title"] == "Director of Product, FP&A \u2013 Canada" and a["location"] == "Canada"
+    assert a["department"] == "Product" and a["req_id"] == "abc-1"
+    assert a["url"] == "https://acme.careers.example.test/jobs/abc-1"
+    assert b["location"] == "United Kingdom (Remote)" and b["department"] == "Support"
