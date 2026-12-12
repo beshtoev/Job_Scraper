@@ -1,9 +1,8 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-12 13:37 UTC*
+*Last updated: 2026-12-12 14:31 UTC*
 
-**1 new role(s)** since last run · 6 total in last 1h
+**1 new role(s)** since last run · 2 total in last 1h
 
-### [Senior Director, Revenue Management](https://www.linkedin.com/jobs/view/4477616725/) — Saputo Inc.
+### [Managing Director, Financial Planning, Cash and Expense Management](https://www.linkedin.com/jobs/view/4493217843/) — PSP Investments | Investissements PSP
 - 📍 **Location:** Montreal, Quebec, Canada
-- 💰 **Salary:** $173,685 - $227,960
 - 🕒 **Posted:** 2026-12-12
