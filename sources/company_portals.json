@@ -54,8 +54,8 @@
     "awstrack.me"
   ],
   "counts": {
-    "companies": 427,
-    "pollable": 305,
+    "companies": 429,
+    "pollable": 307,
     "unresolved": 122
   },
   "companies": [
@@ -5654,6 +5654,32 @@
       "searches": [],
       "enabled": true,
       "resolution_status": "resolved"
+    },
+    {
+      "company": "Johnson & Johnson",
+      "archetype": "A",
+      "ats": "workday",
+      "slug": "jj",
+      "include": [],
+      "exclude": [],
+      "searches": [],
+      "enabled": true,
+      "resolution_status": "resolved",
+      "careers_url": "https://jj.wd5.myworkdayjobs.com/JJ?locations=4a6c44a463ba1001cb115cacdad20000&locations=b7ec5694ba561001ccb68e8a635c0000&locations=e75da616e8751001cb10693418690000&locations=9ab785410a571001ccc26e3d9f490000&locations=132d8fde26ac1001cc11fe021eb90000&locations=107461f07f161001cb06117ced560000&locations=04cc0b62fbc11001ccbbd50179640000&locations=0969ab8df94c1001ef5c37cc23c30000",
+      "source": "manual:user-request 2026-12-11 (careers.jnj.com; Workday filtered to the 7 Canadian cities + Remote (US), paged in full)"
+    },
+    {
+      "company": "Johnson & Johnson",
+      "archetype": "A",
+      "ats": "workday",
+      "slug": "jj",
+      "include": [],
+      "exclude": [],
+      "searches": [],
+      "enabled": true,
+      "resolution_status": "resolved",
+      "careers_url": "https://jj.wd5.myworkdayjobs.com/JJ",
+      "source": "manual:user-request 2026-12-11 (full global board, keyword samples; catches Canadian cities not in the filtered entry)"
     }
   ]
 }
