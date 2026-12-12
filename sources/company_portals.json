@@ -54,8 +54,8 @@
     "awstrack.me"
   ],
   "counts": {
-    "companies": 429,
-    "pollable": 307,
+    "companies": 430,
+    "pollable": 308,
     "unresolved": 122
   },
   "companies": [
@@ -5680,6 +5680,19 @@
       "resolution_status": "resolved",
       "careers_url": "https://jj.wd5.myworkdayjobs.com/JJ",
       "source": "manual:user-request 2026-12-11 (full global board, keyword samples; catches Canadian cities not in the filtered entry)"
+    },
+    {
+      "company": "HiBob",
+      "archetype": "A",
+      "ats": "comeet_page",
+      "slug": "hibob",
+      "careers_url": "https://www.hibob.com/careers/",
+      "source": "manual:user-request 2026-12-12 (Comeet widget list on hibob.com/careers)",
+      "include": [],
+      "exclude": [],
+      "searches": [],
+      "enabled": true,
+      "resolution_status": "resolved"
     }
   ]
 }

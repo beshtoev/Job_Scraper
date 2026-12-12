@@ -1652,6 +1652,37 @@ def fetch_breezy(entry: dict) -> list[dict]:
                            department=item.get("department") or ""))
     return out
 
+_COMEET_POSITION = re.compile(r'(?is)<a[^>]*class="comeet-position[^"]*"[^>]*href="([^"]+)"[^>]*>.*?'
+                              r'comeet-position-name[^"]*">(.*?)</span>.*?comeet-position-meta[^"]*">(.*?)</span>')
+
+
+def fetch_comeet_page(entry: dict) -> list[dict]:
+    """A careers page that renders the Comeet position-list widget server-side (e.g. hibob.com/careers):
+    one <a class="comeet-position"> per job under a comeet-group-name department heading, with meta
+    "<employment type> | <country>". Job pages are client-rendered, so only the list is read.
+    Added 2026-12-12 for HiBob."""
+    body = http_text(entry["careers_url"])
+    out, seen = [], set()
+    for block in re.split(r'(?i)(?=<div[^>]*class="comeet-g-r[^"]*")', body):
+        dept = re.search(r'(?is)comeet-group-name[^"]*">(.*?)<', block)
+        department = html.unescape(strip_html(dept.group(1))).strip() if dept else ""
+        for url, name, meta in _COMEET_POSITION.findall(block):
+            if url in seen:
+                continue
+            seen.add(url)
+            title = html.unescape(strip_html(name)).strip()
+            parts = [x.strip() for x in html.unescape(strip_html(meta)).split("|") if x.strip()]
+            location = parts[-1] if parts else ""
+            remote = "remote" in title.lower()
+            out.append(posting(entry, title=title, url=html.unescape(url),
+                               location=f"{location} (Remote)" if remote and location else location,
+                               req_id=url.rstrip("/").rsplit("/", 1)[-1], remote=remote or None,
+                               department=department))
+    if not out:
+        raise SourceFailure("no Comeet positions on the page")
+    return out
+
+
 FETCHERS = {
     "greenhouse": fetch_greenhouse,
     "ashby": fetch_ashby,
@@ -1687,6 +1718,7 @@ FETCHERS = {
     "j2w": fetch_successfactors,
     "radancy": fetch_radancy,
     "breezy": fetch_breezy,
+    "comeet_page": fetch_comeet_page,
 }
 
 
