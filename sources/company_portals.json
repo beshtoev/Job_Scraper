@@ -54,8 +54,8 @@
     "awstrack.me"
   ],
   "counts": {
-    "companies": 430,
-    "pollable": 308,
+    "companies": 431,
+    "pollable": 309,
     "unresolved": 122
   },
   "companies": [
@@ -5688,6 +5688,19 @@
       "slug": "hibob",
       "careers_url": "https://www.hibob.com/careers/",
       "source": "manual:user-request 2026-12-12 (Comeet widget list on hibob.com/careers)",
+      "include": [],
+      "exclude": [],
+      "searches": [],
+      "enabled": true,
+      "resolution_status": "resolved"
+    },
+    {
+      "company": "J.D. Power",
+      "archetype": "A",
+      "ats": "workday",
+      "slug": "jdpa",
+      "careers_url": "https://jdpa.wd501.myworkdayjobs.com/JDPower",
+      "source": "manual:user-request 2026-12-12",
       "include": [],
       "exclude": [],
       "searches": [],
