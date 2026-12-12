@@ -1,21 +1,16 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-12 15:07 UTC*
+*Last updated: 2026-12-12 15:54 UTC*
 
-**4 new role(s)** since last run · 6 total in last 1h
+**3 new role(s)** since last run · 6 total in last 1h
 
-### [Commercial Service Director (Insurance)](https://www.linkedin.com/jobs/view/4484520779/) — Western Financial Group
-- 📍 **Location:** Winnipeg, Manitoba, Canada
-- 💰 **Salary:** $100,000 - $135,000
+### [Chief of Staff - Executive Leadership Program](https://www.linkedin.com/jobs/view/4476213198/) — Banyan Software
+- 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-12
 
-### [Chief Human Resources Officer](https://www.linkedin.com/jobs/view/4493218195/) — Achievers
-- 📍 **Location:** Toronto, Ontario, Canada
+### [Director, Product (Residential)](https://www.linkedin.com/jobs/view/4499569221/) — The Leadership Agency
+- 📍 **Location:** Vancouver, British Columbia, Canada
 - 🕒 **Posted:** 2026-12-12
 
-### [Senior Director, Wealth Platform Engineering](https://www.linkedin.com/jobs/view/4476246373/) — Tangerine
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-12
-
-### [Director, Product Management](https://www.linkedin.com/jobs/view/4475268602/) — OpenText
-- 📍 **Location:** Waterloo, Ontario, Canada
+### [Director of Agent Access](https://www.linkedin.com/jobs/view/4477477460/) — 1Password
+- 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-12
