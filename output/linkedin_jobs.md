@@ -1,58 +1,56 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-12 00:31 UTC*
+*Last updated: 2026-12-12 01:42 UTC*
 
-**13 new role(s)** since last run · 37 total in last 1h
+**12 new role(s)** since last run · 12 total in last 1h
 
-### [Director, CBC, Radio-Canada, OHdio and Listen Ecosystem (French Services) (Telework/Hybrid)](https://www.linkedin.com/jobs/view/4501537656/) — Radio-Canada
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-12-11
-
-### [Senior Director of Marketing](https://www.linkedin.com/jobs/view/4500503534/) — FISPAN
+### [Director of Data Science ($150–175/hr)](https://www.linkedin.com/jobs/view/4501396922/) — Begun
 - 📍 **Location:** Vancouver, British Columbia, Canada
-- 💰 **Salary:** $150,000 - $170,000 annually
-- 🕒 **Posted:** 2026-12-11
+- 💰 **Salary:** $150.00/hr - $175.00/hr
+- 🕒 **Posted:** 2026-12-12
 
-### [Sr. Director, Data Sciences](https://www.linkedin.com/jobs/view/4500517543/) — Alimentiv
-- 📍 **Location:** Ottawa, Ontario, Canada
-- 🕒 **Posted:** 2026-12-11
+### [Director, CBC, Radio-Canada, OHdio and Listen Ecosystem (French Services) (Telework/Hybrid)](https://www.linkedin.com/jobs/view/4500522805/) — CBC/Radio-Canada
+- 📍 **Location:** Montreal, Quebec, Canada
+- 🕒 **Posted:** 2026-12-12
 
-### [Sr. Director, Data Sciences](https://www.linkedin.com/jobs/view/4500512796/) — Alimentiv
+### [Head of Analytics ($150–175/hr)](https://www.linkedin.com/jobs/view/4501505564/) — Begun
+- 📍 **Location:** Vancouver, British Columbia, Canada
+- 💰 **Salary:** $150.00/hr - $175.00/hr
+- 🕒 **Posted:** 2026-12-12
+
+### [Head of Analytics ($150–175/hr)](https://www.linkedin.com/jobs/view/4501505581/) — Begun
+- 📍 **Location:** Montreal, Quebec, Canada
+- 💰 **Salary:** $150.00/hr - $175.00/hr
+- 🕒 **Posted:** 2026-12-12
+
+### [SVP, Fund Accounting (Private Assets)](https://www.linkedin.com/jobs/view/4496308088/) — Kassen Recruitment
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-12
+
+### [Programming Technical Director - Unannounced project | Directeur·trice Technique de Programmation - Projet non annoncé](https://www.linkedin.com/jobs/view/4501558502/) — Behaviour Interactive
+- 📍 **Location:** Montreal, Quebec, Canada
+- 🕒 **Posted:** 2026-12-12
+
+### [Director | Clinical Operations](https://www.linkedin.com/jobs/view/4501567521/) — Interior Health Authority
+- 📍 **Location:** Kelowna, British Columbia, Canada
+- 🕒 **Posted:** 2026-12-12
+
+### [Director of People and Culture - Banking](https://www.linkedin.com/jobs/view/4500851972/) — The Headhunters Recruitment
+- 📍 **Location:** Edmonton, Alberta, Canada
+- 🕒 **Posted:** 2026-12-12
+
+### [Vice President, Property and Exposure Management](https://www.linkedin.com/jobs/view/4500528320/) — Aviva Canada
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [Sr. Director, Data Sciences](https://www.linkedin.com/jobs/view/4500524379/) — Alimentiv
-- 📍 **Location:** London, Ontario, Canada
-- 🕒 **Posted:** 2026-12-11
-
-### [Director, Corporate Development](https://www.linkedin.com/jobs/view/4499191787/) — Equinix
+### [Design Director (6m FTC)](https://www.linkedin.com/jobs/view/4501545860/) — DEPT®
 - 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $90,000 - $100,000
 - 🕒 **Posted:** 2026-12-11
 
-### [Director, Structuring & Execution](https://www.linkedin.com/jobs/view/4501388841/) — ATB Financial
-- 📍 **Location:** Calgary, Alberta, Canada
+### [Director, Content & Channel Strategy](https://www.linkedin.com/jobs/view/4500519514/) — Medavie
+- 📍 **Location:** Nova Scotia, Canada
 - 🕒 **Posted:** 2026-12-11
 
-### [Director, High Risk Portfolio Management Team](https://www.linkedin.com/jobs/view/4501552440/) — BMO
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-12-11
-
-### [Vice-President, Wellington-Altus Private Counsel](https://www.linkedin.com/jobs/view/4499097695/) — Wellington-Altus
-- 📍 **Location:** Greater Toronto Area, Canada
-- 💰 **Salary:** $140,000 - $170,000 annually
-- 🕒 **Posted:** 2026-12-11
-
-### [Director, Maintenance & Operations, Maintenance Services](https://www.linkedin.com/jobs/view/4468216647/) — Laurentian University/Université Laurentienne
-- 📍 **Location:** Sudbury, Ontario, Canada
-- 🕒 **Posted:** 2026-12-11
-
-### [Vice-President, Human Resources – Carbonleo](https://www.linkedin.com/jobs/view/4500530121/) — CARBONLEO
-- 📍 **Location:** Montreal, Quebec, Canada
-- 🕒 **Posted:** 2026-12-11
-
-### [Director Specialty Pharmacy](https://www.linkedin.com/jobs/view/4501544474/) — Sobeys
-- 📍 **Location:** Mississauga, Ontario, Canada
-- 🕒 **Posted:** 2026-12-11
-
-### [Director, Rare Specialty Programs](https://www.linkedin.com/jobs/view/4501548336/) — Shoppers Drug Mart Specialty Health Network
-- 📍 **Location:** Mississauga, Ontario, Canada
+### [PV Project Director](https://www.linkedin.com/jobs/view/4501548859/) — PrimeVigilance
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-11
