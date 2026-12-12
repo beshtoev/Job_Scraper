@@ -1,12 +1,36 @@
 # Company Portals — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-12 13:57 UTC*
+*Last updated: 2026-12-12 17:28 UTC*
 
-**2 new role(s)** since last run · 1442 total in current portal openings
+**8 new role(s)** since last run · 1447 total in current portal openings
 
-### [Director, Data Architecture & Information Management](https://builtintoronto.com/job/director-data-architecture-information-management/13219582) — Momentum Financial Services Group
+### [Deals Value Creation Analytics Director](https://jobs-ca.pwc.com/ca/en/job/739416WD) — PwC Canada
+- 📍 **Location:** Toronto, Ontario, Canada
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-08-10
+
+### [Director of Product, FP&A – Canada](https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/f9341221-2694-4347-808e-619efda78891) — HiBob
+- 📍 **Location:** Canada
+
+### [Art Director](https://builtintoronto.com/job/art-director/13220603) — The Mint Agency
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-12
 
-### [[Toronto] VP - Member of the Leadership Team](https://builtintoronto.com/job/vp-head-toronto/11328141) — Dedale Intelligence
+### [Director of Pharma Partnerships, Patient Recruitment](https://builtintoronto.com/job/director-pharma-partnerships-patient-recruitment/13220468) — myTomorrows
 - 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-12
+
+### [Director of Pharma Partnerships, Expanded Access](https://builtintoronto.com/job/director-pharma-partnerships-expanded-access/13220467) — myTomorrows
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-12
+
+### [VP of Brand Marketing](https://builtintoronto.com/job/vp-brand-marketing/12736843) — Opendoor
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-02
+
+### [VP, Product and UX](https://builtintoronto.com/job/vp-product-and-ux/10545779) — Aha!
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-04
+
+### [VP, Software Engineering, Quality and Developer Experience - 11981](https://builtintoronto.com/job/vp-software-engineering-quality-and-developer-experience-11981/12604279) — Coupa
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-11-30
