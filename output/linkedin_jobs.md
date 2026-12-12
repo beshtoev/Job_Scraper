@@ -1,26 +1,21 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-12 12:14 UTC*
+*Last updated: 2026-12-12 13:00 UTC*
 
-**5 new role(s)** since last run · 7 total in last 1h
+**4 new role(s)** since last run · 10 total in last 1h
 
-### [Director, Consulting Services - Consumer Services](https://www.linkedin.com/jobs/view/4493265271/) — CGI
+### [Director, Analytical & Stability Development - Global](https://www.linkedin.com/jobs/view/4491939303/) — DECIEM | THE ABNORMAL BEAUTY COMPANY
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-12
+
+### [Senior Director of Product](https://www.linkedin.com/jobs/view/4501716317/) — Readymode
 - 📍 **Location:** Vancouver, British Columbia, Canada
-- 💰 **Salary:** $110,000–$210,000
+- 💰 **Salary:** $200,000 - $250,000 USD
 - 🕒 **Posted:** 2026-12-12
 
-### [Director, Global Accounting](https://www.linkedin.com/jobs/view/4492870468/) — Equinox Gold Corp.
-- 📍 **Location:** Vancouver, British Columbia, Canada
-- 💰 **Salary:** $213,900.00 to $267,400.00
+### [Vice President, Finance](https://www.linkedin.com/jobs/view/4485308823/) — Brookfield
+- 📍 **Location:** Toronto, Ontario, Canada
 - 🕒 **Posted:** 2026-12-12
 
-### [Associate Director Quantity Surveyor](https://www.linkedin.com/jobs/view/4485300420/) — Mace
-- 📍 **Location:** Vancouver, British Columbia, Canada
-- 🕒 **Posted:** 2026-12-12
-
-### [Director of Revenue](https://www.linkedin.com/jobs/view/4484991394/) — Andaz
-- 📍 **Location:** Ottawa, Ontario, Canada
-- 🕒 **Posted:** 2026-12-12
-
-### [Director, Sales and Service Canada](https://www.linkedin.com/jobs/view/4449886166/) — Radiometer
-- 📍 **Location:** London, Ontario, Canada
+### [Expert Opportunity - Chief of Staff to the CEO ($80/hr, up to $1,600/week)](https://www.linkedin.com/jobs/view/4440392805/) — Begun
+- 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-12
