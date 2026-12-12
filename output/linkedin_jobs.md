@@ -1,6 +1,12 @@
 # 🔥 LinkedIn — Executive Data, AI & Transformation Roles
-*Last updated: 2026-12-12 09:00 UTC*
+*Last updated: 2026-12-12 09:18 UTC*
 
-**0 new role(s)** since last run · 0 total in last 1h
+**2 new role(s)** since last run · 2 total in last 1h
 
-No new roles since the last run.
+### [Project Director- Nuclear - Canada Central](https://www.linkedin.com/jobs/view/4484533621/) — GHD
+- 📍 **Location:** Peterborough, Ontario, Canada
+- 🕒 **Posted:** 2026-12-12
+
+### [Project Director- Nuclear - Canada Central](https://www.linkedin.com/jobs/view/4484546004/) — GHD
+- 📍 **Location:** Waterloo, Ontario, Canada
+- 🕒 **Posted:** 2026-12-12
