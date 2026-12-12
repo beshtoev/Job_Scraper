@@ -127,6 +127,10 @@
       45.4213513,
       -75.6999697
     ],
+    "19 green belt drive, toronto, canada": [
+      43.728389,
+      -79.3378065
+    ],
     "1908 colonel sam drive, oshawa, canada": [
       43.876136,
       -78.800257
@@ -629,9 +633,18 @@
       -73.5587317
     ],
     "can |  -friendly, ab, canada": null,
+    "can; cambridge, on, canada": [
+      43.3885904,
+      -80.2939131
+    ],
     "can; edmonton, ab, canada": [
       53.513781,
       -113.539623
+    ],
+    "can; laval, qc, canada": null,
+    "can; london, on, canada": [
+      42.956404,
+      -81.2301775
     ],
     "can; prince george, bc, canada": [
       53.9679961,
@@ -1463,15 +1476,6 @@
     "woolwich, on, canada": [
       43.5665497,
       -80.4995154
-    ],
-    "can; cambridge, on, canada": [
-      43.3885904,
-      -80.2939131
-    ],
-    "can; laval, qc, canada": null,
-    "can; london, on, canada": [
-      42.956404,
-      -81.2301775
     ]
   },
   "research": {}
