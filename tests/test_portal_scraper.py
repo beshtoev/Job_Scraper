@@ -325,6 +325,32 @@ def test_successfactors_table_pages_by_rows_served(monkeypatch):
     assert starts == [0, 20, 40]
 
 
+def test_successfactors_tile_layout_pages_to_total(monkeypatch):
+    def tile(i):
+        country = "CA" if i == 0 else "US"
+        fields = "".join(f'<div id="job-{900 + i}-desktop-section-{k}-label">{k}</div>'
+                         f'<div id="job-{900 + i}-desktop-section-{k}-value">{v} </div>'
+                         for k, v in (("city", "Toronto" if i == 0 else "Buffalo"), ("state", "ON" if i == 0 else "NY"),
+                                      ("country", country)))
+        return (f'<li class="job-tile job-id-{900 + i}" data-url="/job/Role-{i}/{900 + i}/" data-row-index="{i}">'
+                f'<a class="jobTitle-link fontcolor1" href="/job/Role-{i}/{900 + i}/"> Director &amp; Role {i} </a>{fields}</li>')
+    starts = []
+
+    def fake_text(url):
+        start = int(url.rsplit("startrow=", 1)[1])
+        starts.append(start)
+        body = "".join(tile(i) for i in range(start, min(start + 25, 30)))
+        return f'<span id="tile-search-results-label">Showing {start + 1} to {start + 25} of 30 Jobs</span><ul>{body}</ul>'
+    monkeypatch.setattr(portals, "http_json", lambda url, payload=None: {"totalJobs": 0, "jobSearchResult": []})
+    monkeypatch.setattr(portals, "http_text", fake_text)
+    jobs = portals.fetch_successfactors({**_entry("successfactors"), "careers_url": "https://careers.example.test/search"})
+    assert len(jobs) == 30 and starts == [0, 25]
+    assert jobs[0]["title"] == "Director & Role 0"
+    assert jobs[0]["location"] == "Toronto, ON, Canada"
+    assert jobs[1]["location"] == "Buffalo, NY, USA"
+    assert jobs[0]["url"] == "https://careers.example.test/job/Role-0/900/" and jobs[0]["req_id"] == "900"
+
+
 def test_webflow_cards(monkeypatch):
     card = ('<a href="/jobs/director-x" class="link-block"><div class="text-block-54">October 26, 2026</div>'
             '<div class="text-block-56">Director, Data &amp; AI</div></div><div class="text-block-55">Hybrid (Toronto)</div></a>'

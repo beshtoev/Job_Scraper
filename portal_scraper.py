@@ -1444,6 +1444,25 @@ def _sf_date(value: str) -> str:
     return ""
 
 
+_SF_TILE = re.compile(r'(?is)<li class="job-tile[^"]*"[^>]*data-url="(/job/[^"]+)"[^>]*>(.*?)(?=<li class="job-tile|</ul>)')
+
+
+def _sf_tiles(body: str) -> list[dict]:
+    """Rows of the SuccessFactors "tile" search layout (e.g. careers.rich.com): one <li class="job-tile">
+    per job, each field in a job-<id>-desktop-section-<field>-value div (city, state, country, location, date)."""
+    tiles = []
+    for path, block in _SF_TILE.findall(body):
+        title = re.search(r'(?is)<a[^>]+class="jobTitle-link[^"]*"[^>]*>(.*?)</a>', block)
+        fields = {}
+        for name, value in re.findall(r'(?is)id="job-\d+-desktop-section-([a-z0-9]+)-value"[^>]*>(.*?)</div>', block):
+            fields.setdefault(name, html.unescape(strip_html(value)).strip())
+        country = {"CA": "Canada", "US": "USA"}.get(fields.get("country", ""), fields.get("country", ""))
+        location = fields.get("location") or ", ".join(v for v in (fields.get("city"), fields.get("state"), country) if v)
+        tiles.append({"path": path, "title": html.unescape(strip_html(title.group(1))).strip() if title else "",
+                      "location": location, "date": _sf_date(fields.get("date", ""))})
+    return tiles
+
+
 def fetch_successfactors(entry: dict) -> list[dict]:
     """SAP SuccessFactors career sites (jobs2web / RMK), e.g. jobs.canadalife.com.
 
@@ -1502,8 +1521,17 @@ def fetch_successfactors(entry: dict) -> list[dict]:
     for page in range(SF_MAX_PAGES):
         body = http_text(f"{root}/search/?q=&locale=en_US&startrow={start}")
         rows = re.findall(r'(?is)<tr class="data-row[^"]*">(.*?)</tr>', body)
-        if not rows and page == 0:
+        tiles = [] if rows else _sf_tiles(body)
+        if not rows and not tiles and page == 0:
             raise SourceFailure("no jobs API results and no search results table")
+        for tile in tiles:
+            if tile["path"] in seen:
+                continue
+            seen.add(tile["path"])
+            req = re.search(r"/(\d+)/?$", tile["path"])
+            out.append(posting(entry, title=tile["title"], url=root + tile["path"], location=tile["location"],
+                               req_id=req.group(1) if req else "", date_posted=tile["date"]))
+        served = len(rows) + len(tiles)
         for row in rows:
             link = re.search(r'(?is)<a[^>]+href="(/job/[^"]+)"[^>]*class="jobTitle-link"[^>]*>(.*?)</a>', row) or \
                 re.search(r'(?is)<a[^>]+class="jobTitle-link"[^>]+href="(/job/[^"]+)"[^>]*>(.*?)</a>', row)
@@ -1519,11 +1547,12 @@ def fetch_successfactors(entry: dict) -> list[dict]:
                                location=html.unescape(strip_html(loc_text)), req_id=req.group(1) if req else "",
                                date_posted=_sf_date(strip_html(date.group(1)) if date else ""),
                                department=html.unescape(strip_html(dept.group(1))) if dept else ""))
-        total_match = re.search(r"(?is)of\s*<b>\s*([\d,]+)\s*</b>", body)
+        total_match = re.search(r"(?is)of\s*<b>\s*([\d,]+)\s*</b>", body) or \
+            re.search(r"(?is)tile-search-results-label\">\s*Showing\s+[\d,]+\s+to\s+[\d,]+\s+of\s+([\d,]+)", body)
         total_rows = int(total_match.group(1).replace(",", "")) if total_match else None
-        start += len(rows)
-        if not rows or (total_rows is not None and start >= total_rows) or \
-                (total_rows is None and len(rows) < 20):
+        start += served
+        if not served or (total_rows is not None and start >= total_rows) or \
+                (total_rows is None and served < 20):
             break
     return out
 
